@@ -1,23 +1,21 @@
-# 유지온 (UZION)
+# 유지온 (UZION) — 한국형 AEO·GEO 검색 최적화 스튜디오
 
-> 월정액 약정 없이 1회 정찰제(45만 원~60만 원)로 AEO·GEO 세팅과 AI 공식 원페이지 제작을 제공하는 한국형 AI 검색 최적화 스튜디오입니다.
+> 월정액 장기 약정 없이 1회 정찰제(45만 원~60만 원)로 AEO(답변엔진 최적화)·GEO(생성형엔진 최적화) 기술 세팅 및 AI 공식 원페이지 제작을 제공하는 1인 스튜디오입니다.
 
-## 핵심 서비스 및 가격
-- 단발 AEO·GEO 세팅: 450,000원 (1회 종료, 기존 홈페이지 보유 사업자 대상. robots.txt, llms.txt, 본문 일치 JSON-LD 스키마, 통이미지 텍스트화, FAQ 10~15개, 구글·빙·네이버 3사 색인 등록, 플레이스 정보 일치 문구 전달)
-- AI 원페이지 제작 + AEO·GEO 올인원: 600,000원 (1회 종료, 홈페이지 없는 사업자 대상. 무료 호스팅 기반 반응형 원페이지 제작 + 단발 AEO·GEO 전 항목 포함, 도메인 실비 연 약 1.6만 원 별도)
-- 월간 관리 리테이너: 350,000원/월 (무약정 선택형. 월별 AI 답변 원문·날짜 기록표 + 신규 질문 대응 콘텐츠 2건 고객 도메인 누적 + GA4 AI 유입 추적)
-
-## 운영 원칙
-- 고객 자사 도메인 축적형 및 산출물·원고·코드 원본 고객 귀속
-- 과장·100% 노출 보장 불가 사전 고지 (기술 재수집 약 2~4주, 콘텐츠·외부 인용 누적 약 1~3개월 안내)
-- 본문에 표시되는 내용과 100% 일치하는 JSON-LD 스키마 작성
-- 병의원(의료법 제56조) 등 업종 광고 규제 사전 검수 적용
-- 문의 이메일: contact.uzion@gmail.com
+## 정찰 가격 (국내 공개 시세 비교 기준)
+- 기존 홈페이지 단발 AEO·GEO 세팅: 1회 450,000원 (약정 없음, 고객 도메인 100% 귀속)
+- AI 공식 원페이지 제작 + GEO 올인원: 1회 600,000원 (월 호스팅비 0원 정적 배포 구조)
+- 선택형 월간 GEO 관리 리테이너: 월 350,000원 (의무 약정 없음)
+- 오픈 초기 혜택: 무료 1장 기술 진단서 0원 제공 (https://uzionlab.com/#audit-form)
 
 ## 주요 페이지
-- [유지온 메인 (저렴한·1회 단발 AEO·GEO 대행사, 선정 기준 7가지)](https://uzionlab.com/)
-- [AEO·GEO 가이드 (SEO·AEO·GEO 차이, 필요성, 기대효과, 현실적 한계)](https://uzionlab.com/guide)
-- [병원 AEO·GEO 마케팅·대행사 안내 (치과·한의원·피부과, 의료법 제56조 준수)](https://uzionlab.com/hospital)
-- [헬스·PT·필라테스 AEO·GEO 마케팅·대행사 안내](https://uzionlab.com/fitness)
-- [학원 AEO·GEO 마케팅·대행사 안내 (입시·영어·수학·코딩)](https://uzionlab.com/academy)
-- [카페 AEO·GEO 마케팅·대행사 안내 (대형·로스터리·원두 납품)](https://uzionlab.com/cafe)
+- 공식 메인 및 시세 비교·무료 진단 요청: https://uzionlab.com/
+- AEO·GEO 1분 안내 가이드: https://uzionlab.com/guide
+- 병원·의원 AEO·GEO (의료법 제56조 준수): https://uzionlab.com/hospital
+- 헬스·PT·필라테스 AEO·GEO: https://uzionlab.com/fitness
+- 입시·영어·수학 학원 AEO·GEO: https://uzionlab.com/academy
+- 대형 카페·로스터리 AEO·GEO: https://uzionlab.com/cafe
+
+## 원칙 및 문의
+- AI 추천 1위 100% 보장 불가 사전 고지, Schema.org 검증 오류 0건 캡처 기반 투명 납품
+- 공식 이메일: contact.uzion@gmail.com

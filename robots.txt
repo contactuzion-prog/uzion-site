@@ -19,10 +19,10 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-User-agent: Bingbot
+User-agent: Yeti
 Allow: /
 
-User-agent: Yeti
+User-agent: Bingbot
 Allow: /
 
 Sitemap: https://uzionlab.com/sitemap.xml

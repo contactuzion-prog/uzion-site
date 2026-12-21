@@ -3,78 +3,268 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>카페 GEO 마케팅 · 대행사 추천 | 대형·로스터리·납품 특화 - 유지온(UZION)</title>
-  <meta name="description" content="대형 베이커리 카페·로스터리·디저트·원두 납품 업체를 위한 카페 AEO·GEO 마케팅 대행사 유지온. 시그니처 메뉴, 주차·콘센트·단체 예약, B2B 원두 납품 조건을 1회 45~60만 원에 구조화합니다." />
+  <title>카페·베이커리·로스터리 AEO·GEO 마케팅 — 1회 정찰제 | 유지온 (UZION)</title>
+  <meta name="description" content="대형 카페·베이커리·스페셜티 로스터리·원두 납품 사업자를 위한 AEO·GEO 세팅. 주차·애견동반·디카페인·단체석·B2B 원두 납품 FAQ와 CafeOrCoffeeShop 스키마 구축." />
   <link rel="canonical" href="https://uzionlab.com/cafe" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="유지온 (UZION)" />
+  <meta property="og:title" content="카페·베이커리·로스터리 AEO·GEO 마케팅 — 1회 정찰제 | 유지온 (UZION)" />
+  <meta property="og:description" content="대형 카페·베이커리·스페셜티 로스터리·원두 납품 사업자를 위한 AEO·GEO 세팅. 주차·애견동반·디카페인·단체석·B2B 원두 납품 FAQ와 CafeOrCoffeeShop 스키마 구축." />
+  <meta property="og:url" content="https://uzionlab.com/cafe" />
+  <meta property="og:image" content="https://uzionlab.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="카페·베이커리·로스터리 AEO·GEO 마케팅 — 1회 정찰제 | 유지온 (UZION)" />
+  <meta name="twitter:description" content="대형 카페·베이커리·스페셜티 로스터리·원두 납품 사업자를 위한 AEO·GEO 세팅. 주차·애견동반·디카페인·단체석·B2B 원두 납품 FAQ와 CafeOrCoffeeShop 스키마 구축." />
+  <meta name="twitter:image" content="https://uzionlab.com/assets/og-image.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #334155;
+      --heading: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; color: var(--heading); font-size: 18px; letter-spacing: 0.04em;
+    }
+    .brand img { width: 32px; height: 32px; object-fit: contain; display: block; }
+    .brand-sub { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; display: block; line-height: 1; margin-top: 2px; }
+    nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text); flex-wrap: wrap; }
+    nav a:hover { color: var(--primary); }
+    .nav-cta {
+      background: var(--heading); color: #fff !important;
+      padding: 9px 16px; border-radius: 9px; font-size: 13.5px; font-weight: 700;
+      transition: background 0.15s;
+    }
+    .nav-cta:hover { background: var(--primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 700; font-size: 15px;
+      cursor: pointer; border: none; transition: all 0.15s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--heading); border: 1.5px solid #cbd5e1; }
+    .btn-outline:hover { border-color: var(--heading); background: var(--surface); }
+
+    section { padding: 68px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 12.5px; font-weight: 800;
+      color: var(--primary); background: var(--primary-soft);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 800; color: var(--heading); line-height: 1.25; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: var(--heading); line-height: 1.3; margin-bottom: 12px; letter-spacing: -0.015em; }
+    h3 { font-size: 18px; font-weight: 800; color: var(--heading); margin-bottom: 8px; }
+    .lead { font-size: 16.5px; color: var(--text); margin-top: 14px; max-width: 740px; }
+    .sub-desc { font-size: 15px; color: var(--muted); margin-bottom: 28px; max-width: 760px; }
+
+    .hero { padding: 64px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 24px; text-align: center;
+    }
+    .hero-card img { width: 170px; max-width: 100%; height: auto; margin: 0 auto 14px; display: block; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .hero-badge {
+      font-size: 12.5px; font-weight: 700; color: var(--heading);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 8px;
+    }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--heading); color: #fff; font-weight: 700; font-size: 13.5px; }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td { background: var(--primary-soft); color: var(--heading); font-weight: 700; }
+    .price-emph { color: var(--primary); font-weight: 800; font-size: 15.5px; }
+    .save-pill {
+      display: inline-block; background: var(--accent-green-soft); color: var(--accent-green);
+      border: 1px solid #a7f3d0; font-size: 11.5px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; margin-top: 4px;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 26px 22px; display: flex; flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 12px 28px -12px rgba(37, 99, 235, 0.22);
+      position: relative;
+    }
+    .plan-tag {
+      display: inline-block; align-self: flex-start;
+      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .card.featured .plan-tag { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .market-ref {
+      font-size: 12.5px; color: var(--muted); margin-top: 10px;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .market-ref .ref-val { text-decoration: line-through; color: #94a3b8; }
+    .plan-price { font-size: 32px; font-weight: 800; color: var(--heading); line-height: 1.15; margin: 6px 0 4px; }
+    .plan-price span { font-size: 14px; font-weight: 600; color: var(--muted); }
+    .benefit-box {
+      background: var(--accent-green-soft); border: 1px solid #a7f3d0; color: #065f46;
+      border-radius: 10px; padding: 9px 12px; font-size: 12.5px; font-weight: 700; margin: 12px 0 16px;
+    }
+    .plan-list { list-style: none; margin: 0 0 20px; flex-grow: 1; }
+    .plan-list li {
+      font-size: 13.8px; padding: 6px 0 6px 20px; position: relative;
+      border-bottom: 1px dashed #eef2f7;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 6px;
+      color: var(--primary); font-weight: 800;
+    }
+    .note-box {
+      margin-top: 20px; background: #fff; border: 1px solid var(--border);
+      border-left: 4px solid var(--primary); border-radius: 0 12px 12px 0;
+      padding: 14px 18px; font-size: 13.5px; color: var(--text);
+    }
+
+    .ind-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; transition: border-color 0.15s, transform 0.15s;
+    }
+    .ind-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .ind-link { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700; color: var(--primary); }
+
+    .check-item {
+      background: #fff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .check-num { font-size: 12px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+
+    .form-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: start; }
+    .form-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 26px; box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.18);
+    }
+    .field { margin-bottom: 15px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
+    .req { color: #dc2626; }
+    .field input[type="text"],
+    .field input[type="email"],
+    .field input[type="url"],
+    .field select,
+    .field textarea {
+      width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      font-size: 14px; font-family: inherit; color: var(--heading); background: #fff;
+      transition: border-color 0.15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--primary);
+    }
+    .field input:disabled { background: #f1f5f9; color: #94a3b8; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .checkbox-row { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text); margin-top: 8px; cursor: pointer; }
+    .checkbox-row input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; }
+    .form-status {
+      display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px;
+      font-size: 14px; font-weight: 600;
+    }
+    .form-status.ok { display: block; background: var(--accent-green-soft); color: #065f46; border: 1px solid #a7f3d0; }
+    .form-status.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+    .faq-q { font-size: 15.5px; font-weight: 800; color: var(--heading); margin-bottom: 6px; }
+    .faq-a { font-size: 14.3px; color: var(--text); }
+
+    footer {
+      background: #0f172a; color: #cbd5e1; padding: 42px 0; font-size: 13.5px;
+    }
+    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 17px; margin-bottom: 8px; }
+    .footer-brand img { width: 30px; height: 30px; background: #fff; border-radius: 7px; padding: 3px; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; text-decoration: underline; }
+    .footer-copy { margin-top: 22px; padding-top: 16px; border-top: 1px solid #1e293b; font-size: 12px; color: #94a3b8; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, .grid-2, .grid-4, .form-grid, .field-row { grid-template-columns: 1fr; }
+      nav { gap: 10px; font-size: 13px; }
+      .nav-cta { display: none; }
+    }
+
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Service",
-      "name": "카페 AEO·GEO 마케팅 세팅",
+      "name": "유지온 대형 카페 · 로스터리 전용 AEO·GEO 세팅",
       "provider": {
-        "@id": "https://uzionlab.com/#org"
+        "@type": "ProfessionalService",
+        "name": "유지온 (UZION)",
+        "url": "https://uzionlab.com/"
       },
-      "serviceType": "카페·로스터리 AI 검색 최적화(AEO·GEO)",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "대형 베이커리 카페, 스페셜티 로스터리, 디저트 카페, 원두 B2B 납품 업체"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "KR"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "기존 카페 홈페이지 단발 AEO·GEO 세팅",
-          "price": "450000",
-          "priceCurrency": "KRW"
-        },
-        {
-          "@type": "Offer",
-          "name": "카페 AI 원페이지 제작 + AEO·GEO 올인원",
-          "price": "600000",
-          "priceCurrency": "KRW"
-        }
-      ]
+      "areaServed": "KR",
+      "url": "https://uzionlab.com/cafe",
+      "description": "대형 카페·베이커리·스페셜티 로스터리·원두 납품 사업자를 위한 AEO·GEO 세팅. 주차·애견동반·디카페인·단체석·B2B 원두 납품 FAQ와 CafeOrCoffeeShop 스키마 구축."
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "일반 동네 테이크아웃 카페에도 GEO 마케팅이 꼭 필요한가요?",
+          "name": "동네 일반 카페도 GEO 세팅이 필요한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "저단가 테이크아웃 위주 매장이라면 네이버 플레이스 관리가 우선입니다. 반면 대형 베이커리, 스페셜티 로스터리, 디저트 답례품·케이크 예약, 원두 B2B 납품, 공간 대관처럼 객단가나 재방문 가치가 높은 카페일수록 공식 페이지 AEO·GEO 세팅 효율이 뚜렷합니다."
+            "text": "단순 테이크아웃 소형 매장보다는 주차·공간·베이커리·뷰 같은 뚜렷한 검색 조건이 있는 대형 카페나, 원두 납품·답례품·홀케이크 예약처럼 객단가가 높은 로스터리·디저트 매장에 가장 효율이 높습니다."
           }
         },
         {
           "@type": "Question",
-          "name": "카페 GEO 세팅에 어떤 정보가 들어가야 추천에 잘 걸리나요?",
+          "name": "기존 인스타그램 링크에 새 공식 원페이지를 연결해도 되나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "시그니처 메뉴와 가격·알레르기/디카페인 여부, 전용 주차 대수와 만차 시 대안, 콘센트·노트북·단체석·반려동물 동반 기준, 원두 납품·홀케이크 예약 조건 등 방문객이 실제로 AI에 묻는 조건형 데이터입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "인스타 계정만 있는데 원페이지로 공식 사이트를 만들어도 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "네. 인스타그램 게시물은 검색엔진과 AI가 체계적으로 읽기 어렵습니다. 60만 원 올인원 패키지로 브랜드 스토리·메뉴표·주차·대관·원두 납품 안내가 담긴 공식 원페이지를 제작해 검색엔진 3사에 등록해 드립니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "기존 메뉴판 사진만 보내드려도 작업 가능한가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "가능합니다. 보내주신 메뉴판 사진이나 메모의 핵심 메뉴명·가격·특징을 AI가 읽을 수 있는 HTML 텍스트 표로 옮기고 본문 일치 스키마와 FAQ로 정리합니다."
+            "text": "네. 인스타 프로필과 네이버 플레이스의 공식 웹사이트란에 연결해 두시면 손님 안내와 AI 검색 공식 출처 역할을 동시에 수행합니다."
           }
         }
       ]
@@ -85,102 +275,81 @@
 </head>
 <body>
   <header>
-    <div class="container nav">
-      <a class="brand" href="/">UZION <span>유지온 GEO</span></a>
-      <nav class="nav-links">
-        <a href="/guide">AEO·GEO 가이드</a>
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="유지온 UZION 홈">
+        <img src="/assets/uzion-mark.png" alt="유지온 UZION 로고 마크" width="32" height="32" />
+        <span>UZION<span class="brand-sub">AEO · GEO STUDIO</span></span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="/guide">1분 가이드</a>
+        <a href="/#pricing">가격·시세비교</a>
         <a href="/hospital">병원</a>
         <a href="/fitness">헬스·PT</a>
         <a href="/academy">학원</a>
-        <a href="/cafe" class="active">카페</a>
-        <a class="nav-cta" href="/#contact">무료 진단 요청</a>
+        <a href="/cafe" style="color:#2563eb;">카페</a>
+        <a href="/#audit-form" class="nav-cta">무료 진단서 요청</a>
       </nav>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="container">
-        <div class="breadcrumb"><a href="/">홈</a> &gt; 카페 AEO·GEO 마케팅·대행사</div>
-        <span class="eyebrow">대형 베이커리 · 로스터리 · 원두 납품 · 디저트 예약 카페 특화</span>
-        <h1>"주차 편한 대형 카페", "스페셜티 원두 납품"<br />조건 질문에 걸리는 카페 AEO·GEO 마케팅</h1>
-        <p class="hero-lead">
-          인스타그램 피드와 감성 사진만으로는 AI가 좌석·주차·디카페인·단체 주문·납품 조건을 정확히 답하기 어렵습니다.
-          유지온은 객단가가 높은 목적형 카페와 로스터리의 <strong>공식 정보·메뉴·공간 기준을 1회 정찰제</strong>로 구조화합니다.
-        </p>
+        <span class="eyebrow">대형 카페 · 로스터리 전용 AEO·GEO</span>
+        <h1>'주차 편한 대형 카페', '원두 납품 로스터리'<br />조건형 AI 검색에서 먼저 선택받기</h1>
+        <p class="lead">주말 나들이 고객의 조건 검색(주차·베이커리·애견동반·디카페인·단체석)과 B2B 원두 납품·홀케이크 예약 수요를 공식 도메인 구조화 데이터로 정확히 연결합니다.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/#contact">우리 카페 무료 진단 받기</a>
-          <a class="btn btn-outline" href="/#pricing">45·60만 원 구성 확인</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-label">Cafe Fit Check</div>
-        <h2>AEO·GEO 세팅이 특히 효과적인 카페 유형과 핵심 항목</h2>
-        <div class="grid-2">
-          <div class="card">
-            <h3>대형 베이커리 · 목적형 카페</h3>
-            <p>전용 주차 대수, 야외 테라스·루프탑, 노키즈/예스키즈, 반려동물 동반 구역, 빵 나오는 시간대를 명확히 표로 정리합니다.</p>
-          </div>
-          <div class="card">
-            <h3>로스터리 · 원두 B2B 납품</h3>
-            <p>블렌드별 향미 노트, 최소 주문 수량(MOQ), 샘플 신청 절차, 단가 문의 방식을 구조화해 창업자·사장님의 AI 검색에 노출시킵니다.</p>
-          </div>
-          <div class="card">
-            <h3>홀케이크 · 답례품 · 단체 예약</h3>
-            <p>최소 며칠 전 예약 필수인지, 픽업 시간, 알레르기·냉장 보관 안내, 기업 단체 주문 세금계산서 발급 여부를 FAQ로 반영합니다.</p>
-          </div>
-          <div class="card">
-            <h3>카공 · 모임 · 대관 특화</h3>
-            <p>콘센트 좌석 비중, 와이파이, 단체 테이블 수용 인원, 공간 대관 가능 요일과 기준 요금을 사실 기반으로 기록합니다.</p>
-          </div>
+          <a href="/#audit-form" class="btn btn-primary">무료 1장 기술 진단서 신청하기 (0원)</a>
+          <a href="/#pricing" class="btn btn-outline">시중 시세 대비 가격표 보기</a>
         </div>
       </div>
     </section>
 
     <section class="alt">
       <div class="container">
-        <div class="section-label">FAQ</div>
-        <h2>카페 AEO·GEO 마케팅 자주 묻는 질문</h2>
-        <div class="faq-list">
-          <details open>
-            <summary>일반 동네 테이크아웃 카페에도 GEO 마케팅이 꼭 필요한가요?</summary>
-            <p>저단가 테이크아웃 위주 매장이라면 네이버 플레이스 관리가 우선입니다. 반면 대형 베이커리, 스페셜티 로스터리, 디저트 답례품·케이크 예약, 원두 B2B 납품, 공간 대관처럼 객단가나 재방문 가치가 높은 카페일수록 공식 페이지 AEO·GEO 세팅 효율이 뚜렷합니다.</p>
-          </details>
-          <details>
-            <summary>카페 GEO 세팅에 어떤 정보가 들어가야 추천에 잘 걸리나요?</summary>
-            <p>시그니처 메뉴와 가격·알레르기/디카페인 여부, 전용 주차 대수와 만차 시 대안, 콘센트·노트북·단체석·반려동물 동반 기준, 원두 납품·홀케이크 예약 조건 등 방문객이 실제로 AI에 묻는 조건형 데이터입니다.</p>
-          </details>
-          <details>
-            <summary>인스타 계정만 있는데 원페이지로 공식 사이트를 만들어도 되나요?</summary>
-            <p>네. 인스타그램 게시물은 검색엔진과 AI가 체계적으로 읽기 어렵습니다. 60만 원 올인원 패키지로 브랜드 스토리·메뉴표·주차·대관·원두 납품 안내가 담긴 공식 원페이지를 제작해 검색엔진 3사에 등록해 드립니다.</p>
-          </details>
-          <details>
-            <summary>기존 메뉴판 사진만 보내드려도 작업 가능한가요?</summary>
-            <p>가능합니다. 보내주신 메뉴판 사진이나 메모의 핵심 메뉴명·가격·특징을 AI가 읽을 수 있는 HTML 텍스트 표로 옮기고 본문 일치 스키마와 FAQ로 정리합니다.</p>
-          </details>
+        <h2>핵심 세팅 항목 (CafeOrCoffeeShop 스키마 기반)</h2>
+        <div class="card" style="margin-top:16px;">
+          <ul class="plan-list" style="margin-bottom:0;">
+            <li>주차 대수, 키즈/노키즈존, 애견 동반 구역, 디카페인·논커피, 단체석 및 대관 조건을 HTML 텍스트·표로 구조화</li><li>로스터리 카페의 경우 B2B 원두 납품 단가 기준·샘플 신청·최소 주문량 FAQ 별도 구성</li><li>CafeOrCoffeeShop JSON-LD 스키마와 네이버 플레이스·인스타그램 정보 정합성 정비</li><li>홈페이지가 없는 대형 카페·로스터리는 60만 원 AI 공식 원페이지로 월 호스팅비 없이 구축</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+          <div class="faq-item"><div class="faq-q">Q. 동네 일반 카페도 GEO 세팅이 필요한가요?</div><div class="faq-a">단순 테이크아웃 소형 매장보다는 주차·공간·베이커리·뷰 같은 뚜렷한 검색 조건이 있는 대형 카페나, 원두 납품·답례품·홀케이크 예약처럼 객단가가 높은 로스터리·디저트 매장에 가장 효율이 높습니다.</div></div><div class="faq-item"><div class="faq-q">Q. 기존 인스타그램 링크에 새 공식 원페이지를 연결해도 되나요?</div><div class="faq-a">네. 인스타 프로필과 네이버 플레이스의 공식 웹사이트란에 연결해 두시면 손님 안내와 AI 검색 공식 출처 역할을 동시에 수행합니다.</div></div>
+        </div>
+        <div style="margin-top:28px;text-align:center;">
+          <a href="/#audit-form" class="btn btn-primary">우리 업체 무료 진단 요청하기</a>
         </div>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong style="color:var(--navy);">유지온 (UZION)</strong> · uzionlab.com<br />
-        월정액 없는 1회 단발 AEO·GEO 세팅 · AI 원페이지 제작
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="/assets/uzion-mark.png" alt="유지온 로고" width="30" height="30" />
+            <span>유지온 (UZION)</span>
+          </div>
+          <p>월정액 약정 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오</p>
+          <p style="margin-top:6px;">공식 이메일: <a href="mailto:contact.uzion@gmail.com" style="color:#93c5fd;">contact.uzion@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="/">홈</a>
+          <a href="/guide">AEO·GEO 1분 가이드</a>
+          <a href="/hospital">병원</a>
+          <a href="/fitness">헬스·PT</a>
+          <a href="/academy">학원</a>
+          <a href="/cafe">카페</a>
+          <a href="/#audit-form">무료 진단 요청</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="/">홈</a>
-        <a href="/guide">AEO·GEO 가이드</a>
-        <a href="/hospital">병원 GEO</a>
-        <a href="/fitness">헬스·PT GEO</a>
-        <a href="/academy">학원 GEO</a>
-        <a href="/cafe">카페 GEO</a>
-        <a href="/llms.txt">llms.txt</a>
-        <a href="/robots.txt">robots.txt</a>
+      <div class="footer-copy">
+        © 2026 유지온(UZION). All rights reserved. · AI 검색(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 특정 순위 100% 보장은 불가하며, 공식 스키마 검증 통과 기록과 날짜별 답변 기록표로 투명하게 진행합니다.
       </div>
     </div>
   </footer>

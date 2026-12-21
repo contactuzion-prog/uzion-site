@@ -3,78 +3,268 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>병원 GEO 마케팅 · 대행사 추천 | 의료법 준수 1회 45~60만 원 - 유지온(UZION)</title>
-  <meta name="description" content="치과·한의원·피부과·의원을 위한 병원 AEO·GEO 마케팅 대행사 유지온. 의료법 제56조 기준에 맞춰 환자 후기·보장 표현을 배제하고 진료비·야간진료·주차·FAQ를 고객 도메인에 구조화합니다." />
+  <title>병원·의원 AEO·GEO 마케팅 — 의료법 준수 1회 정찰제 | 유지온 (UZION)</title>
+  <meta name="description" content="치과·한의원·이비인후과·피부과·정형외과를 위한 의료법 제56조 준수 AEO·GEO 세팅. 진료과목·비급여·야간/토요 진료 FAQ와 MedicalClinic JSON-LD 스키마 구축." />
   <link rel="canonical" href="https://uzionlab.com/hospital" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="/style.css" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="유지온 (UZION)" />
+  <meta property="og:title" content="병원·의원 AEO·GEO 마케팅 — 의료법 준수 1회 정찰제 | 유지온 (UZION)" />
+  <meta property="og:description" content="치과·한의원·이비인후과·피부과·정형외과를 위한 의료법 제56조 준수 AEO·GEO 세팅. 진료과목·비급여·야간/토요 진료 FAQ와 MedicalClinic JSON-LD 스키마 구축." />
+  <meta property="og:url" content="https://uzionlab.com/hospital" />
+  <meta property="og:image" content="https://uzionlab.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="병원·의원 AEO·GEO 마케팅 — 의료법 준수 1회 정찰제 | 유지온 (UZION)" />
+  <meta name="twitter:description" content="치과·한의원·이비인후과·피부과·정형외과를 위한 의료법 제56조 준수 AEO·GEO 세팅. 진료과목·비급여·야간/토요 진료 FAQ와 MedicalClinic JSON-LD 스키마 구축." />
+  <meta name="twitter:image" content="https://uzionlab.com/assets/og-image.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #334155;
+      --heading: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; color: var(--heading); font-size: 18px; letter-spacing: 0.04em;
+    }
+    .brand img { width: 32px; height: 32px; object-fit: contain; display: block; }
+    .brand-sub { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; display: block; line-height: 1; margin-top: 2px; }
+    nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text); flex-wrap: wrap; }
+    nav a:hover { color: var(--primary); }
+    .nav-cta {
+      background: var(--heading); color: #fff !important;
+      padding: 9px 16px; border-radius: 9px; font-size: 13.5px; font-weight: 700;
+      transition: background 0.15s;
+    }
+    .nav-cta:hover { background: var(--primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 700; font-size: 15px;
+      cursor: pointer; border: none; transition: all 0.15s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--heading); border: 1.5px solid #cbd5e1; }
+    .btn-outline:hover { border-color: var(--heading); background: var(--surface); }
+
+    section { padding: 68px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 12.5px; font-weight: 800;
+      color: var(--primary); background: var(--primary-soft);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 800; color: var(--heading); line-height: 1.25; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: var(--heading); line-height: 1.3; margin-bottom: 12px; letter-spacing: -0.015em; }
+    h3 { font-size: 18px; font-weight: 800; color: var(--heading); margin-bottom: 8px; }
+    .lead { font-size: 16.5px; color: var(--text); margin-top: 14px; max-width: 740px; }
+    .sub-desc { font-size: 15px; color: var(--muted); margin-bottom: 28px; max-width: 760px; }
+
+    .hero { padding: 64px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 24px; text-align: center;
+    }
+    .hero-card img { width: 170px; max-width: 100%; height: auto; margin: 0 auto 14px; display: block; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .hero-badge {
+      font-size: 12.5px; font-weight: 700; color: var(--heading);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 8px;
+    }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--heading); color: #fff; font-weight: 700; font-size: 13.5px; }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td { background: var(--primary-soft); color: var(--heading); font-weight: 700; }
+    .price-emph { color: var(--primary); font-weight: 800; font-size: 15.5px; }
+    .save-pill {
+      display: inline-block; background: var(--accent-green-soft); color: var(--accent-green);
+      border: 1px solid #a7f3d0; font-size: 11.5px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; margin-top: 4px;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 26px 22px; display: flex; flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 12px 28px -12px rgba(37, 99, 235, 0.22);
+      position: relative;
+    }
+    .plan-tag {
+      display: inline-block; align-self: flex-start;
+      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .card.featured .plan-tag { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .market-ref {
+      font-size: 12.5px; color: var(--muted); margin-top: 10px;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .market-ref .ref-val { text-decoration: line-through; color: #94a3b8; }
+    .plan-price { font-size: 32px; font-weight: 800; color: var(--heading); line-height: 1.15; margin: 6px 0 4px; }
+    .plan-price span { font-size: 14px; font-weight: 600; color: var(--muted); }
+    .benefit-box {
+      background: var(--accent-green-soft); border: 1px solid #a7f3d0; color: #065f46;
+      border-radius: 10px; padding: 9px 12px; font-size: 12.5px; font-weight: 700; margin: 12px 0 16px;
+    }
+    .plan-list { list-style: none; margin: 0 0 20px; flex-grow: 1; }
+    .plan-list li {
+      font-size: 13.8px; padding: 6px 0 6px 20px; position: relative;
+      border-bottom: 1px dashed #eef2f7;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 6px;
+      color: var(--primary); font-weight: 800;
+    }
+    .note-box {
+      margin-top: 20px; background: #fff; border: 1px solid var(--border);
+      border-left: 4px solid var(--primary); border-radius: 0 12px 12px 0;
+      padding: 14px 18px; font-size: 13.5px; color: var(--text);
+    }
+
+    .ind-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; transition: border-color 0.15s, transform 0.15s;
+    }
+    .ind-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .ind-link { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700; color: var(--primary); }
+
+    .check-item {
+      background: #fff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .check-num { font-size: 12px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+
+    .form-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: start; }
+    .form-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 26px; box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.18);
+    }
+    .field { margin-bottom: 15px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
+    .req { color: #dc2626; }
+    .field input[type="text"],
+    .field input[type="email"],
+    .field input[type="url"],
+    .field select,
+    .field textarea {
+      width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      font-size: 14px; font-family: inherit; color: var(--heading); background: #fff;
+      transition: border-color 0.15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--primary);
+    }
+    .field input:disabled { background: #f1f5f9; color: #94a3b8; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .checkbox-row { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text); margin-top: 8px; cursor: pointer; }
+    .checkbox-row input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; }
+    .form-status {
+      display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px;
+      font-size: 14px; font-weight: 600;
+    }
+    .form-status.ok { display: block; background: var(--accent-green-soft); color: #065f46; border: 1px solid #a7f3d0; }
+    .form-status.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+    .faq-q { font-size: 15.5px; font-weight: 800; color: var(--heading); margin-bottom: 6px; }
+    .faq-a { font-size: 14.3px; color: var(--text); }
+
+    footer {
+      background: #0f172a; color: #cbd5e1; padding: 42px 0; font-size: 13.5px;
+    }
+    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 17px; margin-bottom: 8px; }
+    .footer-brand img { width: 30px; height: 30px; background: #fff; border-radius: 7px; padding: 3px; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; text-decoration: underline; }
+    .footer-copy { margin-top: 22px; padding-top: 16px; border-top: 1px solid #1e293b; font-size: 12px; color: #94a3b8; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, .grid-2, .grid-4, .form-grid, .field-row { grid-template-columns: 1fr; }
+      nav { gap: 10px; font-size: 13px; }
+      .nav-cta { display: none; }
+    }
+
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Service",
-      "name": "병원 AEO·GEO 마케팅 세팅",
+      "name": "유지온 병원 · 의원 전용 AEO·GEO 세팅",
       "provider": {
-        "@id": "https://uzionlab.com/#org"
+        "@type": "ProfessionalService",
+        "name": "유지온 (UZION)",
+        "url": "https://uzionlab.com/"
       },
-      "serviceType": "병의원 AI 검색 최적화(AEO·GEO)",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "치과, 한의원, 피부과, 성형외과, 정형외과, 내과 등 병의원"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "KR"
-      },
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "기존 병원 홈페이지 단발 AEO·GEO 세팅",
-          "price": "450000",
-          "priceCurrency": "KRW"
-        },
-        {
-          "@type": "Offer",
-          "name": "병원 AI 원페이지 제작 + AEO·GEO 올인원",
-          "price": "600000",
-          "priceCurrency": "KRW"
-        }
-      ]
+      "areaServed": "KR",
+      "url": "https://uzionlab.com/hospital",
+      "description": "치과·한의원·이비인후과·피부과·정형외과를 위한 의료법 제56조 준수 AEO·GEO 세팅. 진료과목·비급여·야간/토요 진료 FAQ와 MedicalClinic JSON-LD 스키마 구축."
     },
     {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "병원 GEO 마케팅은 의료법 위반 위험이 없나요?",
+          "name": "병원 홈페이지 수정 시 의료법 위반 위험은 없나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "유지온은 의료법 제56조 취지에 맞춰 치료 효과 보장, 최상급 표현, 비교·비방 문구, 환자 경험담형 과장 문구를 사용하지 않습니다. 비급여 진료 안내, 진료시간, 야간·공휴일 진료, 의료진 이력, 주차 등 객관적 정보 글로서리와 FAQ 중심으로만 구성합니다."
+            "text": "유지온은 객관적 사실(진료과목, 운영시간, 주차, 검사 장비, 초진 절차, 예약 방식) 중심의 정보성 FAQ만 작성하며, 치료 결과 보장·비교 과장 표현을 원천 배제합니다."
           }
         },
         {
           "@type": "Question",
-          "name": "병원 홈페이지에서 AI가 가장 자주 놓치는 정보는 무엇인가요?",
+          "name": "외주 유지보수사가 따로 있는 병원도 45만 원 세팅이 가능한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "이미지 파일로 올라간 비급여 진료비표, 장비 소개 통이미지, 지도 캡처뿐인 주차·오시는 길 정보, 네이버 플레이스와 다른 진료시간 표기입니다. 이를 HTML 텍스트·비교표와 본문 일치 스키마로 정리하면 AI의 오답·누락을 줄이는 데 도움이 됩니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "외주 제작사 때문에 병원 홈페이지 관리자 아이디를 주기 어렵습니다.",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "관리자 계정 공유 없이도 진행 가능합니다. 병원 맞춤형 JSON-LD 스키마 코드, robots.txt·llms.txt 가이드, 본문 교체용 텍스트·FAQ 원고를 완성 패키지로 전달해 기존 제작사가 그대로 붙여넣기만 하도록 지원합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "병원 GEO 마케팅 비용과 반영 기간은 어느 정도인가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "기존 홈페이지 세팅은 1회 45만 원, 신규 원페이지 제작 결합은 1회 60만 원 정찰제입니다. 크롤러 재수집은 보통 2~4주, AI 답변 반영과 외부 정보 누적은 업종·경쟁 상황에 따라 약 1~3개월 단위로 확인합니다."
+            "text": "네. 관리자 계정을 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·llms.txt·sitemap.xml 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다."
           }
         }
       ]
@@ -85,123 +275,81 @@
 </head>
 <body>
   <header>
-    <div class="container nav">
-      <a class="brand" href="/">UZION <span>유지온 GEO</span></a>
-      <nav class="nav-links">
-        <a href="/guide">AEO·GEO 가이드</a>
-        <a href="/hospital" class="active">병원</a>
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="유지온 UZION 홈">
+        <img src="/assets/uzion-mark.png" alt="유지온 UZION 로고 마크" width="32" height="32" />
+        <span>UZION<span class="brand-sub">AEO · GEO STUDIO</span></span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="/guide">1분 가이드</a>
+        <a href="/#pricing">가격·시세비교</a>
+        <a href="/hospital" style="color:#2563eb;">병원</a>
         <a href="/fitness">헬스·PT</a>
         <a href="/academy">학원</a>
         <a href="/cafe">카페</a>
-        <a class="nav-cta" href="/#contact">무료 진단 요청</a>
+        <a href="/#audit-form" class="nav-cta">무료 진단서 요청</a>
       </nav>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="container">
-        <div class="breadcrumb"><a href="/">홈</a> &gt; 병원 AEO·GEO 마케팅·대행사</div>
-        <span class="eyebrow">치과 · 한의원 · 피부과 · 동네 의원 특화</span>
-        <h1>의료법 제56조 기준을 지키는<br />1회 정찰제 병원 AEO·GEO 마케팅</h1>
-        <p class="hero-lead">
-          환자들이 "구월동 야간 진료 치과", "송도 비급여 도수치료 비용"을 챗GPT와 네이버 AI 브리핑에 묻기 시작했습니다.
-          유지온은 과장·후기형 마케팅 대신 <strong>객관적 진료 정보·비급여표 텍스트화·정보형 FAQ</strong>를 병원 자사 도메인에 구조화합니다.
-        </p>
+        <span class="eyebrow">병원 · 의원 전용 AEO·GEO</span>
+        <h1>환자가 AI에 '동네 병원'을 물을 때,<br />정확한 진료 정보로 인용되는 병원 세팅</h1>
+        <p class="lead">치과·한의원·이비인후과·피부과·정형외과 원장님을 위해 의료법 제56조(과장·치료효과 보장 금지)를 준수하는 사실 기반 FAQ와 MedicalClinic 스키마를 1회 45만 원 정찰제로 구축합니다.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="/#contact">우리 병원 무료 진단 받기</a>
-          <a class="btn btn-outline" href="/#pricing">45·60만 원 구성 확인</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-label">Hospital Checklist</div>
-        <h2>병원 홈페이지에서 흔히 발견되는 AI 누락 원인 4가지</h2>
-        <p class="section-desc">검색엔진과 AI가 병원 정보를 잘못 브리핑하거나 경쟁 의원만 추천하는 주요 기술 결함입니다.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>점검 항목</th>
-                <th>병원 사이트에서 자주 보이는 상태</th>
-                <th>유지온 세팅 방식</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>비급여 · 진료 과목표</strong></td>
-                <td>디자인 포스터·통이미지 파일로만 업로드되어 텍스트 검색 불가</td>
-                <td>드래그·검색 가능한 HTML 표와 진료과목별 간략 설명으로 재작성</td>
-              </tr>
-              <tr>
-                <td><strong>진료시간 · 주차 · 위치</strong></td>
-                <td>홈페이지, 네이버 플레이스, 블로그 안내 시간이 서로 다름</td>
-                <td>점심시간·토요일·야간진료·주차 조건을 수치까지 통일해 스키마 반영</td>
-              </tr>
-              <tr>
-                <td><strong>의료광고 표현 리스크</strong></td>
-                <td>최상급·확정 표현이나 환자 체험형 문구를 AI가 인용하거나 누락</td>
-                <td>의료법 제56조 준수 원칙에 따라 중립적 정보 글로서리 + FAQ 구성</td>
-              </tr>
-              <tr>
-                <td><strong>예약·내원 사전 질문</strong></td>
-                <td>"초진 준비물", "임플란트 상담 소요 시간" 같은 질문 답변 부재</td>
-                <td>지역 환자 실 질문 10~15개를 두괄식 2~3문장 FAQ와 스키마로 일치 반영</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="callout">
-          <strong>실제 AI 질문 예시 (진단 대상):</strong>
-          "OO동 야간 진료 가능한 치과 정보 알려줘", "OO역 근처 주차 편한 정형외과 추천 기준", "OO한의원 진료시간과 추나요법 예약 방법" 등 지역 + 진료 조건 질문 3~5개로 작업 전후를 기록합니다.
+          <a href="/#audit-form" class="btn btn-primary">무료 1장 기술 진단서 신청하기 (0원)</a>
+          <a href="/#pricing" class="btn btn-outline">시중 시세 대비 가격표 보기</a>
         </div>
       </div>
     </section>
 
     <section class="alt">
       <div class="container">
-        <div class="section-label">FAQ</div>
-        <h2>병원 AEO·GEO 마케팅 자주 묻는 질문</h2>
-        <div class="faq-list">
-          <details open>
-            <summary>병원 GEO 마케팅은 의료법 위반 위험이 없나요?</summary>
-            <p>유지온은 의료법 제56조 취지에 맞춰 치료 효과 보장, 최상급 표현, 비교·비방 문구, 환자 경험담형 과장 문구를 사용하지 않습니다. 비급여 진료 안내, 진료시간, 야간·공휴일 진료, 의료진 이력, 주차 등 객관적 정보 글로서리와 FAQ 중심으로만 구성합니다.</p>
-          </details>
-          <details>
-            <summary>병원 홈페이지에서 AI가 가장 자주 놓치는 정보는 무엇인가요?</summary>
-            <p>이미지 파일로 올라간 비급여 진료비표, 장비 소개 통이미지, 지도 캡처뿐인 주차·오시는 길 정보, 네이버 플레이스와 다른 진료시간 표기입니다. 이를 HTML 텍스트·비교표와 본문 일치 스키마로 정리하면 AI의 오답·누락을 줄이는 데 도움이 됩니다.</p>
-          </details>
-          <details>
-            <summary>외주 제작사 때문에 병원 홈페이지 관리자 아이디를 주기 어렵습니다.</summary>
-            <p>관리자 계정 공유 없이도 진행 가능합니다. 병원 맞춤형 JSON-LD 스키마 코드, robots.txt·llms.txt 가이드, 본문 교체용 텍스트·FAQ 원고를 완성 패키지로 전달해 기존 제작사가 그대로 붙여넣기만 하도록 지원합니다.</p>
-          </details>
-          <details>
-            <summary>병원 GEO 마케팅 비용과 반영 기간은 어느 정도인가요?</summary>
-            <p>기존 홈페이지 세팅은 1회 45만 원, 신규 원페이지 제작 결합은 1회 60만 원 정찰제입니다. 크롤러 재수집은 보통 2~4주, AI 답변 반영과 외부 정보 누적은 업종·경쟁 상황에 따라 약 1~3개월 단위로 확인합니다.</p>
-          </details>
+        <h2>핵심 세팅 항목 (MedicalClinic 스키마 기반)</h2>
+        <div class="card" style="margin-top:16px;">
+          <ul class="plan-list" style="margin-bottom:0;">
+            <li>진료시간·토요일/야간 진료·점심시간·주차 안내를 AI가 오해 없이 읽는 MedicalClinic JSON-LD 구축</li><li>치료 효과 보장·최고·최초 등 의료법 위반 표현을 배제한 사실 기반 환자 FAQ 10~15개 작성</li><li>이미지로만 올려둔 진료 안내·비급여 항목·의료진 경력을 검색 가능한 HTML 텍스트와 표로 보강</li><li>구글·빙(챗GPT)·네이버 3사 사이트맵 등록 및 네이버 플레이스 정보 정합성 점검</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2>자주 묻는 질문</h2>
+        <div class="faq-list" style="margin-top:16px;">
+          <div class="faq-item"><div class="faq-q">Q. 병원 홈페이지 수정 시 의료법 위반 위험은 없나요?</div><div class="faq-a">유지온은 객관적 사실(진료과목, 운영시간, 주차, 검사 장비, 초진 절차, 예약 방식) 중심의 정보성 FAQ만 작성하며, 치료 결과 보장·비교 과장 표현을 원천 배제합니다.</div></div><div class="faq-item"><div class="faq-q">Q. 외주 유지보수사가 따로 있는 병원도 45만 원 세팅이 가능한가요?</div><div class="faq-a">네. 관리자 계정을 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·llms.txt·sitemap.xml 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다.</div></div>
+        </div>
+        <div style="margin-top:28px;text-align:center;">
+          <a href="/#audit-form" class="btn btn-primary">우리 업체 무료 진단 요청하기</a>
         </div>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong style="color:var(--navy);">유지온 (UZION)</strong> · uzionlab.com<br />
-        월정액 없는 1회 단발 AEO·GEO 세팅 · AI 원페이지 제작
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="/assets/uzion-mark.png" alt="유지온 로고" width="30" height="30" />
+            <span>유지온 (UZION)</span>
+          </div>
+          <p>월정액 약정 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오</p>
+          <p style="margin-top:6px;">공식 이메일: <a href="mailto:contact.uzion@gmail.com" style="color:#93c5fd;">contact.uzion@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="/">홈</a>
+          <a href="/guide">AEO·GEO 1분 가이드</a>
+          <a href="/hospital">병원</a>
+          <a href="/fitness">헬스·PT</a>
+          <a href="/academy">학원</a>
+          <a href="/cafe">카페</a>
+          <a href="/#audit-form">무료 진단 요청</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="/">홈</a>
-        <a href="/guide">AEO·GEO 가이드</a>
-        <a href="/hospital">병원 GEO</a>
-        <a href="/fitness">헬스·PT GEO</a>
-        <a href="/academy">학원 GEO</a>
-        <a href="/cafe">카페 GEO</a>
-        <a href="/llms.txt">llms.txt</a>
-        <a href="/robots.txt">robots.txt</a>
+      <div class="footer-copy">
+        © 2026 유지온(UZION). All rights reserved. · AI 검색(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 특정 순위 100% 보장은 불가하며, 공식 스키마 검증 통과 기록과 날짜별 답변 기록표로 투명하게 진행합니다.
       </div>
     </div>
   </footer>

@@ -3,31 +3,255 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AEO·GEO 뜻과 차이, 왜 필요한가? | 기대효과·현실적 한계 가이드 - 유지온(UZION)</title>
-  <meta name="description" content="SEO·AEO·GEO 차이를 10초 만에 이해하는 비교표. 소상공인·병원·헬스·학원·카페에 AEO·GEO가 필요한 이유, 현실적인 기대효과, 구글·네이버 공식 기준과 보장 불가 범위까지 투명하게 설명합니다." />
+  <title>AEO·GEO 1분 안내 가이드 — 뜻·기대효과·현실적 한계 | 유지온 (UZION)</title>
+  <meta name="description" content="초보 사장님·원장님을 위한 SEO·AEO·GEO 차이, AI 검색 최적화의 실제 기대효과와 1위 보장 불가 등 현실적 한계를 1분 안에 정리했습니다." />
   <link rel="canonical" href="https://uzionlab.com/guide" />
-  <meta property="og:type" content="article" />
-  <meta property="og:title" content="AEO·GEO 뜻과 차이, 왜 필요한가? - 유지온(UZION)" />
-  <meta property="og:description" content="AEO·GEO 개념부터 필요성, 현실적인 기대효과, 블로그 광고와의 차이까지 한 페이지로 정리했습니다." />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="유지온 (UZION)" />
+  <meta property="og:title" content="AEO·GEO 1분 안내 가이드 — 뜻·기대효과·현실적 한계 | 유지온 (UZION)" />
+  <meta property="og:description" content="초보 사장님·원장님을 위한 SEO·AEO·GEO 차이, AI 검색 최적화의 실제 기대효과와 1위 보장 불가 등 현실적 한계를 1분 안에 정리했습니다." />
   <meta property="og:url" content="https://uzionlab.com/guide" />
-  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
-  <link rel="stylesheet" href="/style.css" />
+  <meta property="og:image" content="https://uzionlab.com/assets/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="AEO·GEO 1분 안내 가이드 — 뜻·기대효과·현실적 한계 | 유지온 (UZION)" />
+  <meta name="twitter:description" content="초보 사장님·원장님을 위한 SEO·AEO·GEO 차이, AI 검색 최적화의 실제 기대효과와 1위 보장 불가 등 현실적 한계를 1분 안에 정리했습니다." />
+  <meta name="twitter:image" content="https://uzionlab.com/assets/og-image.png" />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #334155;
+      --heading: #0f172a;
+      --muted: #64748b;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+    header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-wrap {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; color: var(--heading); font-size: 18px; letter-spacing: 0.04em;
+    }
+    .brand img { width: 32px; height: 32px; object-fit: contain; display: block; }
+    .brand-sub { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; display: block; line-height: 1; margin-top: 2px; }
+    nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text); flex-wrap: wrap; }
+    nav a:hover { color: var(--primary); }
+    .nav-cta {
+      background: var(--heading); color: #fff !important;
+      padding: 9px 16px; border-radius: 9px; font-size: 13.5px; font-weight: 700;
+      transition: background 0.15s;
+    }
+    .nav-cta:hover { background: var(--primary); }
+
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 700; font-size: 15px;
+      cursor: pointer; border: none; transition: all 0.15s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--heading); border: 1.5px solid #cbd5e1; }
+    .btn-outline:hover { border-color: var(--heading); background: var(--surface); }
+
+    section { padding: 68px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 12.5px; font-weight: 800;
+      color: var(--primary); background: var(--primary-soft);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 800; color: var(--heading); line-height: 1.25; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: var(--heading); line-height: 1.3; margin-bottom: 12px; letter-spacing: -0.015em; }
+    h3 { font-size: 18px; font-weight: 800; color: var(--heading); margin-bottom: 8px; }
+    .lead { font-size: 16.5px; color: var(--text); margin-top: 14px; max-width: 740px; }
+    .sub-desc { font-size: 15px; color: var(--muted); margin-bottom: 28px; max-width: 760px; }
+
+    .hero { padding: 64px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 24px; text-align: center;
+    }
+    .hero-card img { width: 170px; max-width: 100%; height: auto; margin: 0 auto 14px; display: block; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .hero-badge {
+      font-size: 12.5px; font-weight: 700; color: var(--heading);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 8px;
+    }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--heading); color: #fff; font-weight: 700; font-size: 13.5px; }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td { background: var(--primary-soft); color: var(--heading); font-weight: 700; }
+    .price-emph { color: var(--primary); font-weight: 800; font-size: 15.5px; }
+    .save-pill {
+      display: inline-block; background: var(--accent-green-soft); color: var(--accent-green);
+      border: 1px solid #a7f3d0; font-size: 11.5px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; margin-top: 4px;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 26px 22px; display: flex; flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 12px 28px -12px rgba(37, 99, 235, 0.22);
+      position: relative;
+    }
+    .plan-tag {
+      display: inline-block; align-self: flex-start;
+      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .card.featured .plan-tag { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .market-ref {
+      font-size: 12.5px; color: var(--muted); margin-top: 10px;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .market-ref .ref-val { text-decoration: line-through; color: #94a3b8; }
+    .plan-price { font-size: 32px; font-weight: 800; color: var(--heading); line-height: 1.15; margin: 6px 0 4px; }
+    .plan-price span { font-size: 14px; font-weight: 600; color: var(--muted); }
+    .benefit-box {
+      background: var(--accent-green-soft); border: 1px solid #a7f3d0; color: #065f46;
+      border-radius: 10px; padding: 9px 12px; font-size: 12.5px; font-weight: 700; margin: 12px 0 16px;
+    }
+    .plan-list { list-style: none; margin: 0 0 20px; flex-grow: 1; }
+    .plan-list li {
+      font-size: 13.8px; padding: 6px 0 6px 20px; position: relative;
+      border-bottom: 1px dashed #eef2f7;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 6px;
+      color: var(--primary); font-weight: 800;
+    }
+    .note-box {
+      margin-top: 20px; background: #fff; border: 1px solid var(--border);
+      border-left: 4px solid var(--primary); border-radius: 0 12px 12px 0;
+      padding: 14px 18px; font-size: 13.5px; color: var(--text);
+    }
+
+    .ind-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; transition: border-color 0.15s, transform 0.15s;
+    }
+    .ind-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .ind-link { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700; color: var(--primary); }
+
+    .check-item {
+      background: #fff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .check-num { font-size: 12px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+
+    .form-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: start; }
+    .form-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 26px; box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.18);
+    }
+    .field { margin-bottom: 15px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
+    .req { color: #dc2626; }
+    .field input[type="text"],
+    .field input[type="email"],
+    .field input[type="url"],
+    .field select,
+    .field textarea {
+      width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      font-size: 14px; font-family: inherit; color: var(--heading); background: #fff;
+      transition: border-color 0.15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--primary);
+    }
+    .field input:disabled { background: #f1f5f9; color: #94a3b8; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .checkbox-row { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text); margin-top: 8px; cursor: pointer; }
+    .checkbox-row input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; }
+    .form-status {
+      display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px;
+      font-size: 14px; font-weight: 600;
+    }
+    .form-status.ok { display: block; background: var(--accent-green-soft); color: #065f46; border: 1px solid #a7f3d0; }
+    .form-status.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+    .faq-q { font-size: 15.5px; font-weight: 800; color: var(--heading); margin-bottom: 6px; }
+    .faq-a { font-size: 14.3px; color: var(--text); }
+
+    footer {
+      background: #0f172a; color: #cbd5e1; padding: 42px 0; font-size: 13.5px;
+    }
+    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 17px; margin-bottom: 8px; }
+    .footer-brand img { width: 30px; height: 30px; background: #fff; border-radius: 7px; padding: 3px; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; text-decoration: underline; }
+    .footer-copy { margin-top: 22px; padding-top: 16px; border-top: 1px solid #1e293b; font-size: 12px; color: #94a3b8; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, .grid-2, .grid-4, .form-grid, .field-row { grid-template-columns: 1fr; }
+      nav { gap: 10px; font-size: 13px; }
+      .nav-cta { display: none; }
+    }
+
+  </style>
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Article",
-      "headline": "AEO·GEO 뜻과 차이, 왜 필요한가? 기대효과와 현실적 한계 정리",
-      "description": "SEO·AEO·GEO의 차이를 쉽게 비교하고, 지역 사업자·병원·헬스·학원·카페에 AEO·GEO가 필요한 이유와 현실적인 기대효과 및 공식 검색엔진 기준을 안내합니다.",
+      "headline": "AEO·GEO 1분 안내 가이드 — 개념, 필요성, 기대효과, 현실적 한계",
       "author": {
-        "@id": "https://uzionlab.com/#org"
+        "@type": "Organization",
+        "name": "유지온 (UZION)",
+        "url": "https://uzionlab.com/"
       },
       "publisher": {
-        "@id": "https://uzionlab.com/#org"
+        "@type": "Organization",
+        "name": "유지온 (UZION)",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://uzionlab.com/assets/uzion-logo.png"
+        }
       },
-      "datePublished": "2026-12-22",
-      "dateModified": "2026-12-22",
       "mainEntityOfPage": "https://uzionlab.com/guide"
     },
     {
@@ -35,42 +259,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "AEO와 GEO 중 하나만 해도 되나요?",
+          "name": "SEO, AEO, GEO의 차이는 무엇인가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "둘은 분리하기보다 함께 세팅하는 편이 훨씬 효율적입니다. AEO로 고객 질문에 대한 2~3문장 직답 FAQ·비교표 재료를 만들고, GEO로 검색·AI 크롤러 허용, 본문 일치 스키마, 플레이스·외부 채널 정보 통일까지 맞춰야 실제 추천 문단에 인용될 가능성이 높아집니다."
+            "text": "SEO는 검색 결과 목록 상단에 링크를 올리는 작업, AEO는 질문에 2~3문장으로 바로 답하는 FAQ·표 재료를 만드는 작업, GEO는 챗GPT·퍼플렉시티·네이버 AI 브리핑이 우리 업체를 신뢰하고 추천 문단에 인용하도록 크롤러·스키마·정보 일치를 정비하는 작업입니다."
           }
         },
         {
           "@type": "Question",
-          "name": "llms.txt나 JSON-LD 스키마만 넣으면 바로 AI 추천에 뜨나요?",
+          "name": "llms.txt 파일 하나만 올리면 AI 검색에 바로 뜨나요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "아닙니다. 구글 공식 가이드에서도 AI 검색만을 위한 특수 태그나 llms.txt만으로 자동 노출이 보장되지 않으며, 결국 독창적인 본문 정보와 정상적인 크롤링·색인, 정확한 사업장 정보가 핵심이라고 명시합니다. 유지온은 기술 파일만 던져주지 않고 통이미지 텍스트화, 가격·특징 비교표, 실전 FAQ까지 본문 중심으로 함께 정비합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "네이버 AI 브리핑에도 홈페이지 AEO·GEO가 도움이 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "네. 네이버 AI 브리핑은 네이버 서치어드바이저 색인과 블로그·플레이스 등 네이버 생태계 정보를 함께 참고합니다. 공식 홈페이지에 정확한 기준 정보를 정리하고 네이버 서치어드바이저에 등록한 뒤, 플레이스·블로그 소개 문구와 수치(운영시간·가격·주차)를 통일하면 오정보와 누락을 줄이는 데 유리합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "블로그 체험단이나 키워드 광고 대신 AEO·GEO만 하면 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "역할이 다릅니다. 파워링크·체험단은 돈을 쓰는 즉시 단기 노출을 얻는 방식이고, AEO·GEO는 예산을 멈춰도 자사 도메인에 남아 AI 검색과 방문객 설득의 기본 체력을 만들어 주는 자산 구축 작업입니다. 단기 홍보가 필요한 시기에는 병행하되, 매달 광고비에만 의존하지 않도록 공식 기준 페이지를 먼저 세팅해 두는 것이 안전합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "세팅 후 효과는 언제, 어떻게 확인할 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "구글·빙·네이버 크롤러 재수집과 색인 반영에는 보통 2~4주, 콘텐츠 신뢰도와 외부 인용 누적에는 약 1~3개월이 걸립니다. 유지온은 작업 전후 공식 스키마 검증 캡처, 날짜·질문·AI별 원문 기록 5칸 시트, 희망 시 GA4 AI 유입 출처 추적을 통해 과장 없이 변화를 확인하실 수 있도록 돕습니다."
+            "text": "아니요. llms.txt는 AI 에이전트를 돕는 요약 안내 파일일 뿐 단독 필수·보장 요소가 아닙니다. 통이미지 속 정보를 HTML 텍스트와 표로 옮기고, 본문과 일치하는 JSON-LD 스키마와 네이버 플레이스 정합성을 함께 갖춰야 실질적인 효과가 나타납니다."
           }
         }
       ]
@@ -81,257 +281,108 @@
 </head>
 <body>
   <header>
-    <div class="container nav">
-      <a class="brand" href="/">UZION <span>유지온 GEO</span></a>
-      <nav class="nav-links">
-        <a href="/guide" class="active">AEO·GEO 가이드</a>
+    <div class="container nav-wrap">
+      <a href="/" class="brand" aria-label="유지온 UZION 홈">
+        <img src="/assets/uzion-mark.png" alt="유지온 UZION 로고 마크" width="32" height="32" />
+        <span>UZION<span class="brand-sub">AEO · GEO STUDIO</span></span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="/guide" style="color:#2563eb;">1분 가이드</a>
+        <a href="/#pricing">가격·시세비교</a>
         <a href="/hospital">병원</a>
         <a href="/fitness">헬스·PT</a>
         <a href="/academy">학원</a>
         <a href="/cafe">카페</a>
-        <a class="nav-cta" href="/#contact">무료 진단 요청</a>
+        <a href="/#audit-form" class="nav-cta">무료 진단서 요청</a>
       </nav>
     </div>
   </header>
-
   <main>
     <section class="hero">
       <div class="container">
-        <div class="breadcrumb"><a href="/">홈</a> &gt; AEO·GEO 가이드</div>
-        <span class="eyebrow">사장님 · 원장님을 위한 1분 안내서</span>
-        <h1>AEO·GEO, 정확히 무엇이고<br />왜 지금 준비해야 할까요?</h1>
-        <p class="hero-lead">
-          복잡한 IT 용어를 빼고 핵심만 정리했습니다. 고객이 네이버·구글에서 링크를 일일이 눌러보던 시대에서
-          <strong>ChatGPT·Perplexity·Gemini·네이버 AI 브리핑에게 직접 조건을 물어 추천받는 시대</strong>로 바뀌면서,
-          홈페이지가 갖춰야 할 기본 구조도 달라졌습니다.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#contact">우리 업체 무료 1장 진단 받기</a>
-          <a class="btn btn-outline" href="/#pricing">45·60만 원 정찰 가격 보기</a>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-label">1. Concept</div>
-        <h2>SEO vs AEO vs GEO, 한눈에 비교하기</h2>
-        <p class="section-desc">세 가지 모두 검색에서 고객을 만나는 방법이지만, 고객 눈에 보이는 형태와 준비해야 할 구조가 다릅니다.</p>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th style="width:17%;">구분</th>
-                <th style="width:27%;">한 줄 정의</th>
-                <th style="width:30%;">고객 눈에 보이는 모습</th>
-                <th style="width:26%;">쉬운 비유</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>SEO</strong><br /><small style="color:var(--muted);">검색엔진 최적화</small></td>
-                <td>검색 결과 목록에서 <strong>위쪽에 올라가게</strong> 하는 작업</td>
-                <td>네이버·구글에 검색했을 때 파란 웹사이트 링크가 상단에 뜸</td>
-                <td>도서관 책장에 내 책을 <strong>눈높이 칸에 꽂는 일</strong></td>
-              </tr>
-              <tr>
-                <td><strong>AEO</strong><br /><small style="color:var(--muted);">답변엔진 최적화</small></td>
-                <td>질문에 대한 <strong>가장 깔끔한 직접 답변</strong>으로 뽑히게 하는 작업</td>
-                <td>"OO동 주차 되나요?", "비용 기준은?" 질문에 요약 박스·FAQ로 바로 답함</td>
-                <td>손님이 묻기 전에 <strong>핵심만 적은 안내판</strong>을 세우는 일</td>
-              </tr>
-              <tr>
-                <td><strong>GEO</strong><br /><small style="color:var(--muted);">생성형엔진 최적화</small></td>
-                <td>AI가 추천 문단을 쓸 때 <strong>우리 업체를 신뢰·인용하게</strong> 만드는 작업</td>
-                <td>챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑 답변 속에 <strong>상호·특징·출처 링크</strong> 등장</td>
-                <td>AI 심사위원이 <strong>가장 먼저 참고하는 공식 모범 답안</strong>을 만드는 일</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <div class="callout blue">
-          <strong>AEO와 GEO는 따로 노는 작업이 아닙니다.</strong><br />
-          AEO로 <em>'질문 → 2~3문장 직답'</em> 재료(FAQ·가격/특징 비교표)를 깔끔하게 만들어 두고,
-          GEO로 AI와 검색엔진이 그 재료를 오류 없이 수집하고 신뢰하게 만드는 기술 구조(크롤러 허용·본문 일치 스키마·사이트맵 3사 등록·플레이스 정보 통일)까지 묶어야 비로소 추천 답변에 오를 기반이 완성됩니다.
-        </div>
+        <span class="eyebrow">사장님·원장님을 위한 1분 안내</span>
+        <h1>AEO·GEO란 무엇이고,<br />왜 지금 홈페이지를 점검해야 할까요?</h1>
+        <p class="lead">어려운 개발 용어를 빼고, 실제 고객이 챗GPT와 네이버 AI 브리핑에서 업체를 찾는 과정 기준으로 핵심만 정리했습니다.</p>
       </div>
     </section>
 
     <section class="alt">
       <div class="container">
-        <div class="section-label">2. Why Now</div>
-        <h2>왜 지금 AEO·GEO 세팅이 필요한가요?</h2>
-        <p class="section-desc">거창한 유행이 아니라, 당장 매장·병원·학원·카페가 겪는 3가지 현실적인 손실 때문입니다.</p>
-        <div class="grid-3">
-          <div class="card">
-            <span class="badge badge-blue">이유 01</span>
-            <h3>검색이 '클릭'에서 '조건 질문'으로 이동</h3>
-            <p>예전처럼 블로그 후기 10개를 일일이 열지 않고, AI에게 <em>"OO동 야간 진료 되고 주차 편한 치과 3곳만 비교해줘"</em>라고 물어 후보를 추린 뒤 바로 문의하는 고객이 늘고 있습니다.</p>
-          </div>
-          <div class="card">
-            <span class="badge badge-blue">이유 02</span>
-            <h3>방치하면 '추천 누락' 또는 '오정보' 발생</h3>
-            <p>가격표나 강점이 이미지 파일(통이미지)로만 올라가 있거나, 홈페이지와 네이버 플레이스 운영시간이 다르면 AI가 우리 매장을 아예 빼버리거나 틀린 정보를 안내할 위험이 큽니다.</p>
-          </div>
-          <div class="card">
-            <span class="badge badge-blue">이유 03</span>
-            <h3>광고비는 멈추면 끝, 구조화는 자산</h3>
-            <p>키워드 광고나 체험단은 예산을 끊는 순간 노출이 사라집니다. 반면 자사 도메인에 정리해 둔 FAQ·비교표·스키마는 계약이 끝나도 고객 소유 자산으로 계속 남아 기본 체력이 됩니다.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <div class="container">
-        <div class="section-label">3. Expected Effects & Reality</div>
-        <h2>기대할 수 있는 효과와 솔직한 한계</h2>
-        <p class="section-desc">
-          유지온은 "세팅하면 무조건 1위 된다"는 식의 과장 영업을 하지 않습니다. 실제로 기대할 수 있는 변화와 보장할 수 없는 선을 투명하게 나눕니다.
-        </p>
-        <div class="grid-2">
-          <div class="card">
-            <span class="badge badge-green">현실적으로 기대할 수 있는 효과</span>
-            <h3>1. 오정보·추천 누락 감소</h3>
-            <p style="margin-bottom:14px;">상호명이나 지역+조건을 AI에 물었을 때 엉뚱한 설명이 나오거나 정보 부족으로 경쟁사만 언급되는 빈도를 줄이는 기반을 만듭니다.</p>
-            <h3>2. 구매 의도가 높은 질문형 유입</h3>
-            <p style="margin-bottom:14px;">단순 구경객이 아니라 AI와 조건(위치·가격·특징)을 미리 걸러낸 뒤 공식 페이지로 들어오는 방문객 유입을 기대할 수 있으며, GA4 연동 시 AI 경로 클릭 수를 직접 확인할 수 있습니다.</p>
-            <h3>3. 실제 사람 고객의 상담 전환율 개선</h3>
-            <p>AI가 잘 읽는 구조(명확한 가격 기준표·주차·절차·자주 묻는 질문)는 실제 손님이 봐도 가장 믿음 가는 화면입니다. AI 색인을 기다리는 동안에도 사이트 설득력이 함께 올라갑니다.</p>
-          </div>
-
-          <div class="card">
-            <span class="badge badge-navy">반드시 알아두셔야 할 현실적 기준</span>
-            <h3>1. 100% 추천·1위 보장은 불가합니다</h3>
-            <p style="margin-bottom:14px;">AI 답변은 질문 문구, 시점, 플랫폼 업데이트에 따라 매번 달라집니다. 특정 순위나 인용을 100% 보장한다고 말하는 곳은 오히려 주의하셔야 합니다.</p>
-            <h3>2. 특수 파일 하나만으로 자동 노출되지 않습니다</h3>
-            <p style="margin-bottom:14px;">구글 공식 가이드에서도 <code>llms.txt</code>나 AI 전용 태그만으로 노출이 결정되지 않으며, <strong>독창적인 본문 정보·정상 크롤링·정확한 사업장 정보</strong>가 핵심임을 밝히고 있습니다. 네이버 AI 브리핑 역시 공식 사이트와 네이버 플레이스·블로그 정보 일치가 함께 중요합니다.</p>
-            <h3>3. 반영까지 기다림이 필요합니다</h3>
-            <p>검색·AI 크롤러 재수집에는 보통 <strong>약 2~4주</strong>, 콘텐츠 신뢰도와 외부 인용 누적에는 <strong>약 1~3개월</strong> 단위로 변화를 확인하는 것이 정상입니다.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="alt">
-      <div class="container">
-        <div class="section-label">4. Comparison</div>
-        <h2>기존 블로그 체험단 · 키워드 광고와 무엇이 다른가요?</h2>
-        <p class="section-desc">기존 마케팅을 무조건 대체하는 것이 아니라, 새는 광고비를 막아주는 '공식 기준점'을 먼저 세우는 작업입니다.</p>
-        <div class="table-wrap">
+        <h2>1. SEO · AEO · GEO 10초 비교표</h2>
+        <div class="table-wrap" style="margin-top:16px;">
           <table>
             <thead>
-              <tr>
-                <th style="width:20%;">비교 항목</th>
-                <th style="width:40%;">블로그 체험단 · 키워드 광고</th>
-                <th style="width:40%;">유지온 AEO·GEO 세팅 (1회 정찰)</th>
-              </tr>
+              <tr><th>구분</th><th>핵심 목표</th><th>유지온이 작업하는 실제 요소</th></tr>
             </thead>
             <tbody>
-              <tr>
-                <td><strong>비용 구조</strong></td>
-                <td>매달 고정 광고비·원고비 지속 지출</td>
-                <td><strong>1회 45만 원</strong> (원페이지 제작 포함 <strong>60만 원</strong>) 종료</td>
-              </tr>
-              <tr>
-                <td><strong>종료 후 잔존 여부</strong></td>
-                <td>결제를 멈추면 상단 노출 즉시 중단</td>
-                <td><strong>고객 자사 도메인에 영구 자산으로 잔존</strong></td>
-              </tr>
-              <tr>
-                <td><strong>정보 통제력</strong></td>
-                <td>체험단 작성자에 따라 가격·특징이 부정확할 수 있음</td>
-                <td>사장님이 검수한 정확한 기준표·FAQ로 공식 출처 고정</td>
-              </tr>
-              <tr>
-                <td><strong>추천 활용법</strong></td>
-                <td>신규 오픈·시즌 프로모션 단기 노출용</td>
-                <td>AI 검색 시대의 공식 홈페이지 기본 체력·신뢰 기준점</td>
-              </tr>
+              <tr><td><strong>SEO (검색엔진 최적화)</strong></td><td>네이버·구글 검색 목록에 링크 노출</td><td>title, meta description, canonical, sitemap.xml, 3사 웹마스터 등록</td></tr>
+              <tr><td><strong>AEO (답변엔진 최적화)</strong></td><td>고객의 구체적 조건 질문에 직답 인용</td><td>질문형 H2 소제목, 2~3문장 두괄식 FAQ 10~15개, 가격·조건 HTML 비교표</td></tr>
+              <tr><td><strong>GEO (생성형엔진 최적화)</strong></td><td>챗GPT·네이버 AI 브리핑 추천 문단에 신뢰 출처로 인용</td><td>AI 크롤러 허용(robots.txt), 본문 일치 JSON-LD 스키마, llms.txt, 플레이스 정보 정합성</td></tr>
             </tbody>
           </table>
         </div>
       </div>
     </section>
 
-    <section id="faq">
-      <div class="container">
-        <div class="section-label">FAQ</div>
-        <h2>AEO·GEO 자주 묻는 질문</h2>
-        <div class="faq-list">
-          <details open>
-            <summary>AEO와 GEO 중 하나만 해도 되나요?</summary>
-            <p>둘은 분리하기보다 함께 세팅하는 편이 훨씬 효율적입니다. AEO로 고객 질문에 대한 2~3문장 직답 FAQ·비교표 재료를 만들고, GEO로 검색·AI 크롤러 허용, 본문 일치 스키마, 플레이스·외부 채널 정보 통일까지 맞춰야 실제 추천 문단에 인용될 가능성이 높아집니다.</p>
-          </details>
-          <details>
-            <summary>llms.txt나 JSON-LD 스키마만 넣으면 바로 AI 추천에 뜨나요?</summary>
-            <p>아닙니다. 구글 공식 가이드에서도 AI 검색만을 위한 특수 태그나 llms.txt만으로 자동 노출이 보장되지 않으며, 결국 독창적인 본문 정보와 정상적인 크롤링·색인, 정확한 사업장 정보가 핵심이라고 명시합니다. 유지온은 기술 파일만 던져주지 않고 통이미지 텍스트화, 가격·특징 비교표, 실전 FAQ까지 본문 중심으로 함께 정비합니다.</p>
-          </details>
-          <details>
-            <summary>네이버 AI 브리핑에도 홈페이지 AEO·GEO가 도움이 되나요?</summary>
-            <p>네. 네이버 AI 브리핑은 네이버 서치어드바이저 색인과 블로그·플레이스 등 네이버 생태계 정보를 함께 참고합니다. 공식 홈페이지에 정확한 기준 정보를 정리하고 네이버 서치어드바이저에 등록한 뒤, 플레이스·블로그 소개 문구와 수치(운영시간·가격·주차)를 통일하면 오정보와 누락을 줄이는 데 유리합니다.</p>
-          </details>
-          <details>
-            <summary>블로그 체험단이나 키워드 광고 대신 AEO·GEO만 하면 되나요?</summary>
-            <p>역할이 다릅니다. 파워링크·체험단은 돈을 쓰는 즉시 단기 노출을 얻는 방식이고, AEO·GEO는 예산을 멈춰도 자사 도메인에 남아 AI 검색과 방문객 설득의 기본 체력을 만들어 주는 자산 구축 작업입니다. 단기 홍보가 필요한 시기에는 병행하되, 매달 광고비에만 의존하지 않도록 공식 기준 페이지를 먼저 세팅해 두는 것이 안전합니다.</p>
-          </details>
-          <details>
-            <summary>세팅 후 효과는 언제, 어떻게 확인할 수 있나요?</summary>
-            <p>구글·빙·네이버 크롤러 재수집과 색인 반영에는 보통 2~4주, 콘텐츠 신뢰도와 외부 인용 누적에는 약 1~3개월이 걸립니다. 유지온은 작업 전후 공식 스키마 검증 캡처, 날짜·질문·AI별 원문 기록 5칸 시트, 희망 시 GA4 AI 유입 출처 추적을 통해 과장 없이 변화를 확인하실 수 있도록 돕습니다.</p>
-          </details>
+    <section>
+      <div class="container grid-2">
+        <div class="card">
+          <h3>기대할 수 있는 현실적인 변화</h3>
+          <ul class="plan-list" style="margin-top:12px;">
+            <li>AI가 홈페이지의 가격·운영시간·주차·전문 분야를 오정보 없이 정확하게 읽어감</li>
+            <li>통이미지·빈 텍스트 구조를 벗어나 구글·빙·네이버·AI 4중 수집 기반 확보</li>
+            <li>자주 묻는 질문이 체계적으로 정리되어 실제 방문 고객의 신뢰도와 문의 전환율 개선</li>
+            <li>광고비를 끊으면 바로 사라지는 클릭 광고와 달리 고객 도메인에 영구 자산으로 누적</li>
+          </ul>
         </div>
+        <div class="card">
+          <h3>반드시 알아야 할 현실적 한계</h3>
+          <ul class="plan-list" style="margin-top:12px;">
+            <li>AI 답변은 질문 문구와 시점에 따라 달라지므로 <strong>100% 추천·1위 보장은 불가능</strong></li>
+            <li>크롤러 재수집에 약 2~4주, 실제 인용 안정화까지 약 1~3개월의 시간 소요</li>
+            <li>홈페이지 기술 정비와 함께 네이버 플레이스·지도 정보의 주소·전화번호·운영시간 일치(NAP)가 병행되어야 효과 극대화</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container" style="margin-top:28px;text-align:center;">
+        <a href="/#audit-form" class="btn btn-primary">우리 업체 무료 1장 기술 진단서 신청하기 (0원)</a>
       </div>
     </section>
 
-    <section id="contact">
+    <section class="alt">
       <div class="container">
-        <div class="cta-box">
-          <h2>내 업체가 지금 AI에게 어떻게 읽히고 있는지 먼저 확인해 보세요</h2>
-          <p>결제 부담 없이 업체명·홈페이지 주소(없으면 '없음')·주력 지역 1줄만 보내주시면 AI 노출 현황과 기술 결함 5종이 담긴 무료 1장 진단서를 24시간 내에 회신드립니다.</p>
-          <div class="email-row">
-            <span class="email-text" id="contactEmail">contact.uzion@gmail.com</span>
-            <button type="button" class="btn btn-primary" style="padding:8px 14px; font-size:0.86rem;" onclick="copyEmail()">이메일 복사</button>
-          </div>
-          <div class="copy-msg" id="copyMsg" aria-live="polite"></div>
+        <h2>가이드 핵심 FAQ</h2>
+        <div class="faq-list" style="margin-top:16px;">
+          <div class="faq-item"><div class="faq-q">Q. SEO, AEO, GEO의 차이는 무엇인가요?</div><div class="faq-a">SEO는 검색 결과 목록 상단에 링크를 올리는 작업, AEO는 질문에 2~3문장으로 바로 답하는 FAQ·표 재료를 만드는 작업, GEO는 챗GPT·퍼플렉시티·네이버 AI 브리핑이 우리 업체를 신뢰하고 추천 문단에 인용하도록 크롤러·스키마·정보 일치를 정비하는 작업입니다.</div></div><div class="faq-item"><div class="faq-q">Q. llms.txt 파일 하나만 올리면 AI 검색에 바로 뜨나요?</div><div class="faq-a">아니요. llms.txt는 AI 에이전트를 돕는 요약 안내 파일일 뿐 단독 필수·보장 요소가 아닙니다. 통이미지 속 정보를 HTML 텍스트와 표로 옮기고, 본문과 일치하는 JSON-LD 스키마와 네이버 플레이스 정합성을 함께 갖춰야 실질적인 효과가 나타납니다.</div></div>
         </div>
       </div>
     </section>
   </main>
-
   <footer>
-    <div class="container footer-grid">
-      <div>
-        <strong style="color:var(--navy);">유지온 (UZION)</strong> · uzionlab.com<br />
-        월정액 없는 1회 단발 AEO·GEO 세팅 · AI 원페이지 제작
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="/assets/uzion-mark.png" alt="유지온 로고" width="30" height="30" />
+            <span>유지온 (UZION)</span>
+          </div>
+          <p>월정액 약정 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오</p>
+          <p style="margin-top:6px;">공식 이메일: <a href="mailto:contact.uzion@gmail.com" style="color:#93c5fd;">contact.uzion@gmail.com</a></p>
+        </div>
+        <div class="footer-links">
+          <a href="/">홈</a>
+          <a href="/guide">AEO·GEO 1분 가이드</a>
+          <a href="/hospital">병원</a>
+          <a href="/fitness">헬스·PT</a>
+          <a href="/academy">학원</a>
+          <a href="/cafe">카페</a>
+          <a href="/#audit-form">무료 진단 요청</a>
+        </div>
       </div>
-      <div class="footer-links">
-        <a href="/">홈</a>
-        <a href="/guide">AEO·GEO 가이드</a>
-        <a href="/hospital">병원 GEO</a>
-        <a href="/fitness">헬스·PT GEO</a>
-        <a href="/academy">학원 GEO</a>
-        <a href="/cafe">카페 GEO</a>
-        <a href="/llms.txt">llms.txt</a>
-        <a href="/robots.txt">robots.txt</a>
+      <div class="footer-copy">
+        © 2026 유지온(UZION). All rights reserved. · AI 검색(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 특정 순위 100% 보장은 불가하며, 공식 스키마 검증 통과 기록과 날짜별 답변 기록표로 투명하게 진행합니다.
       </div>
     </div>
   </footer>
-
-  <script>
-    function copyEmail() {
-      const email = document.getElementById("contactEmail").innerText.trim();
-      const msg = document.getElementById("copyMsg");
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(email).then(function () {
-          msg.textContent = "이메일 주소가 복사되었습니다: " + email;
-        }).catch(function () {
-          msg.textContent = "자동 복사에 실패했습니다. 위 주소를 직접 복사해 주세요.";
-        });
-      } else {
-        msg.textContent = "이메일 주소를 길게 눌러 복사해 주세요: " + email;
-      }
-    }
-  </script>
 </body>
 </html>
