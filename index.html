@@ -913,11 +913,11 @@
           <h3 style="margin-bottom:4px;">무료 1장 기술 진단서 요청 양식</h3>
           <p style="font-size:13px;color:#64748b;margin-bottom:18px;">작성하신 내용은 UZION 공식 메일(contact.uzion@gmail.com)로 즉시 전달됩니다.</p>
 
-          <form id="uzionAuditForm" action="https://formsubmit.co/contact.uzion@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="[UZION] 홈페이지 무료 진단서 요청이 도착했습니다" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <form id="uzionAuditForm" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="dcfdb938-65ee-4d54-b5b8-73079dbd52da" />
+            <input type="hidden" name="subject" value="[UZION] 홈페이지 무료 진단서 요청이 도착했습니다" />
+            <input type="hidden" name="from_name" value="UZION 무료진단 양식" />
+            <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off" />
 
             <div class="field-row">
               <div class="field">
@@ -1094,25 +1094,51 @@
         if (!payload["홈페이지주소"] && noSite && noSite.checked) {
           payload["홈페이지주소"] = "홈페이지 없음";
         }
+        if (payload["업체명"]) {
+          payload["subject"] = "[UZION 무료진단 요청] " + payload["업체명"];
+        }
+        var contactVal = (payload["회신연락처_이메일"] || "").trim();
+        if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contactVal)) {
+          payload["replyto"] = contactVal;
+        }
+        if (payload["botcheck"]) {
+          btn.disabled = false;
+          btn.textContent = "무료 1장 기술 진단서 요청 보내기";
+          return;
+        }
+        delete payload["botcheck"];
 
-        fetch("https://formsubmit.co/ajax/contact.uzion@gmail.com", {
+        var controller = typeof AbortController !== "undefined" ? new AbortController() : null;
+        var timeoutId = controller
+          ? setTimeout(function () { controller.abort(); }, 10000)
+          : null;
+
+        fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
             "Accept": "application/json"
           },
-          body: JSON.stringify(payload)
+          body: JSON.stringify(payload),
+          signal: controller ? controller.signal : undefined
         })
           .then(function (res) {
-            if (!res.ok) throw new Error("HTTP " + res.status);
-            return res.json();
+            return res.json().then(function (data) {
+              if (!res.ok || !data || !data.success) {
+                throw new Error((data && data.message) || ("HTTP " + res.status));
+              }
+              return data;
+            });
           })
           .then(function () {
             statusBox.className = "form-status ok";
             statusBox.innerHTML =
               "✓ 무료 진단서 요청이 정상 접수되었습니다! 영업일 기준 24시간 내에 입력하신 연락처(이메일)로 1장 기술 진단서를 회신드리겠습니다.";
             form.reset();
-            if (urlInput) urlInput.disabled = false;
+            if (urlInput) {
+              urlInput.disabled = false;
+              urlInput.placeholder = "https://example.com (네이버 플레이스 링크도 가능)";
+            }
           })
           .catch(function () {
             var subject = encodeURIComponent("[UZION 무료진단 요청] " + (payload["업체명"] || ""));
@@ -1132,6 +1158,7 @@
               "또는 contact.uzion@gmail.com 으로 직접 보내주시면 즉시 확인하겠습니다.";
           })
           .finally(function () {
+            if (timeoutId) clearTimeout(timeoutId);
             btn.disabled = false;
             btn.textContent = "무료 1장 기술 진단서 요청 보내기";
           });
