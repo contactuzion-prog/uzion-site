@@ -1,7 +1,6 @@
 User-agent: *
 Allow: /
 
-# 주요 AI 검색 및 답변 봇 명시적 허용
 User-agent: GPTBot
 Allow: /
 
@@ -14,10 +13,13 @@ Allow: /
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
-User-agent: ClaudeBot
+User-agent: Bingbot
 Allow: /
 
 User-agent: Yeti
