@@ -4,833 +4,544 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>UZION — 월정액 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오</title>
-  <meta name="description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 로컬·병의원·B2B·이커머스(아임웹·카페24) 웹사이트의 JSON-LD·FAQ·텍스트 구조화 및 무료 1장 기술 진단서 제공." />
+  <meta name="description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑 대응 기술 구조·JSON-LD·FAQ·원페이지 제작 및 무료 1장 기술 진단서 제공." />
   <link rel="canonical" href="https://uzionlab.com/" />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/favicon.png" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="UZION" />
   <meta property="og:title" content="UZION — 월정액 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오" />
-  <meta property="og:description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 로컬·병의원·B2B·이커머스 웹사이트의 JSON-LD·FAQ·텍스트 구조화 및 무료 1장 기술 진단서 제공." />
+  <meta property="og:description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑 대응 기술 구조·JSON-LD·FAQ·원페이지 제작 및 무료 1장 기술 진단서 제공." />
   <meta property="og:url" content="https://uzionlab.com/" />
   <meta property="og:image" content="https://uzionlab.com/assets/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="UZION — 월정액 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오" />
-  <meta name="twitter:description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 로컬·병의원·B2B·이커머스 웹사이트의 JSON-LD·FAQ·텍스트 구조화 및 무료 1장 기술 진단서 제공." />
+  <meta name="twitter:description" content="일반 GEO 대행사 월 110~500만 원 약정 대신 1회 45만~60만 원 정찰제. 챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑 대응 기술 구조·JSON-LD·FAQ·원페이지 제작 및 무료 1장 기술 진단서 제공." />
   <meta name="twitter:image" content="https://uzionlab.com/assets/og-image.png" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <style>
     :root {
-      --bg-page: #f1f4ff;
-      --bg-surface: #ffffff;
-      --bg-tint: #eef2ff;
-      --bg-card-grad: linear-gradient(145deg, #d7dfff 0%, #c6cfff 45%, #e6ebff 100%);
-      --border: rgba(99, 115, 194, 0.16);
-      --border-strong: rgba(99, 115, 194, 0.28);
-      --text: #475569;
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #334155;
       --heading: #0f172a;
       --muted: #64748b;
-      --accent: #5568f6;
-      --accent-dark: #4353db;
-      --accent-soft: #e8ecff;
-      --violet: #7c6bf6;
-      --green: #059669;
-      --green-soft: #ecfdf5;
-      --shadow-xs: 0 2px 10px -4px rgba(30, 41, 99, 0.06);
-      --shadow-sm: 0 12px 32px -12px rgba(67, 83, 219, 0.12), 0 2px 8px -2px rgba(15, 23, 42, 0.04);
-      --shadow-md: 0 24px 60px -20px rgba(67, 83, 219, 0.18), 0 8px 20px -8px rgba(15, 23, 42, 0.05);
-      --radius-lg: 22px;
-      --radius-md: 16px;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
     }
-
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
       color: var(--text);
-      background: var(--bg-page);
+      background: var(--bg);
       line-height: 1.65;
       word-break: keep-all;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
-    code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 0.86em;
-      background: var(--accent-soft);
-      color: var(--accent-dark);
-      padding: 2px 6px;
-      border-radius: 6px;
-      font-weight: 600;
-    }
-    .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
 
-    /* === Sticky Glass Header (Optik AI Style) === */
     header {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 80;
-      background: rgba(241, 244, 255, 0.55);
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-      border-bottom: 1px solid transparent;
-      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-    header.scrolled {
-      background: rgba(255, 255, 255, 0.88);
-      border-bottom-color: var(--border);
-      box-shadow: 0 6px 24px -14px rgba(15, 23, 42, 0.12);
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(255,255,255,0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
     }
     .nav-wrap {
       display: flex; align-items: center; justify-content: space-between;
       height: 68px; gap: 16px;
     }
     .brand {
-      display: flex; align-items: center; gap: 9px;
-      font-weight: 800; color: var(--heading); font-size: 18px; letter-spacing: 0.02em;
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; color: var(--heading); font-size: 18px; letter-spacing: 0.04em;
     }
-    .brand img { width: 30px; height: 30px; object-fit: contain; display: block; border-radius: 7px; }
-    .brand-sub {
-      font-size: 10px; font-weight: 700; color: var(--muted);
-      letter-spacing: 0.06em; display: block; line-height: 1; margin-top: 2px;
-    }
-    nav {
-      display: flex; align-items: center; gap: 18px;
-      font-size: 13.8px; font-weight: 600; color: var(--text); flex-wrap: wrap;
-    }
-    nav a { transition: color 0.15s; }
-    nav a:hover { color: var(--accent); }
+    .brand img { width: 32px; height: 32px; object-fit: contain; display: block; }
+    .brand-sub { font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.02em; display: block; line-height: 1; margin-top: 2px; }
+    nav { display: flex; align-items: center; gap: 18px; font-size: 14px; font-weight: 600; color: var(--text); flex-wrap: wrap; }
+    nav a:hover { color: var(--primary); }
     .nav-cta {
-      background: var(--accent);
-      color: #fff !important;
-      padding: 8px 16px;
-      border-radius: 9px;
-      font-size: 13px;
-      font-weight: 700;
-      transition: background 0.15s, transform 0.15s, box-shadow 0.15s;
+      background: var(--heading); color: #fff !important;
+      padding: 9px 16px; border-radius: 9px; font-size: 13.5px; font-weight: 700;
+      transition: background 0.15s;
     }
-    .nav-cta:hover {
-      background: var(--accent-dark);
-      transform: translateY(-1px);
-      box-shadow: 0 8px 20px -8px rgba(85, 104, 246, 0.65);
-    }
+    .nav-cta:hover { background: var(--primary); }
 
-    /* === Buttons === */
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 7px;
-      padding: 12px 20px; border-radius: 10px; font-weight: 700; font-size: 14.5px;
-      cursor: pointer; border: none; transition: all 0.2s ease; white-space: nowrap;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      padding: 13px 22px; border-radius: 10px; font-weight: 700; font-size: 15px;
+      cursor: pointer; border: none; transition: all 0.15s;
     }
-    .btn-primary {
-      background: var(--accent);
-      color: #fff;
-      box-shadow: 0 10px 24px -10px rgba(85, 104, 246, 0.65);
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-outline { background: #fff; color: var(--heading); border: 1.5px solid #cbd5e1; }
+    .btn-outline:hover { border-color: var(--heading); background: var(--surface); }
+
+    section { padding: 68px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      display: inline-block; font-size: 12.5px; font-weight: 800;
+      color: var(--primary); background: var(--primary-soft);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 14px;
     }
-    .btn-primary:hover {
-      background: var(--accent-dark);
-      transform: translateY(-2px);
-      box-shadow: 0 14px 28px -10px rgba(85, 104, 246, 0.72);
+    h1 { font-size: clamp(28px, 4.2vw, 42px); font-weight: 800; color: var(--heading); line-height: 1.25; letter-spacing: -0.02em; }
+    h2 { font-size: clamp(22px, 3vw, 30px); font-weight: 800; color: var(--heading); line-height: 1.3; margin-bottom: 12px; letter-spacing: -0.015em; }
+    h3 { font-size: 18px; font-weight: 800; color: var(--heading); margin-bottom: 8px; }
+    .lead { font-size: 16.5px; color: var(--text); margin-top: 14px; max-width: 740px; }
+    .sub-desc { font-size: 15px; color: var(--muted); margin-bottom: 28px; max-width: 760px; }
+
+    .hero { padding: 64px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr 0.65fr; gap: 36px; align-items: center; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+    .hero-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 24px; text-align: center;
     }
-    .btn-white {
-      background: #ffffff;
-      color: var(--heading);
-      border: 1px solid var(--border-strong);
-      box-shadow: var(--shadow-xs);
-    }
-    .btn-white:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      transform: translateY(-1px);
+    .hero-card img { width: 170px; max-width: 100%; height: auto; margin: 0 auto 14px; display: block; }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
+    .hero-badge {
+      font-size: 12.5px; font-weight: 700; color: var(--heading);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 8px;
     }
 
-    /* === Full-Screen Hero (Optik AI Split Headline + Center 3D Glass) === */
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 14px; background: #fff; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
+    th, td { padding: 14px 16px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+    th { background: var(--heading); color: #fff; font-weight: 700; font-size: 13.5px; }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td { background: var(--primary-soft); color: var(--heading); font-weight: 700; }
+    .price-emph { color: var(--primary); font-weight: 800; font-size: 15.5px; }
+    .save-pill {
+      display: inline-block; background: var(--accent-green-soft); color: var(--accent-green);
+      border: 1px solid #a7f3d0; font-size: 11.5px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; margin-top: 4px;
+    }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+    .card {
+      background: #fff; border: 1px solid var(--border); border-radius: 16px;
+      padding: 26px 22px; display: flex; flex-direction: column;
+    }
+    .card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 12px 28px -12px rgba(37, 99, 235, 0.22);
+      position: relative;
+    }
+    .plan-tag {
+      display: inline-block; align-self: flex-start;
+      font-size: 11.5px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      margin-bottom: 12px;
+    }
+    .card.featured .plan-tag { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .market-ref {
+      font-size: 12.5px; color: var(--muted); margin-top: 10px;
+      display: flex; align-items: center; gap: 6px; flex-wrap: wrap;
+    }
+    .market-ref .ref-val { text-decoration: line-through; color: #94a3b8; }
+    .plan-price { font-size: 32px; font-weight: 800; color: var(--heading); line-height: 1.15; margin: 6px 0 4px; }
+    .plan-price span { font-size: 14px; font-weight: 600; color: var(--muted); }
+    .benefit-box {
+      background: var(--accent-green-soft); border: 1px solid #a7f3d0; color: #065f46;
+      border-radius: 10px; padding: 9px 12px; font-size: 12.5px; font-weight: 700; margin: 12px 0 16px;
+    }
+    .plan-list { list-style: none; margin: 0 0 20px; flex-grow: 1; }
+    .plan-list li {
+      font-size: 13.8px; padding: 6px 0 6px 20px; position: relative;
+      border-bottom: 1px dashed #eef2f7;
+    }
+    .plan-list li:last-child { border-bottom: none; }
+    .plan-list li::before {
+      content: "✓"; position: absolute; left: 0; top: 6px;
+      color: var(--primary); font-weight: 800;
+    }
+    .note-box {
+      margin-top: 20px; background: #fff; border: 1px solid var(--border);
+      border-left: 4px solid var(--primary); border-radius: 0 12px 12px 0;
+      padding: 14px 18px; font-size: 13.5px; color: var(--text);
+    }
+
+    .ind-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 14px;
+      padding: 20px; transition: border-color 0.15s, transform 0.15s;
+    }
+    .ind-card:hover { border-color: var(--primary); transform: translateY(-2px); }
+    .ind-link { display: inline-block; margin-top: 10px; font-size: 13.5px; font-weight: 700; color: var(--primary); }
+
+    .check-item {
+      background: #fff; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .check-num { font-size: 12px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+
+    .form-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 28px; align-items: start; }
+    .form-card {
+      background: #fff; border: 1px solid var(--border); border-radius: 18px;
+      padding: 28px 26px; box-shadow: 0 8px 24px -16px rgba(15, 23, 42, 0.18);
+    }
+    .field { margin-bottom: 15px; }
+    .field label { display: block; font-size: 13.5px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
+    .req { color: #dc2626; }
+    .field input[type="text"],
+    .field input[type="email"],
+    .field input[type="url"],
+    .field select,
+    .field textarea {
+      width: 100%; padding: 11px 13px; border: 1.5px solid #cbd5e1; border-radius: 9px;
+      font-size: 14px; font-family: inherit; color: var(--heading); background: #fff;
+      transition: border-color 0.15s;
+    }
+    .field input:focus, .field select:focus, .field textarea:focus {
+      outline: none; border-color: var(--primary);
+    }
+    .field input:disabled { background: #f1f5f9; color: #94a3b8; }
+    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .checkbox-row { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text); margin-top: 8px; cursor: pointer; }
+    .checkbox-row input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; }
+    .form-status {
+      display: none; margin-top: 14px; padding: 14px 16px; border-radius: 10px;
+      font-size: 14px; font-weight: 600;
+    }
+    .form-status.ok { display: block; background: var(--accent-green-soft); color: #065f46; border: 1px solid #a7f3d0; }
+    .form-status.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+
+    .faq-list { display: grid; gap: 12px; }
+    .faq-item { background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+    .faq-q { font-size: 15.5px; font-weight: 800; color: var(--heading); margin-bottom: 6px; }
+    .faq-a { font-size: 14.3px; color: var(--text); }
+
+    footer {
+      background: #0f172a; color: #cbd5e1; padding: 42px 0; font-size: 13.5px;
+    }
+    .footer-grid { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; align-items: flex-start; }
+    .footer-brand { display: flex; align-items: center; gap: 10px; color: #fff; font-weight: 800; font-size: 17px; margin-bottom: 8px; }
+    .footer-brand img { width: 30px; height: 30px; background: #fff; border-radius: 7px; padding: 3px; }
+    .footer-links { display: flex; gap: 16px; flex-wrap: wrap; }
+    .footer-links a:hover { color: #fff; text-decoration: underline; }
+    .footer-copy { margin-top: 22px; padding-top: 16px; border-top: 1px solid #1e293b; font-size: 12px; color: #94a3b8; }
+
+    @media (max-width: 860px) {
+      .hero-grid, .grid-3, .grid-2, .grid-4, .form-grid, .field-row { grid-template-columns: 1fr; }
+      nav { gap: 10px; font-size: 13px; }
+      .nav-cta { display: none; }
+    }
+
+  
+    /* === Option A: Full-Screen Deep Navy Hero + Ultra-lightweight Motion === */
+    header.over-hero {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      background: rgba(6, 11, 25, 0.35);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(12px);
+      transition: background 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    header.over-hero .brand { color: #ffffff; }
+    header.over-hero .brand img {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 3px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.22);
+    }
+    header.over-hero .brand-sub { color: #94a3b8; }
+    header.over-hero nav { color: #e2e8f0; }
+    header.over-hero nav a:hover { color: #93c5fd; }
+    header.over-hero .nav-cta {
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #ffffff !important;
+      backdrop-filter: blur(8px);
+    }
+    header.over-hero .nav-cta:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+
+    header.over-hero.scrolled {
+      background: rgba(255, 255, 255, 0.95);
+      border-bottom-color: var(--border);
+      box-shadow: 0 4px 20px -10px rgba(15, 23, 42, 0.14);
+    }
+    header.over-hero.scrolled .brand { color: var(--heading); }
+    header.over-hero.scrolled .brand img {
+      background: transparent;
+      padding: 0;
+      box-shadow: none;
+    }
+    header.over-hero.scrolled .brand-sub { color: var(--muted); }
+    header.over-hero.scrolled nav { color: var(--text); }
+    header.over-hero.scrolled nav a:hover { color: var(--primary); }
+    header.over-hero.scrolled .nav-cta {
+      background: var(--heading);
+      border-color: var(--heading);
+    }
+    header.over-hero.scrolled .nav-cta:hover {
+      background: var(--primary);
+      border-color: var(--primary);
+    }
+
     .hero-full {
       position: relative;
       min-height: 100svh;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 96px 0 36px;
-      background:
-        radial-gradient(ellipse 68% 62% at 50% 46%, rgba(154, 172, 255, 0.34) 0%, rgba(203, 213, 255, 0.22) 38%, rgba(241, 244, 255, 0.85) 75%),
-        linear-gradient(180deg, #dce4ff 0%, #eef2ff 52%, #f1f4ff 100%);
+      justify-content: center;
+      padding: 112px 0 76px;
+      background: radial-gradient(circle at 20% 20%, #0f214d 0%, #070d1f 48%, #040712 100%);
+      color: #e2e8f0;
       overflow: hidden;
       isolation: isolate;
     }
-    .hero-aurora {
-      position: absolute; inset: 0; z-index: -1; pointer-events: none;
-    }
-    .hero-aurora::before {
-      content: "";
+
+    /* Animated subtle aurora orbs (GPU-only, 0KB media) */
+    .hero-bg-layer {
       position: absolute;
-      width: 680px; height: 680px;
-      top: 50%; left: 50%;
-      transform: translate(-50%, -52%);
-      border-radius: 999px;
-      background: radial-gradient(circle, rgba(255,255,255,0.92) 0%, rgba(186, 198, 255, 0.38) 48%, transparent 74%);
-      filter: blur(28px);
-    }
-
-    .hero-center-stage {
-      flex: 1;
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: center;
-      gap: 20px;
-      position: relative;
-      margin: auto 0;
-      padding: 20px 0;
-    }
-    .hero-split-left {
-      text-align: right;
-      z-index: 3;
-    }
-    .hero-split-right {
-      text-align: left;
-      z-index: 3;
-    }
-    .hero-headline {
-      font-size: clamp(26px, 2.9vw, 40px);
-      font-weight: 700;
-      color: var(--heading);
-      line-height: 1.28;
-      letter-spacing: -0.03em;
-    }
-    .hero-headline .accent-span {
-      color: var(--accent);
-      font-weight: 800;
-    }
-
-    /* Center 3D Glass U Object with Mouse Tilt */
-    .hero-glass-wrap {
-      position: relative;
-      width: clamp(240px, 28vw, 410px);
-      height: clamp(240px, 28vw, 410px);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      perspective: 1100px;
-      z-index: 2;
-      margin: 0 -16px;
-    }
-    .hero-glass-tilt {
-      width: 100%; height: 100%;
-      display: flex; align-items: center; justify-content: center;
-      transform-style: preserve-3d;
-      will-change: transform;
-      transition: transform 0.12s ease-out;
-    }
-    .hero-glass-img {
-      width: 92%; height: 92%;
-      object-fit: contain;
-      filter: drop-shadow(0 30px 42px rgba(85, 104, 246, 0.24));
-      animation: floatGentle 5.8s ease-in-out infinite;
-      user-select: none;
-      -webkit-user-drag: none;
-    }
-    .hero-glass-fallback {
-      display: none;
-      width: 240px; height: 240px; border-radius: 48px;
-      background: linear-gradient(135deg, rgba(255,255,255,0.85), rgba(140, 162, 255, 0.35));
-      border: 1.5px solid rgba(255,255,255,0.9);
-      box-shadow: var(--shadow-md);
-      align-items: center; justify-content: center;
-    }
-    @keyframes floatGentle {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-12px); }
-    }
-
-    /* Hero Bottom Bar (Optik AI Style) */
-    .hero-bottom-bar {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 24px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(99, 115, 194, 0.14);
-      z-index: 4;
-    }
-    .hero-bottom-copy { max-width: 520px; }
-    .hero-kicker {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 800; letter-spacing: 0.08em;
-      color: var(--accent); text-transform: uppercase;
-      margin-bottom: 6px; display: block;
-    }
-    .hero-bottom-copy p {
-      font-size: 14.2px; color: var(--text); line-height: 1.6;
-    }
-    .hero-bottom-copy strong { color: var(--heading); }
-    .hero-bottom-actions {
-      display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
-    }
-
-    /* === AI Engine Trust Strip (replaces logo bar at 00:04) === */
-    .engine-strip {
-      padding: 26px 0;
-      background: rgba(255, 255, 255, 0.6);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-    .engine-row {
-      display: flex; align-items: center; justify-content: space-between;
-      gap: 18px; flex-wrap: wrap;
-    }
-    .engine-label {
-      font-size: 12px; font-weight: 700; color: var(--muted); letter-spacing: 0.03em;
-    }
-    .engine-items {
-      display: flex; align-items: center; gap: 26px; flex-wrap: wrap;
-      font-size: 14px; font-weight: 800; color: #475569; letter-spacing: -0.01em;
-    }
-    .engine-items span {
-      display: inline-flex; align-items: center; gap: 6px; opacity: 0.82;
-    }
-    .engine-dot {
-      width: 6px; height: 6px; border-radius: 999px; background: var(--accent);
-    }
-
-    /* === Orbiting Metric Cards Around 3D Glass (Optik AI 00:04-00:05) === */
-    .orbit-section {
-      padding: 110px 0 96px;
-      position: relative;
+      inset: 0;
+      z-index: -1;
       overflow: hidden;
-    }
-    .orbit-stage {
-      position: relative;
-      min-height: 460px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .orbit-center-logo {
-      width: 270px; max-width: 62%;
-      opacity: 0.85;
-      filter: drop-shadow(0 24px 36px rgba(85, 104, 246, 0.22));
-      transition: transform 0.2s ease-out;
       pointer-events: none;
     }
-    .orbit-card {
+    .hero-orb {
       position: absolute;
-      width: 240px;
-      background: rgba(255, 255, 255, 0.84);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.95);
-      box-shadow: var(--shadow-sm);
-      border-radius: 16px;
-      padding: 18px 20px;
-      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease;
+      border-radius: 999px;
+      filter: blur(78px);
+      opacity: 0.42;
+      will-change: transform;
     }
-    .orbit-card:hover {
-      box-shadow: var(--shadow-md);
-      border-color: rgba(85, 104, 246, 0.35);
+    .hero-orb-1 {
+      width: 560px; height: 560px;
+      top: -140px; left: -100px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.85) 0%, rgba(37, 99, 235, 0) 70%);
+      animation: uzionDrift1 16s ease-in-out infinite alternate;
     }
-    .orbit-tl { top: 20px; left: 8%; }
-    .orbit-tr { top: 76px; right: 8%; }
-    .orbit-bl { bottom: 64px; left: 10%; }
-    .orbit-br { bottom: 16px; right: 10%; }
-    .oc-label { font-size: 12.5px; font-weight: 700; color: var(--muted); }
-    .oc-bottom {
-      display: flex; align-items: baseline; justify-content: space-between;
-      margin-top: 14px; gap: 10px;
+    .hero-orb-2 {
+      width: 520px; height: 520px;
+      right: -120px; bottom: -120px;
+      background: radial-gradient(circle, rgba(56, 189, 248, 0.55) 0%, rgba(79, 70, 229, 0.25) 45%, rgba(15, 23, 42, 0) 72%);
+      animation: uzionDrift2 20s ease-in-out infinite alternate;
     }
-    .oc-val {
-      font-size: 30px; font-weight: 800; color: var(--heading);
-      letter-spacing: -0.03em; line-height: 1;
+    .hero-orb-3 {
+      width: 360px; height: 360px;
+      top: 38%; left: 46%;
+      background: radial-gradient(circle, rgba(99, 102, 241, 0.35) 0%, rgba(15, 23, 42, 0) 70%);
+      animation: uzionDrift3 14s ease-in-out infinite alternate;
     }
-    .oc-val span { font-size: 15px; font-weight: 700; color: var(--accent); margin-left: 2px; }
-    .oc-sub { font-size: 11.5px; font-weight: 600; color: var(--green); background: var(--green-soft); padding: 3px 8px; border-radius: 999px; }
+    /* Minimal architectural grid fading softly toward edges */
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(148, 163, 184, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(148, 163, 184, 0.08) 1px, transparent 1px);
+      background-size: 64px 64px;
+      -webkit-mask-image: radial-gradient(ellipse 75% 70% at 50% 45%, #000 25%, transparent 85%);
+      mask-image: radial-gradient(ellipse 75% 70% at 50% 45%, #000 25%, transparent 85%);
+    }
+    /* Delicate slow-gliding light beam */
+    .hero-beam {
+      position: absolute;
+      top: -20%; left: -30%;
+      width: 160%; height: 2px;
+      background: linear-gradient(90deg, transparent 0%, rgba(96, 165, 250, 0.45) 50%, transparent 100%);
+      transform: rotate(-12deg);
+      animation: uzionBeam 11s ease-in-out infinite;
+      opacity: 0.45;
+    }
 
-    /* === Common Section Headings === */
-    section { padding: 88px 0; position: relative; }
-    .sec-head-center { text-align: center; max-width: 720px; margin: 0 auto 48px; }
-    .sec-kicker {
-      display: inline-block;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em;
-      color: var(--accent); text-transform: uppercase;
-      margin-bottom: 12px;
+    @keyframes uzionDrift1 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(70px, 50px, 0) scale(1.12); }
     }
-    h2 {
-      font-size: clamp(26px, 3.3vw, 38px);
-      font-weight: 800; color: var(--heading);
-      line-height: 1.25; letter-spacing: -0.03em;
-      margin-bottom: 14px;
+    @keyframes uzionDrift2 {
+      0% { transform: translate3d(0, 0, 0) scale(1); }
+      100% { transform: translate3d(-80px, -60px, 0) scale(1.14); }
     }
-    h3 { font-size: 19px; font-weight: 800; color: var(--heading); margin-bottom: 8px; letter-spacing: -0.02em; }
-    .sub-desc { font-size: 15.5px; color: var(--muted); line-height: 1.7; }
+    @keyframes uzionDrift3 {
+      0% { transform: translate3d(-20px, 10px, 0) scale(0.95); }
+      100% { transform: translate3d(40px, -40px, 0) scale(1.1); }
+    }
+    @keyframes uzionBeam {
+      0% { transform: translateY(-10vh) rotate(-12deg); opacity: 0; }
+      20% { opacity: 0.45; }
+      80% { opacity: 0.25; }
+      100% { transform: translateY(115vh) rotate(-12deg); opacity: 0; }
+    }
+    @keyframes uzionFadeUp {
+      from { opacity: 0; transform: translateY(18px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes uzionBounce {
+      0%, 100% { transform: translateY(0); opacity: 0.65; }
+      50% { transform: translateY(6px); opacity: 1; }
+    }
 
-    /* === Sticky Stacking Deliverable Cards 01~04 (Optik AI 00:06-00:10) === */
-    .stack-section { padding: 88px 0 110px; }
-    .stack-wrapper {
+    .hero-full .hero-grid {
       display: grid;
-      grid-template-columns: 44px 1fr;
-      gap: 20px;
-      align-items: start;
-      position: relative;
-    }
-    .stack-dots {
-      position: sticky;
-      top: 42vh;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 14px;
-    }
-    .stack-dot {
-      width: 10px; height: 10px; border-radius: 999px;
-      background: rgba(85, 104, 246, 0.22);
-      border: 2px solid transparent;
-      cursor: pointer;
-      transition: all 0.25s ease;
-    }
-    .stack-dot.active {
-      height: 28px;
-      background: var(--accent);
-    }
-    .stack-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 32px;
-    }
-    .stack-card {
-      position: sticky;
-      top: 104px;
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      padding: 36px;
-      display: grid;
-      grid-template-columns: 0.95fr 1.05fr;
-      gap: 34px;
-      align-items: center;
-      box-shadow: var(--shadow-md);
-      min-height: 360px;
-    }
-    .stack-card:nth-child(2) { top: 120px; }
-    .stack-card:nth-child(3) { top: 136px; }
-    .stack-card:nth-child(4) { top: 152px; }
-    .sc-badge {
-      display: inline-flex; align-items: center; justify-content: center;
-      width: 34px; height: 28px; border-radius: 8px;
-      background: var(--accent-soft); color: var(--accent);
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 12px; font-weight: 800; margin-bottom: 16px;
-    }
-    .stack-card h3 { font-size: clamp(20px, 2.2vw, 26px); margin-bottom: 12px; line-height: 1.3; }
-    .stack-card p { font-size: 14.8px; color: var(--muted); line-height: 1.7; }
-    .sc-visual-panel {
-      background: var(--bg-card-grad);
-      border-radius: 18px;
-      padding: 22px;
-      border: 1px solid rgba(255, 255, 255, 0.7);
-      box-shadow: inset 0 1px 0 rgba(255,255,255,0.8);
-    }
-
-    /* Inner UI Mockups inside Visual Panel */
-    .ui-glass-box {
-      background: rgba(255, 255, 255, 0.92);
-      backdrop-filter: blur(12px);
-      border-radius: 14px;
-      border: 1px solid rgba(255, 255, 255, 0.95);
-      box-shadow: 0 12px 30px -12px rgba(30, 41, 99, 0.16);
-      overflow: hidden;
-      font-size: 12.5px;
-    }
-    .ui-head {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 10px 14px; border-bottom: 1px solid #edf0f7;
-      background: rgba(248, 250, 255, 0.8);
-    }
-    .ui-dots { display: flex; gap: 5px; }
-    .ui-dots span { width: 8px; height: 8px; border-radius: 999px; }
-    .ui-dots span:nth-child(1) { background: #fca5a5; }
-    .ui-dots span:nth-child(2) { background: #fcd34d; }
-    .ui-dots span:nth-child(3) { background: #6ee7b7; }
-    .ui-path { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; color: var(--muted); font-weight: 700; }
-    .ui-inner { padding: 14px; }
-    .bot-row {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 8px 11px; background: #f8faff; border: 1px solid #e6ebf5; border-radius: 9px;
-      margin-bottom: 8px; font-weight: 700; color: var(--heading);
-    }
-    .bot-row:last-child { margin-bottom: 0; }
-    .pill-ok {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px; font-weight: 800; color: var(--green);
-      background: var(--green-soft); border: 1px solid #a7f3d0;
-      padding: 2px 8px; border-radius: 999px;
-    }
-    .code-mock {
-      background: #0f172a; color: #e2e8f0;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.8px; line-height: 1.65;
-      padding: 13px 15px; border-radius: 10px; overflow-x: auto;
-    }
-    .ck { color: #93c5fd; }
-    .cs { color: #a7f3d0; }
-    .cn { color: #c4b5fd; }
-    .verify-bar {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-top: 10px; padding: 8px 12px;
-      background: var(--green-soft); border: 1px solid #a7f3d0; border-radius: 9px;
-      color: #065f46; font-weight: 700; font-size: 12px;
-    }
-    .ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    .ba-box { background: #f8faff; border: 1px solid #e6ebf5; border-radius: 10px; padding: 11px; }
-    .ba-box.after { background: #fff; border-color: rgba(85, 104, 246, 0.35); }
-    .ba-tag { font-size: 10.5px; font-weight: 800; padding: 2px 7px; border-radius: 6px; display: inline-block; margin-bottom: 8px; }
-    .ba-tag.bad { background: #fef2f2; color: #dc2626; }
-    .ba-tag.good { background: var(--accent-soft); color: var(--accent); }
-    .img-skel {
-      height: 54px; border-radius: 7px;
-      background: repeating-linear-gradient(-45deg, #eef2f7, #eef2f7 7px, #e2e8f0 7px, #e2e8f0 14px);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 11px; font-weight: 700; color: #64748b;
-    }
-    .mini-tbl { width: 100%; border-collapse: collapse; font-size: 11.5px; }
-    .mini-tbl td { padding: 4px 4px; border-bottom: 1px dashed #e2e8f0; color: var(--heading); }
-    .mini-tbl tr:last-child td { border-bottom: none; }
-    .cite-q { font-size: 12px; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
-    .cite-a { font-size: 12.8px; color: var(--heading); line-height: 1.55; }
-    .cite-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-    .cite-pill { font-size: 11px; font-weight: 700; color: var(--accent-dark); background: var(--accent-soft); padding: 3px 9px; border-radius: 999px; }
-
-    /* === Tables & Pricing === */
-    .table-wrap {
-      overflow-x: auto;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      background: #fff;
-      box-shadow: var(--shadow-sm);
-    }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; min-width: 640px; }
-    th, td { padding: 15px 18px; text-align: left; border-bottom: 1px solid #edf0f7; vertical-align: top; }
-    th { background: #131c36; color: #fff; font-weight: 700; font-size: 13.5px; }
-    tr:last-child td { border-bottom: none; }
-    tr.highlight-row td {
-      background: linear-gradient(90deg, #edf0ff 0%, #f3f0ff 100%);
-      color: var(--heading); font-weight: 700;
-    }
-    .price-emph { color: var(--accent-dark); font-weight: 800; font-size: 15.5px; }
-    .save-pill {
-      display: inline-block; background: var(--green-soft); color: var(--green);
-      border: 1px solid #a7f3d0; font-size: 11.5px; font-weight: 800;
-      padding: 2px 8px; border-radius: 999px; margin-top: 4px;
-    }
-    .schema-tag {
-      display: inline-block; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px; font-weight: 700; color: var(--accent-dark);
-      background: var(--accent-soft); border: 1px solid rgba(85, 104, 246, 0.2);
-      padding: 2px 8px; border-radius: 6px; margin: 2px 4px 2px 0;
-    }
-
-    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
-    .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-    .card {
-      background: #fff; border: 1px solid var(--border); border-radius: 22px;
-      padding: 28px 24px; display: flex; flex-direction: column;
-      box-shadow: var(--shadow-sm);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
-    .card.featured {
-      border: 2px solid var(--accent);
-      box-shadow: var(--shadow-md);
-      background: linear-gradient(180deg, #ffffff 0%, #f8f9ff 100%);
-    }
-    .plan-tag {
-      display: inline-block; align-self: flex-start;
-      font-size: 11.5px; font-weight: 800; padding: 5px 11px; border-radius: 999px;
-      background: var(--bg-page); color: var(--muted); border: 1px solid var(--border);
-      margin-bottom: 14px;
-    }
-    .card.featured .plan-tag { background: var(--accent); color: #fff; border-color: transparent; }
-    .market-ref { font-size: 12.5px; color: var(--muted); margin-top: 10px; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-    .market-ref .ref-val { text-decoration: line-through; color: #94a3b8; }
-    .plan-price { font-size: 34px; font-weight: 800; color: var(--heading); line-height: 1.15; margin: 6px 0 4px; letter-spacing: -0.025em; }
-    .plan-price span { font-size: 14px; font-weight: 600; color: var(--muted); }
-    .benefit-box {
-      background: var(--green-soft); border: 1px solid #a7f3d0; color: #065f46;
-      border-radius: 12px; padding: 10px 13px; font-size: 12.5px; font-weight: 700; margin: 14px 0 18px;
-    }
-    .plan-list { list-style: none; margin: 0 0 22px; flex-grow: 1; }
-    .plan-list li { font-size: 13.8px; padding: 7px 0 7px 22px; position: relative; border-bottom: 1px dashed #eef2f7; }
-    .plan-list li:last-child { border-bottom: none; }
-    .plan-list li::before { content: "✓"; position: absolute; left: 0; top: 7px; color: var(--accent); font-weight: 800; }
-    .note-box {
-      margin-top: 24px; background: #fff; border: 1px solid var(--border);
-      border-left: 4px solid var(--accent); border-radius: 0 16px 16px 0;
-      padding: 16px 20px; font-size: 13.6px; color: var(--text);
-    }
-
-    .addon-panel {
-      margin-top: 32px; background: #fff; border: 1px solid var(--border);
-      border-radius: 24px; padding: 32px 28px; box-shadow: var(--shadow-sm);
-    }
-    .addon-principles { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 18px; }
-    .addon-principle { background: var(--bg-page); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; font-size: 13.3px; }
-
-    /* === Industry 3-Column Visual Cards (Optik AI 00:13) === */
-    .track-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 22px;
-      padding: 20px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-    .track-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-md); }
-    .track-visual {
-      background: var(--bg-card-grad); border-radius: 14px; padding: 18px;
-      margin-bottom: 18px; min-height: 128px; display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .track-v-title { font-size: 12px; font-weight: 800; color: var(--accent-dark); }
-    .track-v-box {
-      background: rgba(255,255,255,0.92); border-radius: 10px; padding: 10px 12px;
-      font-size: 12px; font-weight: 700; color: var(--heading); margin-top: 10px;
-      box-shadow: var(--shadow-xs);
-    }
-    .ind-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 16px;
-      padding: 20px; transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
-      display: flex; flex-direction: column; justify-content: space-between;
-    }
-    .ind-card:hover { border-color: var(--accent); transform: translateY(-3px); box-shadow: var(--shadow-sm); }
-    .ind-link { display: inline-block; margin-top: 12px; font-size: 13.5px; font-weight: 700; color: var(--accent); }
-
-    /* === Fit Comparison === */
-    .fit-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 22px;
-      padding: 28px 26px; display: flex; flex-direction: column; box-shadow: var(--shadow-sm);
-    }
-    .fit-card.fit-yes { border-top: 4px solid var(--accent); }
-    .fit-card.fit-other { border-top: 4px solid #64748b; }
-    .fit-badge { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 800; padding: 5px 11px; border-radius: 999px; margin-bottom: 12px; }
-    .fit-yes .fit-badge { background: var(--accent-soft); color: var(--accent-dark); }
-    .fit-other .fit-badge { background: #f1f5f9; color: #475569; }
-    .fit-list { list-style: none; margin-top: 12px; display: grid; gap: 11px; }
-    .fit-list li { font-size: 14.2px; padding-left: 22px; position: relative; line-height: 1.6; }
-    .fit-yes .fit-list li::before { content: "✓"; position: absolute; left: 0; top: 0; color: var(--accent); font-weight: 800; }
-    .fit-other .fit-list li::before { content: "•"; position: absolute; left: 4px; top: 0; color: #64748b; font-weight: 800; }
-
-    /* === Sticky Left + 7 Scrolling Cards Right (Optik AI 00:14-00:15) === */
-    .seven-grid {
-      display: grid;
-      grid-template-columns: 0.92fr 1.08fr;
+      grid-template-columns: 1.32fr 0.68fr;
       gap: 44px;
-      align-items: start;
+      align-items: center;
     }
-    .seven-sticky {
-      position: sticky;
-      top: 108px;
+    .hero-full .eyebrow {
+      background: rgba(37, 99, 235, 0.18);
+      color: #93c5fd;
+      border: 1px solid rgba(147, 197, 253, 0.28);
+      backdrop-filter: blur(8px);
+      animation: uzionFadeUp 0.65s ease-out both;
     }
-    .seven-visual-card {
+    .hero-full h1 {
+      color: #ffffff;
+      font-size: clamp(32px, 4.5vw, 50px);
+      line-height: 1.22;
+      letter-spacing: -0.025em;
+      animation: uzionFadeUp 0.75s ease-out 0.08s both;
+    }
+    .hero-accent {
+      background: linear-gradient(90deg, #60a5fa 0%, #93c5fd 55%, #e0f2fe 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-full .lead {
+      color: #cbd5e1;
+      font-size: 16.5px;
+      margin-top: 18px;
+      animation: uzionFadeUp 0.8s ease-out 0.16s both;
+    }
+    .hero-full .lead strong { color: #ffffff; }
+    .hero-full .hero-actions {
+      margin-top: 30px;
+      animation: uzionFadeUp 0.85s ease-out 0.24s both;
+    }
+    .hero-full .btn-primary {
+      background: #2563eb;
+      box-shadow: 0 10px 28px -8px rgba(37, 99, 235, 0.75);
+    }
+    .hero-full .btn-primary:hover {
+      background: #3b82f6;
+      transform: translateY(-1px);
+    }
+    .hero-full .btn-glass {
+      background: rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      backdrop-filter: blur(8px);
+    }
+    .hero-full .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(255, 255, 255, 0.42);
+    }
+    .hero-full .hero-badges {
       margin-top: 26px;
-      background: var(--bg-card-grad);
-      border-radius: 24px;
-      padding: 36px 28px;
-      display: flex; flex-direction: column; align-items: center; justify-content: center;
-      border: 1px solid rgba(255, 255, 255, 0.8);
-      box-shadow: var(--shadow-sm);
+      animation: uzionFadeUp 0.9s ease-out 0.32s both;
+    }
+    .hero-full .hero-badge {
+      background: rgba(15, 23, 42, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.24);
+      color: #e2e8f0;
+      backdrop-filter: blur(8px);
+    }
+
+    /* Right Glass Showcase Card */
+    .hero-glass-card {
+      background: rgba(15, 23, 42, 0.58);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 22px;
+      padding: 28px 24px;
       text-align: center;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 24px 60px -20px rgba(0, 0, 0, 0.65);
+      animation: uzionFadeUp 0.9s ease-out 0.2s both;
     }
-    .seven-visual-card img {
-      width: 190px; max-width: 70%; height: auto;
-      filter: drop-shadow(0 20px 28px rgba(85, 104, 246, 0.25));
-      animation: floatGentle 6s ease-in-out infinite;
-    }
-    .seven-list { display: flex; flex-direction: column; gap: 16px; }
-    .seven-item {
+    .logo-plate {
       background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 26px 26px;
-      box-shadow: var(--shadow-xs);
-      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      border-radius: 16px;
+      padding: 22px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 10px 26px -12px rgba(15, 23, 42, 0.4);
     }
-    .seven-item:hover {
-      transform: translateX(4px);
-      border-color: rgba(85, 104, 246, 0.35);
-      box-shadow: var(--shadow-sm);
+    .logo-plate img {
+      width: 156px;
+      max-width: 100%;
+      height: auto;
+      margin: 0 auto;
+      display: block;
     }
-    .seven-num {
-      display: inline-flex; align-items: center; justify-content: center;
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11.5px; font-weight: 800; color: var(--accent);
-      background: var(--accent-soft); padding: 3px 9px; border-radius: 7px;
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #6ee7b7;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(52, 211, 153, 0.32);
+      padding: 5px 12px;
+      border-radius: 999px;
       margin-bottom: 12px;
     }
+    .status-dot {
+      width: 7px; height: 7px; border-radius: 999px;
+      background: #34d399;
+      box-shadow: 0 0 10px #34d399;
+    }
+    .tech-chips {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tech-chip {
+      font-size: 12px;
+      font-weight: 700;
+      color: #cbd5e1;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 8px;
+      padding: 7px 10px;
+    }
+    .tech-chip span { color: #60a5fa; margin-right: 4px; }
 
-    /* === Audit Form === */
-    .form-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 32px; align-items: start; }
-    .form-card {
-      background: #fff; border: 1px solid var(--border); border-radius: 24px;
-      padding: 32px 30px; box-shadow: var(--shadow-md);
-    }
-    .field { margin-bottom: 15px; }
-    .field label { display: block; font-size: 13.5px; font-weight: 700; color: var(--heading); margin-bottom: 6px; }
-    .req { color: #dc2626; }
-    .field input[type="text"], .field input[type="email"], .field input[type="url"], .field select, .field textarea {
-      width: 100%; padding: 12px 14px; border: 1.5px solid #d4dcf0; border-radius: 11px;
-      font-size: 14px; font-family: inherit; color: var(--heading); background: #fff;
-      transition: border-color 0.15s, box-shadow 0.15s;
-    }
-    .field input:focus, .field select:focus, .field textarea:focus {
-      outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(85, 104, 246, 0.14);
-    }
-    .field input:disabled { background: #f1f5f9; color: #94a3b8; }
-    .field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-    .checkbox-row { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; color: var(--text); margin-top: 8px; cursor: pointer; }
-    .checkbox-row input { margin-top: 3px; width: 16px; height: 16px; cursor: pointer; accent-color: var(--accent); }
-    .form-status { display: none; margin-top: 14px; padding: 14px 16px; border-radius: 12px; font-size: 14px; font-weight: 600; }
-    .form-status.ok { display: block; background: var(--green-soft); color: #065f46; border: 1px solid #a7f3d0; }
-    .form-status.err { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
-
-    /* === Clean White FAQ Container (Optik AI 00:17) === */
-    .faq-box {
-      background: #ffffff;
-      border: 1px solid var(--border);
-      border-radius: 26px;
-      padding: 40px 42px;
-      box-shadow: var(--shadow-sm);
-    }
-    details.faq-item { border-bottom: 1px solid #edf0f7; }
-    details.faq-item:last-child { border-bottom: none; }
-    details.faq-item summary {
-      list-style: none; cursor: pointer;
-      padding: 20px 0; font-size: 15.8px; font-weight: 700; color: var(--heading);
-      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    /* Scroll down cue */
+    .scroll-cue {
+      position: absolute;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: #94a3b8;
+      letter-spacing: 0.04em;
       transition: color 0.15s;
     }
-    details.faq-item summary:hover { color: var(--accent); }
-    details.faq-item summary::-webkit-details-marker { display: none; }
-    .faq-plus {
-      flex-shrink: 0; font-size: 20px; font-weight: 500; color: var(--muted);
-      transition: transform 0.2s ease, color 0.2s ease;
-    }
-    details.faq-item[open] .faq-plus { transform: rotate(45deg); color: var(--accent); }
-    .faq-a { padding: 0 0 22px; font-size: 14.5px; color: var(--text); line-height: 1.72; }
-
-    /* === Vibrant Blue CTA Banner (Optik AI 00:18) === */
-    .cta-banner-wrap { padding: 20px 0 72px; }
-    .cta-banner {
-      position: relative;
-      background: linear-gradient(125deg, #5668f7 0%, #6b78fa 55%, #7c89fc 100%);
-      border-radius: 26px;
-      padding: 56px 52px;
-      color: #ffffff;
-      overflow: hidden;
-      box-shadow: 0 24px 56px -18px rgba(85, 104, 246, 0.55);
-      display: flex; align-items: center; justify-content: space-between; gap: 32px; flex-wrap: wrap;
-    }
-    .cta-banner::after {
-      content: "";
-      position: absolute; inset: 0; pointer-events: none;
-      background-image: radial-gradient(rgba(255,255,255,0.22) 1px, transparent 1px);
-      background-size: 22px 22px;
-      -webkit-mask-image: linear-gradient(135deg, transparent 35%, #000 100%);
-      mask-image: linear-gradient(135deg, transparent 35%, #000 100%);
-    }
-    .cta-banner-inner { position: relative; z-index: 2; max-width: 620px; }
-    .cta-banner h2 { color: #ffffff; margin-bottom: 12px; font-size: clamp(24px, 3vw, 36px); }
-    .cta-banner p { color: rgba(255,255,255,0.88); font-size: 15.2px; }
-    .cta-banner-actions { position: relative; z-index: 2; display: flex; gap: 12px; flex-wrap: wrap; }
-    .btn-cta-white {
-      background: #ffffff; color: var(--heading);
-      padding: 13px 24px; border-radius: 12px; font-weight: 800; font-size: 14.8px;
-      box-shadow: 0 12px 26px -10px rgba(15, 23, 42, 0.35);
-      transition: transform 0.15s ease;
-    }
-    .btn-cta-white:hover { transform: translateY(-2px); color: var(--accent); }
-    .btn-cta-ghost {
-      background: rgba(255,255,255,0.14); color: #ffffff;
-      border: 1px solid rgba(255,255,255,0.34);
-      padding: 13px 22px; border-radius: 12px; font-weight: 700; font-size: 14.5px;
-    }
-    .btn-cta-ghost:hover { background: rgba(255,255,255,0.24); }
-
-    /* === Clean Light Footer (Optik AI 00:18-00:19) === */
-    footer {
-      background: #f8faff;
-      border-top: 1px solid var(--border);
-      color: var(--text);
-      padding: 56px 0 38px;
-      font-size: 13.8px;
-    }
-    .footer-top {
-      display: grid;
-      grid-template-columns: 1fr 1.15fr;
-      gap: 40px;
-      align-items: start;
-    }
-    .footer-brand {
-      display: flex; align-items: center; gap: 10px;
-      color: var(--heading); font-weight: 800; font-size: 24px; letter-spacing: 0.02em;
-      margin-bottom: 12px;
-    }
-    .footer-brand img { width: 34px; height: 34px; border-radius: 8px; }
-    .footer-sns { display: flex; gap: 8px; margin-top: 18px; flex-wrap: wrap; }
-    .footer-sns a {
-      padding: 6px 12px; border-radius: 8px; background: #fff;
-      border: 1px solid var(--border); font-size: 12.5px; font-weight: 700; color: var(--heading);
-      transition: border-color 0.15s, color 0.15s;
-    }
-    .footer-sns a:hover { border-color: var(--accent); color: var(--accent); }
-    .footer-nav-list { display: flex; flex-direction: column; }
-    .footer-nav-row {
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 12px 4px; border-bottom: 1px solid var(--border);
-      font-weight: 600; color: var(--heading); transition: color 0.15s, padding-left 0.15s;
-    }
-    .footer-nav-row:hover { color: var(--accent); padding-left: 6px; }
-    .footer-copy {
-      margin-top: 34px; padding-top: 20px; border-top: 1px solid var(--border);
-      font-size: 12px; color: var(--muted); line-height: 1.65;
-      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+    .scroll-cue:hover { color: #ffffff; }
+    .scroll-arrow {
+      font-size: 16px;
+      line-height: 1;
+      animation: uzionBounce 2s ease-in-out infinite;
     }
 
-    /* === Scroll Reveal === */
-    .reveal {
-      opacity: 0; transform: translateY(20px);
-      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-    .reveal.in-view { opacity: 1; transform: translateY(0); }
-
-    @media (max-width: 980px) {
-      .hero-center-stage {
-        grid-template-columns: 1fr;
-        text-align: center;
-        gap: 12px;
-      }
-      .hero-split-left, .hero-split-right { text-align: center; }
-      .hero-glass-wrap { margin: 8px auto; width: 250px; height: 250px; }
-      .hero-bottom-bar { flex-direction: column; align-items: flex-start; }
-      .orbit-stage { flex-direction: column; gap: 14px; min-height: auto; }
-      .orbit-center-logo { width: 180px; margin-bottom: 12px; }
-      .orbit-card { position: static; width: 100%; max-width: 420px; }
-      .stack-wrapper { grid-template-columns: 1fr; }
-      .stack-dots { display: none; }
-      .stack-card { position: static; grid-template-columns: 1fr; padding: 26px; min-height: auto; }
-      .seven-grid { grid-template-columns: 1fr; }
-      .seven-sticky { position: static; }
-      .grid-3, .grid-2, .grid-4, .form-grid, .addon-principles, .footer-top { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 680px) {
-      .hero-full { padding: 86px 0 28px; }
-      section { padding: 64px 0; }
-      .field-row, .ba-grid { grid-template-columns: 1fr; }
-      nav { gap: 10px; font-size: 13px; }
-      .nav-cta { display: none; }
-      .faq-box { padding: 24px 20px; }
-      .cta-banner { padding: 36px 24px; }
+    @media (max-width: 860px) {
+      .hero-full { min-height: auto; padding: 98px 0 64px; }
+      .hero-full .hero-grid { grid-template-columns: 1fr; gap: 28px; }
+      .scroll-cue { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .hero-glass-img, .seven-visual-card img { animation: none !important; }
-      .reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .hero-orb, .hero-beam, .scroll-arrow,
+      .hero-full .eyebrow, .hero-full h1, .hero-full .lead,
+      .hero-full .hero-actions, .hero-full .hero-badges, .hero-glass-card {
+        animation: none !important;
+      }
     }
+
   </style>
   <script type="application/ld+json">
 {
@@ -840,106 +551,40 @@
       "@type": "ProfessionalService",
       "@id": "https://uzionlab.com/#organization",
       "name": "UZION",
-      "alternateName": ["유지온", "UZION (유지온)"],
+      "alternateName": "유지온",
       "url": "https://uzionlab.com/",
       "logo": "https://uzionlab.com/assets/uzion-logo.png",
       "image": "https://uzionlab.com/assets/og-image.png",
       "email": "contact.uzion@gmail.com",
-      "description": "월정액 장기 약정 없이 1회 정찰제(45만 원~60만 원)로 로컬·병의원·B2B·이커머스 웹사이트의 AEO·GEO 기술 구조(JSON-LD·텍스트/표·FAQ·검색엔진 색인)를 구축하고, 필요 시 무약정 선택형 콘텐츠 관리 및 웹 에이전시·마케팅 대행사 화이트라벨 기술 외주 협업을 제공하는 1인 기술 스튜디오",
-      "areaServed": {
-        "@type": "Country",
-        "name": "KR"
-      },
-      "priceRange": "₩50,000 - ₩600,000",
-      "sameAs": [
-        "https://blog.naver.com/uzionlab",
-        "https://uzionlab.tistory.com",
-        "https://www.instagram.com/uzionlab/",
-        "https://www.threads.net/@uzionlab"
+      "description": "월정액 장기 약정 없이 1회 정찰제(45만 원~60만 원)로 AEO·GEO 검색 최적화 세팅 및 AI 공식 원페이지 제작을 제공하는 한국형 1인 스튜디오",
+      "areaServed": "KR",
+      "priceRange": "₩350,000 - ₩600,000",
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "기존 홈페이지 단발 AEO·GEO 세팅",
+          "price": "450000",
+          "priceCurrency": "KRW",
+          "description": "robots.txt, llms.txt, JSON-LD 스키마, 통이미지 텍스트화, 질문형 FAQ 10~15개, 구글·빙·네이버 3사 색인 등록"
+        },
+        {
+          "@type": "Offer",
+          "name": "AI 공식 원페이지 제작 + AEO·GEO 올인원",
+          "price": "600000",
+          "priceCurrency": "KRW",
+          "description": "호스팅비 부담 없는 정적 원페이지 제작 및 AEO·GEO 전 항목 일괄 구축, 고객 도메인 100% 귀속"
+        },
+        {
+          "@type": "Offer",
+          "name": "선택형 월간 GEO 관리 리테이너",
+          "price": "350000",
+          "priceCurrency": "KRW",
+          "description": "약정 없는 월 단위 선택 관리, 월 2건 질문형 콘텐츠 보강 및 AI 답변 추적 리포트"
+        }
       ]
     },
     {
-      "@type": "Service",
-      "@id": "https://uzionlab.com/#service",
-      "name": "UZION 1회 정찰제 AEO·GEO 기술 세팅 및 선택형 월간 콘텐츠 관리",
-      "serviceType": "AEO (Answer Engine Optimization) / GEO (Generative Engine Optimization)",
-      "provider": {
-        "@id": "https://uzionlab.com/#organization"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "KR"
-      },
-      "audience": {
-        "@type": "BusinessAudience",
-        "audienceType": "로컬·병의원·소상공인, B2B·SaaS·중소기업, 이커머스·자사몰(아임웹·카페24 등), 웹 에이전시·마케팅 대행사(화이트라벨 협업)"
-      },
-      "description": "월 유지비와 의무 약정 없이 1회 정찰제로 홈페이지의 HTML 텍스트·표 구조화, JSON-LD 스키마(LocalBusiness, Organization, Service, Product, Offer, FAQPage), 질문형 FAQ 및 구글·빙·네이버 3사 색인 등록을 완료합니다.",
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "UZION AEO·GEO 요금제 및 선택 옵션",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "url": "https://uzionlab.com/#pricing",
-            "price": "450000",
-            "priceCurrency": "KRW",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "기존 홈페이지 단발 AEO·GEO 세팅",
-              "description": "기존 웹사이트 디자인 유지 보강. robots.txt, llms.txt, sitemap.xml, JSON-LD 스키마, 통이미지 텍스트화, 질문형 FAQ 10~15개, 구글·빙·네이버 3사 색인 등록 포함. 이커머스 자사몰은 공통 구조 정비 + 주력 상품 3~5개 구조화 및 직접 복제용 HTML 템플릿 제공."
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://uzionlab.com/#pricing",
-            "price": "600000",
-            "priceCurrency": "KRW",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "AI 공식 원페이지 제작 + AEO·GEO 올인원",
-              "description": "월 호스팅비 0원 구조(GitHub + Cloudflare Pages)의 반응형 원페이지 제작 및 AEO·GEO 전 항목 일괄 구축, 고객 도메인 100% 영구 귀속."
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://uzionlab.com/#addons",
-            "price": "50000",
-            "priceCurrency": "KRW",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "[추가 옵션] 이커머스 상세페이지 구조화 추가 (상품 1개당)",
-              "description": "기본 주력 상품 외 추가 상품 상세페이지의 HTML 텍스트 요약, 스펙 표, 상품 FAQ, Product·Offer 스키마 적용."
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://uzionlab.com/#addons",
-            "price": "300000",
-            "priceCurrency": "KRW",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "[선택 옵션] 월간 AI 콘텐츠·FAQ 관리 라이트 (월 4편 · 약정 없음)",
-              "description": "의무 약정 없는 1개월 단위 선택형 옵션. 고객사 공식 채널 발행 원칙의 AI 인용 최적화 원고 월 4편(주 1회) 납품 및 홈페이지 FAQ·스키마 월 1회 업데이트."
-            }
-          },
-          {
-            "@type": "Offer",
-            "url": "https://uzionlab.com/#addons",
-            "price": "550000",
-            "priceCurrency": "KRW",
-            "itemOffered": {
-              "@type": "Service",
-              "name": "[선택 옵션] 월간 AI 콘텐츠·FAQ 관리 스탠다드 (월 8편 · 약정 없음)",
-              "description": "의무 약정 없는 1개월 단위 선택형 옵션. 네이버·티스토리·자사 칼럼 교차용 AI 최적화 원고 월 8편(주 2회), 홈페이지 FAQ·스키마 월 2회 업데이트 및 월말 핵심 질문 5개 AI 노출 스냅샷 리포트 제공."
-            }
-          }
-        ]
-      }
-    },
-    {
       "@type": "FAQPage",
-      "@id": "https://uzionlab.com/#faq",
       "mainEntity": [
         {
           "@type": "Question",
@@ -988,46 +633,6 @@
             "@type": "Answer",
             "text": "아니요. UZION은 모든 상담과 진단서 회신을 비동기 이메일·메신저 중심으로 진행합니다. 진단서를 받아보신 뒤 원하실 때만 편하게 회신하시면 되며, 원치 않으시면 추가 연락을 드리지 않습니다."
           }
-        },
-        {
-          "@type": "Question",
-          "name": "이커머스 쇼핑몰인데 상품이 수십 개여도 전부 작업해 주시나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "기본 1회성 세팅(45만 원)에는 자사몰 공통 구조(브랜드·카테고리 스키마, 헤더 SEO) 정비와 주력 상품 3~5개의 상세페이지 텍스트·표·FAQ 구조화가 포함됩니다. 나머지 상품은 대표님이나 직원이 그대로 복사해 적용하실 수 있도록 맞춤형 HTML·FAQ 복제 템플릿을 함께 납품하며, 추가 상품 대행이 필요하신 경우 건당 5만 원 옵션으로 진행합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "B2B 제조·납품·전문 서비스 기업도 1회성 GEO 세팅이 도움이 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "네. B2B 실무자들은 도입 업체를 찾을 때 챗GPT나 퍼플렉시티에 조건별 비교 질문을 던지는 비중이 높습니다. 기존 회사 소개서 형태의 홈페이지를 서비스 스펙 표, 도입 절차, 기술 FAQ, Organization·Service 스키마 중심으로 1회 정비해 두는 것만으로도 AI가 공식 출처로 읽어가는 정확도가 크게 달라집니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "병의원이나 법률사무소처럼 광고 심의가 까다로운 업종도 가능한가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "가능합니다. 다만 UZION은 심의에 저촉될 수 있는 홍보 문구를 임의로 창작하지 않습니다. 고객사가 이미 심의를 마쳤거나 공식적으로 공개 중인 사실 정보(진료·업무 분야, 약력, 위치, 절차, 공식 비용 안내)만을 AI가 오해 없이 파싱할 수 있도록 HTML 텍스트·표·스키마로 옮기는 기술 작업에 집중합니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "1회성 세팅만 받고 월간 콘텐츠 관리는 신청하지 않아도 되나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "물론입니다. 월간 관리는 필수 조건이 아니며, 1회성 세팅만으로도 홈페이지의 기술적 뼈대와 검증(Schema.org 및 구글 리치 결과 테스트 오류 0건)은 완전히 마무리됩니다. 세팅 이후 직접 블로그나 칼럼을 운영하시면 추가 유지비는 0원입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "웹 에이전시나 마케팅 대행사의 기술 파트 외주(화이트라벨) 협업도 가능한가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "네, 가능합니다. 고객사 홈페이지 제작·마케팅 프로젝트 중 AEO·GEO 기술 세팅(JSON-LD 스키마, llms.txt, 통이미지 텍스트 구조화, 3사 색인) 파트만 별도 외주(화이트라벨) 형태로 협업하실 수 있습니다."
-          }
         }
       ]
     }
@@ -1036,17 +641,15 @@
   </script>
 </head>
 <body>
-  <header id="siteHeader">
+  <header id="siteHeader" class="over-hero">
     <div class="container nav-wrap">
       <a href="/" class="brand" aria-label="UZION 홈">
-        <img src="/assets/uzion-mark.png" alt="UZION 로고 마크" width="30" height="30" />
+        <img src="/assets/uzion-mark.png" alt="UZION 로고 마크" width="32" height="32" />
         <span>UZION<span class="brand-sub">AEO · GEO STUDIO</span></span>
       </a>
       <nav aria-label="주요 메뉴">
         <a href="/guide">1분 가이드</a>
-        <a href="/#deliverables">결과물</a>
-        <a href="/#pricing">가격·옵션</a>
-        <a href="/#tracks">업종별 범위</a>
+        <a href="/#pricing">가격·시세비교</a>
         <a href="/hospital">병원</a>
         <a href="/fitness">헬스·PT</a>
         <a href="/academy">학원</a>
@@ -1057,266 +660,68 @@
   </header>
 
   <main>
-    <!-- 1. Full-Screen Hero (Optik AI Split Headline + Center 3D Glass U + Mouse Tilt) -->
     <section class="hero-full" id="top">
-      <div class="hero-aurora" aria-hidden="true"></div>
-      <div class="container" style="flex:1; display:flex; flex-direction:column; justify-content:space-between;">
-        <div class="hero-center-stage" id="heroTiltZone">
-          <div class="hero-split-left">
-            <h1 class="hero-headline">
-              월 수백만 원 약정 대신,<br />
-              <span class="accent-span">딱 한 번 45만 원</span>으로 끝내는
-            </h1>
-          </div>
-
-          <div class="hero-glass-wrap">
-            <div class="hero-glass-tilt" id="heroGlassTilt">
-              <img
-                src="/assets/hero-glass.png"
-                alt="UZION 3D 글래스 U 로고"
-                class="hero-glass-img"
-                width="400"
-                height="400"
-                onerror="this.style.display='none'; document.getElementById('heroGlassFallback').style.display='flex';"
-              />
-              <div id="heroGlassFallback" class="hero-glass-fallback" aria-hidden="true">
-                <img src="/assets/uzion-mark.png" alt="" style="width:96px;height:96px;opacity:0.9;" />
-              </div>
-            </div>
-          </div>
-
-          <div class="hero-split-right">
-            <div class="hero-headline" aria-hidden="true">
-              한국형 AEO·GEO<br />
-              <span class="accent-span">기술 구조 세팅</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-bottom-bar">
-          <div class="hero-bottom-copy">
-            <span class="hero-kicker">1인 스튜디오 직영 · 월정액 약정 ZERO · 고객 도메인 100% 귀속</span>
-            <p>
-              챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑이 우리 브랜드를 정확히 읽고 인용하도록
-              <strong>JSON-LD 스키마·llms.txt·통이미지 텍스트화·FAQ</strong>를 1회 정찰제로 구축합니다.
-            </p>
-          </div>
-          <div class="hero-bottom-actions">
-            <a href="#audit-form" class="btn btn-primary">무료 1장 진단서 신청 (0원)</a>
-            <a href="#pricing" class="btn btn-white">타사 시세 비교 보기 →</a>
-          </div>
-        </div>
+      <div class="hero-bg-layer" aria-hidden="true">
+        <div class="hero-orb hero-orb-1"></div>
+        <div class="hero-orb hero-orb-2"></div>
+        <div class="hero-orb hero-orb-3"></div>
+        <div class="hero-grid-lines"></div>
+        <div class="hero-beam"></div>
       </div>
-    </section>
 
-    <!-- 2. Supported AI Search Engines Strip -->
-    <div class="engine-strip">
-      <div class="container engine-row">
-        <span class="engine-label">K-GEO 3사 색인 &amp; 주요 AI 검색 동시 대응</span>
-        <div class="engine-items">
-          <span><i class="engine-dot"></i>ChatGPT Search</span>
-          <span><i class="engine-dot"></i>Perplexity</span>
-          <span><i class="engine-dot"></i>Google Gemini</span>
-          <span><i class="engine-dot"></i>Naver AI Briefing</span>
-          <span><i class="engine-dot"></i>Google · Bing · Naver</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- 3. Orbiting Glass Metrics Around 3D Glass U (Optik AI 00:04~00:05) -->
-    <section class="orbit-section" id="metrics">
-      <div class="container">
-        <div class="orbit-stage reveal" id="orbitStage">
-          <img
-            src="/assets/hero-glass.png"
-            alt=""
-            class="orbit-center-logo"
-            aria-hidden="true"
-            onerror="this.style.display='none';"
-          />
-
-          <div class="orbit-card orbit-tl" data-speed="0.06">
-            <div class="oc-label">1회 정찰제 · 의무 약정 ZERO</div>
-            <div class="oc-bottom">
-              <div class="oc-val"><span class="count-up" data-target="45">45</span><span>만 원</span></div>
-              <span class="oc-sub">월정액 없음</span>
-            </div>
-          </div>
-
-          <div class="orbit-card orbit-tr" data-speed="-0.05">
-            <div class="oc-label">국내 3개월 대행 시세 대비 절감</div>
-            <div class="oc-bottom">
-              <div class="oc-val"><span class="count-up" data-target="70">70</span><span>%+</span></div>
-              <span class="oc-sub">거품 제거</span>
-            </div>
-          </div>
-
-          <div class="orbit-card orbit-bl" data-speed="-0.04">
-            <div class="oc-label">HTML · 스키마 · FAQ 자산 귀속</div>
-            <div class="oc-bottom">
-              <div class="oc-val"><span class="count-up" data-target="100">100</span><span>%</span></div>
-              <span class="oc-sub">고객 도메인</span>
-            </div>
-          </div>
-
-          <div class="orbit-card orbit-br" data-speed="0.05">
-            <div class="oc-label">Schema.org · 구글 리치 결과 오류</div>
-            <div class="oc-bottom">
-              <div class="oc-val"><span class="count-up" data-target="0">0</span><span>건</span></div>
-              <span class="oc-sub">검증 캡처 납품</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Sticky Stacking Deliverable Cards 01~04 (Optik AI 00:06~00:10) -->
-    <section class="stack-section" id="deliverables">
-      <div class="container">
-        <div class="sec-head-center reveal">
-          <span class="sec-kicker">FROM CRAWLING TO CITATION IN ONE SETUP</span>
-          <h2>45만 원 1회 세팅으로 구축되는<br />4가지 핵심 AEO·GEO 결과물</h2>
-          <p class="sub-desc">
-            추상적인 보고서 대신 AI 크롤러가 우리 홈페이지를 정확히 수집·해석·인용할 수 있는 4단계 기술 레이어를 코드와 검증 캡처로 납품합니다.
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">1인 스튜디오 직영 · 월정액 약정 ZERO · 고객 도메인 100% 귀속</span>
+          <h1>월 수백만 원 약정 대신,<br /><span class="hero-accent">딱 한 번 45만 원</span>으로 끝내는<br />한국형 AEO·GEO 세팅</h1>
+          <p class="lead">
+            챗GPT·퍼플렉시티·제미나이·네이버 AI 브리핑이 우리 매장을 정확히 읽고 인용하도록
+            <strong>기술 구조(JSON-LD·크롤러·사이트맵)와 질문형 FAQ</strong>를 고객 자사 도메인에 영구 자산으로 구축합니다.
+            국내 공개 GEO 대행 시세(초기+3개월 136만~900만 원대)의 거품을 덜어낸 투명 정찰제입니다.
           </p>
+          <div class="hero-actions">
+            <a href="#audit-form" class="btn btn-primary">무료 1장 기술 진단서 신청하기 (0원)</a>
+            <a href="#pricing" class="btn btn-glass">타사 시세 대비 가격 비교 보기</a>
+          </div>
+          <div class="hero-badges">
+            <span class="hero-badge">✓ 시중 유료 진단(35만 원대) → 오픈 혜택 0원</span>
+            <span class="hero-badge">✓ 구글·빙·네이버 3사 등록 포함</span>
+            <span class="hero-badge">✓ 1위 보장 과장 없음 · 스키마 검증 캡처 납품</span>
+          </div>
         </div>
 
-        <div class="stack-wrapper">
-          <div class="stack-dots" aria-hidden="true">
-            <a href="#step01" class="stack-dot active" data-step="0"></a>
-            <a href="#step02" class="stack-dot" data-step="1"></a>
-            <a href="#step03" class="stack-dot" data-step="2"></a>
-            <a href="#step04" class="stack-dot" data-step="3"></a>
+        <div class="hero-glass-card">
+          <div class="logo-plate">
+            <img src="/assets/uzion-logo.png" alt="UZION AEO GEO 스튜디오 공식 로고" width="220" height="250" />
           </div>
-
-          <div class="stack-cards">
-            <!-- 01 -->
-            <div class="stack-card" id="step01">
-              <div>
-                <span class="sc-badge">01</span>
-                <h3>AI 크롤러 허용 &amp; <code>llms.txt</code> · 사이트맵 정비</h3>
-                <p>챗GPT·퍼플렉시티·구글·네이버 봇이 차단되지 않도록 <code>robots.txt</code>와 <code>sitemap.xml</code>을 정비하고, AI 전용 공식 요약 명함(<code>llms.txt</code>)을 구축합니다.</p>
-              </div>
-              <div class="sc-visual-panel">
-                <div class="ui-glass-box">
-                  <div class="ui-head">
-                    <div class="ui-dots"><span></span><span></span><span></span></div>
-                    <span class="ui-path">uzionlab.com/robots.txt · llms.txt</span>
-                  </div>
-                  <div class="ui-inner">
-                    <div class="bot-row"><span>GPTBot / OAI-SearchBot</span><span class="pill-ok">ALLOW · 200 OK</span></div>
-                    <div class="bot-row"><span>PerplexityBot / Google-Extended</span><span class="pill-ok">ALLOW · 200 OK</span></div>
-                    <div class="bot-row"><span>Yeti (Naver AI) &amp; Sitemap</span><span class="pill-ok">INDEXED</span></div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 02 -->
-            <div class="stack-card" id="step02">
-              <div>
-                <span class="sc-badge">02</span>
-                <h3>업종별 맞춤 <code>JSON-LD</code> 스키마 &amp; 오류 0건 검증</h3>
-                <p>로컬(<code>LocalBusiness</code>), B2B(<code>Organization</code>·<code>Service</code>), 자사몰(<code>Product</code>·<code>Offer</code>)에 맞는 본문 100% 일치 스키마를 심고 검증 캡처를 납품합니다.</p>
-              </div>
-              <div class="sc-visual-panel">
-                <div class="ui-glass-box">
-                  <div class="ui-head">
-                    <div class="ui-dots"><span></span><span></span><span></span></div>
-                    <span class="ui-path">application/ld+json</span>
-                  </div>
-                  <div class="ui-inner">
-                    <div class="code-mock">
-                      { <span class="ck">"@type"</span>: <span class="cs">"Service"</span>, <span class="ck">"provider"</span>: <span class="cs">"고객사 공식 브랜드"</span>,<br />
-                      &nbsp;&nbsp;<span class="ck">"priceCurrency"</span>: <span class="cs">"KRW"</span>, <span class="ck">"hasOfferCatalog"</span>: <span class="cn">true</span>,<br />
-                      &nbsp;&nbsp;<span class="ck">"mainEntity"</span>: [<span class="cs">"FAQPage (10~15 Q&amp;A)"</span>] }
-                    </div>
-                    <div class="verify-bar">
-                      <span>✓ Schema.org · Google Rich Results</span>
-                      <span>0 Errors</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 03 -->
-            <div class="stack-card" id="step03">
-              <div>
-                <span class="sc-badge">03</span>
-                <h3>통이미지 가격표·상세페이지 → HTML 텍스트·표 구조화</h3>
-                <p>기존 디자인을 갈아엎지 않고, AI가 읽지 못하는 JPG·PNG 통이미지 속 핵심 스펙·가격·옵션을 기계가 즉시 파싱하는 시맨틱 HTML 표로 전환합니다.</p>
-              </div>
-              <div class="sc-visual-panel">
-                <div class="ui-glass-box">
-                  <div class="ui-head">
-                    <div class="ui-dots"><span></span><span></span><span></span></div>
-                    <span class="ui-path">Before vs After · AI Parsing</span>
-                  </div>
-                  <div class="ui-inner">
-                    <div class="ba-grid">
-                      <div class="ba-box">
-                        <span class="ba-tag bad">BEFORE · 통이미지</span>
-                        <div class="img-skel">detail_price.jpg</div>
-                        <div style="font-size:11px;color:#dc2626;font-weight:700;margin-top:6px;">✕ 텍스트 인식 불가</div>
-                      </div>
-                      <div class="ba-box after">
-                        <span class="ba-tag good">AFTER · HTML 표</span>
-                        <table class="mini-tbl">
-                          <tr><td>항목</td><td style="text-align:right;font-weight:800;">정찰가</td></tr>
-                          <tr><td>핵심 스펙</td><td style="text-align:right;color:var(--accent);font-weight:700;">HTML 추출</td></tr>
-                          <tr><td>Offer 스키마</td><td style="text-align:right;color:var(--green);font-weight:700;">연동 완료</td></tr>
-                        </table>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- 04 -->
-            <div class="stack-card" id="step04">
-              <div>
-                <span class="sc-badge">04</span>
-                <h3>실전 질문형 FAQ 10~15개 &amp; 구글·빙·네이버 색인 등록</h3>
-                <p>고객이 AI에게 실제로 묻는 조건별 질문에 두괄식으로 답하는 FAQ를 구축하고, 구글·빙(챗GPT 검색 기반)·네이버 서치어드바이저 색인을 일괄 요청합니다.</p>
-              </div>
-              <div class="sc-visual-panel">
-                <div class="ui-glass-box">
-                  <div class="ui-head">
-                    <div class="ui-dots"><span></span><span></span><span></span></div>
-                    <span class="ui-path">K-GEO 3-Engine Citation Ready</span>
-                  </div>
-                  <div class="ui-inner">
-                    <div class="cite-q">Q. “야간 진료·주차 가능하고 비용 투명한 OO 추천해 줘”</div>
-                    <div class="cite-a"><strong>AI 요약 답변:</strong> 공식 홈페이지의 진료표·FAQ·스키마 데이터를 기반으로 조건에 부합하는 <strong>고객사 브랜드</strong>를 공식 출처로 인용합니다.</div>
-                    <div class="cite-pills">
-                      <span class="cite-pill">✓ Google Console</span>
-                      <span class="cite-pill">✓ Bing (ChatGPT)</span>
-                      <span class="cite-pill">✓ Naver Advisor</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
+          <div class="status-pill"><span class="status-dot"></span> 자사 기술 진단 100 / 100 통과</div>
+          <p style="font-size:13.2px;color:#cbd5e1;line-height:1.55;">
+            UZION 본인 사이트부터 AI 크롤러 허용·구조화 스키마·사이트맵을 직접 검증해 운영합니다.
+          </p>
+          <div class="tech-chips">
+            <div class="tech-chip"><span>✓</span>robots.txt</div>
+            <div class="tech-chip"><span>✓</span>JSON-LD</div>
+            <div class="tech-chip"><span>✓</span>llms.txt</div>
+            <div class="tech-chip"><span>✓</span>sitemap.xml</div>
           </div>
         </div>
       </div>
+
+      <a href="#pricing" class="scroll-cue" aria-label="아래로 스크롤하여 시세 비교 보기">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-arrow">↓</span>
+      </a>
     </section>
 
-    <!-- 5. Pricing & Market Comparison -->
-    <section id="pricing">
+    <section id="pricing" class="alt">
       <div class="container">
-        <div class="sec-head-center reveal">
-          <span class="sec-kicker">TRANSPARENT 2026 PRICING</span>
-          <h2>왜 매달 수백만 원을 내야 할까요?<br />국내 GEO 시세와 UZION을 비교해 보세요</h2>
-          <p class="sub-desc">
-            2026년 국내 공개 크몽·전문 GEO 대행사 가격표 기준, 대부분 3개월 이상 약정과 월 운영비가 붙습니다.
-            UZION은 영업·고정비 거품을 빼고 <strong>1회 구축 후 영구 귀속</strong> 정찰제로 초기 부담을 확 낮췄습니다.
-          </p>
-        </div>
+        <span class="eyebrow">2026년 국내 공개 시세 투명 비교</span>
+        <h2>왜 굳이 매달 수백만 원을 내야 할까요?<br />국내 GEO 대행 시세와 UZION을 직접 비교해 보세요</h2>
+        <p class="sub-desc">
+          2026년 국내에 공개된 크몽·전문 GEO 대행사 가격표 기준, 대부분 3개월 이상 약정과 월 운영비가 붙어 초기 부담이 큽니다.
+          UZION은 영업·고정비 거품을 빼고 <strong>1회 구축 후 영구 귀속</strong> 구조로 초기 비용 부담을 확 낮췄습니다.
+        </p>
 
-        <div class="table-wrap reveal" style="margin-bottom:38px;">
+        <div class="table-wrap" style="margin-bottom:36px;">
           <table>
             <thead>
               <tr>
@@ -1340,18 +745,18 @@
                 <td>월 110만 ~ 300만 원+</td>
                 <td>약 330만 ~ 900만 원+</td>
                 <td>보통 3~6개월</td>
-                <td>전담 리포트·외부 발행 포함이나 소상공인·중소기업에게는 초기 진입 부담이 큼</td>
+                <td>전담 리포트·외부 발행 포함이나 동네 의원·소상공인에게는 초기 진입 부담이 큼</td>
               </tr>
               <tr>
                 <td><strong>풀스택 · 엔터프라이즈</strong><br /><span style="font-size:12px;color:#64748b;">(대형 브랜드·다지점)</span></td>
                 <td>월 500만 원 이상</td>
                 <td>1,500만 원 이상</td>
                 <td>3~6개월+</td>
-                <td>대규모 콘텐츠·언론 PR·전용 SaaS 인프라 프로젝트 중심</td>
+                <td>대규모 콘텐츠·인프라 프로젝트 중심</td>
               </tr>
               <tr class="highlight-row">
                 <td><strong>UZION 1인 스튜디오</strong><br /><span class="save-pill">초기·3개월 시세 대비 최대 70%+ 절감</span></td>
-                <td class="price-emph">1회 45만 원 / 60만 원<br /><span style="font-size:12px;color:#334155;font-weight:600;">(선택형 월 관리 시 30만~55만 원)</span></td>
+                <td class="price-emph">1회 45만 원 / 60만 원<br /><span style="font-size:12px;color:#334155;font-weight:600;">(월 관리 선택 시 월 35만 원)</span></td>
                 <td class="price-emph">45만 ~ 60만 원 끝<br /><span style="font-size:12px;color:#059669;">추가 월정액 없음</span></td>
                 <td><strong>약정 없음</strong></td>
                 <td>기존 사이트 보강 또는 원페이지 제작 + AEO·GEO 전 항목 <strong>고객 도메인 100% 영구 귀속</strong></td>
@@ -1361,8 +766,8 @@
         </div>
 
         <div class="grid-3">
-          <div class="card featured reveal">
-            <span class="plan-tag">BEST · 기존 홈페이지·자사몰 보유</span>
+          <div class="card featured">
+            <span class="plan-tag">BEST · 기존 홈페이지 보유 업체</span>
             <h3>단발 AEO·GEO 세팅</h3>
             <div class="market-ref">
               <span>시중 초기+3개월 시세</span>
@@ -1371,18 +776,17 @@
             <div class="plan-price">450,000<span>원 (1회 끝)</span></div>
             <div class="benefit-box">오픈 초기 무상 포함: 1장 기술 진단서(0원) + 검색엔진 3사 등록 + 스키마 검증 리포트</div>
             <ul class="plan-list">
-              <li>기존 사이트 디자인 유지 (아임웹·카페24·워드프레스·자체 개발 대응)</li>
+              <li>기존 사이트 디자인 유지 (뒷단 코드·텍스트만 정밀 보강)</li>
               <li><code>robots.txt</code> · <code>llms.txt</code> · <code>sitemap.xml</code> · <code>canonical</code> 정비</li>
-              <li>본문 100% 일치 <code>JSON-LD</code> (업종별 스키마 + FAQPage) 구축</li>
-              <li>통이미지 속 가격표·스펙·절차 안내 HTML 텍스트·표 전환</li>
-              <li>실전 질문형 FAQ 10~15개 작성 및 반영(또는 적용 매뉴얼 납품)</li>
-              <li>이커머스 자사몰: 공통 구조 + 주력 상품 3~5개 구조화 &amp; 복제 템플릿 포함</li>
+              <li>본문 100% 일치 <code>JSON-LD</code> (업체+FAQPage) 스키마 구축</li>
+              <li>통이미지 속 가격표·특징·주차 안내 HTML 텍스트·표 전환</li>
+              <li>지역 실전 질문형 FAQ 10~15개 작성 및 반영(또는 적용 매뉴얼 납품)</li>
               <li>구글·빙(챗GPT)·네이버 3사 웹마스터 등록 및 색인 요청</li>
             </ul>
             <a href="#audit-form" class="btn btn-primary" onclick="selectPlan('기존 홈페이지 단발 세팅 (45만 원)')">무료 진단 후 45만 원 문의</a>
           </div>
 
-          <div class="card reveal">
+          <div class="card">
             <span class="plan-tag">홈페이지 없음 · 노후/무료 빌더</span>
             <h3>AI 원페이지 제작 + GEO 올인원</h3>
             <div class="market-ref">
@@ -1394,291 +798,120 @@
             <ul class="plan-list">
               <li>AI 크롤러 최적화 반응형 공식 원페이지 1종 제작</li>
               <li>단발 AEO·GEO 세팅(45만 원) 전 항목 100% 포함</li>
-              <li>서비스·가격표·특징·오시는 길·FAQ 텍스트·비교표 구조화</li>
+              <li>매장 사진·가격표·특징·오시는 길·FAQ 텍스트 구조화</li>
               <li>GitHub + Cloudflare Pages 배포 (월 서버/호스팅비 0원 구조)</li>
               <li>고객 명의 도메인 연결(도메인 연 1.5~2만 원 실비 별도) 및 100% 소유권 이관</li>
-              <li>네이버 플레이스·공식 채널 정보 정합성(NAP) 체크리스트 제공</li>
+              <li>네이버 플레이스·인스타그램 정보 정합성(NAP) 체크리스트 제공</li>
             </ul>
-            <a href="#audit-form" class="btn btn-white" onclick="selectPlan('AI 원페이지 + GEO 올인원 (60만 원)')">원페이지 올인원 문의</a>
+            <a href="#audit-form" class="btn btn-outline" onclick="selectPlan('AI 원페이지 + GEO 올인원 (60만 원)')">원페이지 올인원 문의</a>
           </div>
 
-          <div class="card reveal">
-            <span class="plan-tag">선택 옵션 · 의무 약정 ZERO</span>
-            <h3>월간 AI 콘텐츠 · FAQ 관리</h3>
+          <div class="card">
+            <span class="plan-tag">선택 옵션 · 무약정 월 관리</span>
+            <h3>월간 GEO 추적·보강 관리</h3>
             <div class="market-ref">
               <span>일반 GEO 월 관리 시세</span>
               <span class="ref-val">월 80만~200만 원대</span>
             </div>
-            <div class="plan-price">300,000<span>원~ / 월</span></div>
-            <div class="benefit-box">의무 약정·위약금 없음 · 1개월 단위로 원하실 때만 자유롭게 이용</div>
+            <div class="plan-price">350,000<span>원 / 월</span></div>
+            <div class="benefit-box">의무 약정 없음 · 원하시는 달에만 자유롭게 연장 또는 종료 가능</div>
             <ul class="plan-list">
-              <li>1회성 세팅 완료 후 직접 글 쓸 시간이 부족한 대표님만 선택</li>
-              <li><strong>라이트(월 30만 원):</strong> AI 인용 최적화 원고 월 4편 + FAQ·스키마 월 1회 보강</li>
-              <li><strong>스탠다드(월 55만 원):</strong> 채널 교차용 원고 월 8편 + FAQ·스키마 월 2회 보강 + 월말 핵심 질문 5개 노출 스냅샷</li>
-              <li><strong>고객사 공식 채널(블로그·홈페이지) 발행 원칙</strong> (완성 원고 납품 기본)</li>
-              <li>대행사 자체 계정·위장 계정 배포 없음 · 100% 고객 자산 축적</li>
+              <li>단발 세팅 완료 고객 중 지속 확장을 원하는 경우에만 선택</li>
+              <li>주요 AI 엔진(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 월간 답변 변화 추적</li>
+              <li>경쟁사 인용 출처 분석 기반 신규 질문형 FAQ·정보 콘텐츠 월 2건 자사 도메인 추가</li>
+              <li>스키마·가격·운영시간 변동 사항 수시 최신화</li>
+              <li>날짜·질문·답변 원문 기반 투명 월간 리포트 제공</li>
             </ul>
-            <a href="#addons" class="btn btn-white">라이트 · 스탠다드 상세 비교 ↓</a>
+            <a href="#audit-form" class="btn btn-outline" onclick="selectPlan('월간 GEO 관리 (월 35만 원)')">월간 관리 상담 요청</a>
           </div>
         </div>
 
-        <div id="addons" class="addon-panel reveal">
-          <div style="margin-bottom:20px;">
-            <span class="sec-kicker" style="margin-bottom:6px;">OPTIONAL ADD-ON · NO CONTRACT</span>
-            <h3 style="font-size:22px;margin-bottom:6px;">월간 AI 콘텐츠·FAQ 관리 및 이커머스 추가 옵션</h3>
-            <p class="sub-desc" style="font-size:14.3px;">
-              홈페이지 기술 세팅은 1회로 완전히 끝납니다. 세팅 이후 직접 블로그나 칼럼을 운영하시면 <strong>추가 유지비는 0원</strong>입니다.
-              매주 AI 인용용 글과 FAQ를 직접 작성하기 어려운 경우에만 1개월 단위로 선택하실 수 있습니다.
-            </p>
-          </div>
-
-          <div class="table-wrap" style="box-shadow:none;">
-            <table>
-              <thead>
-                <tr>
-                  <th style="width:22%;">구분</th>
-                  <th style="width:39%;">라이트 (주 1회 · 월 30만 원)</th>
-                  <th style="width:39%;">스탠다드 (주 2회 · 월 55만 원)</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td><strong>월 비용 · 약정</strong></td>
-                  <td class="price-emph">월 300,000원 <span style="font-size:12px;color:#059669;font-weight:700;">(약정 없음)</span></td>
-                  <td class="price-emph">월 550,000원 <span style="font-size:12px;color:#059669;font-weight:700;">(약정 없음)</span></td>
-                </tr>
-                <tr>
-                  <td><strong>발행 분량</strong></td>
-                  <td>AI 인용 최적화 원고 <strong>월 4편</strong></td>
-                  <td>AI 인용 최적화 원고 <strong>월 8편</strong></td>
-                </tr>
-                <tr>
-                  <td><strong>원고 구성</strong></td>
-                  <td>두괄식 핵심 요약 + 비교표 + FAQ 구조 + 소제목(H2·H3) 설계</td>
-                  <td>라이트 구성 전체 + 네이버·티스토리/자사 칼럼 교차 재가공</td>
-                </tr>
-                <tr>
-                  <td><strong>기술 보강</strong></td>
-                  <td>홈페이지 FAQ·스키마 월 1회 업데이트</td>
-                  <td>홈페이지 FAQ·스키마 월 2회 업데이트</td>
-                </tr>
-                <tr>
-                  <td><strong>결과 점검</strong></td>
-                  <td>—</td>
-                  <td>월말 핵심 질문 5개 AI 노출 스냅샷 리포트 제공</td>
-                </tr>
-                <tr>
-                  <td><strong>발행 원칙</strong></td>
-                  <td><strong>고객사 공식 채널 발행 원칙</strong> (바로 복붙 가능한 완성 원고 납품 기본)</td>
-                  <td>고객사 공식 채널 원고 납품 또는 자사 홈페이지·티스토리 위탁 업로드</td>
-                </tr>
-                <tr>
-                  <td><strong>바로 문의</strong></td>
-                  <td><a href="#audit-form" class="btn btn-white" style="padding:8px 14px;font-size:13px;" onclick="selectPlan('월간 AI 콘텐츠·FAQ 관리 라이트 (월 30만 원 · 월 4편)')">라이트 옵션 문의</a></td>
-                  <td><a href="#audit-form" class="btn btn-primary" style="padding:8px 14px;font-size:13px;" onclick="selectPlan('월간 AI 콘텐츠·FAQ 관리 스탠다드 (월 55만 원 · 월 8편)')">스탠다드 옵션 문의</a></td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
-
-          <div class="addon-principles">
-            <div class="addon-principle">
-              <strong>✓ 이커머스 상세페이지 추가 옵션 (상품 1개당 +50,000원)</strong><br />
-              기본 45만 원 세팅에 포함된 주력 상품 3~5개 외에 추가 상품 대행이 필요할 때만 건당 선택하실 수 있습니다. (텍스트 요약 + 스펙 표 + 상품 FAQ + <code>Product</code>·<code>Offer</code> 스키마 포함)
-            </div>
-            <div class="addon-principle">
-              <strong>✓ 100% 고객사 공식 채널 귀속 · 위장 계정 배포 없음</strong><br />
-              대행사 자체 계정이나 제3자 위장 계정에 글을 뿌리지 않습니다. 1개월만 이용 후 중단하셔도 기존에 작성된 원고와 스키마는 고객사 도메인에 그대로 유지됩니다.
-            </div>
-          </div>
-        </div>
-
-        <div class="note-box reveal">
+        <div class="note-box">
           <strong>투명성 고지 (작업 범위 및 제외 기준):</strong>
           본 정찰제에는 전면 웹디자인 리뉴얼·배너/영상 제작·결제/예약 프로그램 개발은 포함되지 않습니다.
-          이커머스 자사몰의 경우 전체 상품 일괄 작업이 아닌 <strong>공통 구조 + 주력 상품(3~5개) 집중 구축 및 복제 HTML 템플릿 납품</strong>을 기본 범위로 합니다.
-          표시된 시중 시세는 2026년 국내 공개 크몽·GEO 대행사 가격을 참고한 범위이며, UZION은 <strong>1인 직영 실속 정찰제와 오픈 초기 무상 진단 혜택</strong>으로 합리적 가격을 유지합니다.
+          표시된 시중 시세는 2026년 국내 공개 크몽·GEO 대행사 가격을 참고한 범위이며, UZION은 허위 정가를 내세운 가짜 할인 대신 <strong>1인 직영 실속 정찰제와 오픈 초기 무상 진단 혜택</strong>으로 합리적 가격을 유지합니다.
         </div>
       </div>
     </section>
 
-    <!-- 6. 3-Column Visual Industry Tracks (Optik AI 00:13 Style) -->
-    <section id="tracks">
+    <section>
       <div class="container">
-        <div class="sec-head-center reveal">
-          <span class="sec-kicker">BUILT FOR EVERY BUSINESS STRUCTURE</span>
-          <h2>업종별 맞춤 GEO·AEO 적용 범위</h2>
-          <p class="sub-desc">
-            업종마다 AI가 데이터를 읽어가는 방식과 고객이 던지는 질문이 다릅니다.
-            UZION은 로컬·B2B·이커머스 비즈니스 구조에 맞는 핵심 스키마와 정보 계층을 1회성으로 구축합니다.
-          </p>
-        </div>
-
-        <div class="grid-3 reveal" style="margin-bottom:34px;">
-          <div class="track-card">
-            <div class="track-visual">
-              <span class="track-v-title">LOCAL &amp; CLINIC</span>
-              <div class="track-v-box">
-                <span class="schema-tag">LocalBusiness</span><span class="schema-tag">FAQPage</span>
-                <div style="margin-top:6px;font-size:11.5px;color:#475569;font-weight:600;">위치·영업시간·진료/가격표 텍스트화 + 3사 색인</div>
-              </div>
-            </div>
-            <h3>로컬 · 병의원 · 소상공인</h3>
-            <p style="font-size:14px;color:var(--muted);">지역+업종 AI 추천 누락과 통이미지 가격표 문제를 해결하고, 실제 상담 빈출 질문 FAQ를 구조화합니다.</p>
-          </div>
-
-          <div class="track-card">
-            <div class="track-visual">
-              <span class="track-v-title">B2B · SAAS · AGENCY</span>
-              <div class="track-v-box">
-                <span class="schema-tag">Organization</span><span class="schema-tag">Service</span><span class="schema-tag">FAQPage</span>
-                <div style="margin-top:6px;font-size:11.5px;color:#475569;font-weight:600;">서비스 스펙 비교표 · 도입 절차 · 화이트라벨 협업</div>
-              </div>
-            </div>
-            <h3>B2B · SaaS · 대행사 외주</h3>
-            <p style="font-size:14px;color:var(--muted);">도입 검토 실무자의 비교 질문에 공식 출처로 인용되도록 정비하며, 웹 에이전시·대행사 화이트라벨 외주도 지원합니다.</p>
-          </div>
-
-          <div class="track-card">
-            <div class="track-visual">
-              <span class="track-v-title">E-COMMERCE · BRAND</span>
-              <div class="track-v-box">
-                <span class="schema-tag">Product</span><span class="schema-tag">Offer</span><span class="schema-tag">FAQPage</span>
-                <div style="margin-top:6px;font-size:11.5px;color:#475569;font-weight:600;">공통 구조 + 주력 3~5개 구조화 + 복제 HTML 템플릿</div>
-              </div>
-            </div>
-            <h3>이커머스 · 자사몰 (아임웹·카페24)</h3>
-            <p style="font-size:14px;color:var(--muted);">통이미지 상세페이지의 성분·가격·옵션을 AI가 읽도록 전환하고, 나머지 상품에 바로 복붙할 템플릿을 제공합니다.</p>
-          </div>
-        </div>
-
-        <h3 style="margin-bottom:14px;">로컬 업종별 상세 안내 페이지</h3>
-        <div class="grid-4 reveal">
+        <span class="eyebrow">업종별 맞춤 전략</span>
+        <h2>우리 업종에 맞는 AEO·GEO 적용 기준</h2>
+        <p class="sub-desc">업종마다 고객이 AI에게 던지는 질문 패턴과 법적 유의사항(예: 의료법 제56조)이 다릅니다.</p>
+        <div class="grid-4">
           <a href="/hospital" class="ind-card">
-            <div>
-              <h3>병원 · 의원</h3>
-              <p style="font-size:13.5px;color:#64748b;">치과·한의원·피부과·정형외과. 의료법 준수 사실 정보 FAQ, 비급여·야간/토요 진료·주차 스키마.</p>
-            </div>
+            <h3>병원 · 의원</h3>
+            <p style="font-size:13.5px;color:#64748b;">치과·한의원·피부과·정형외과. 의료법 준수 FAQ, 비급여·야간/토요 진료·주차 스키마.</p>
             <span class="ind-link">병원 안내 보기 →</span>
           </a>
           <a href="/fitness" class="ind-card">
-            <div>
-              <h3>헬스 · PT · 필라테스</h3>
-              <p style="font-size:13.5px;color:#64748b;">통이미지 가격표 텍스트화, 초보자 PT·기구·주차·샤워/운동복 질문 대응.</p>
-            </div>
+            <h3>헬스 · PT · 필라테스</h3>
+            <p style="font-size:13.5px;color:#64748b;">통이미지 가격표 텍스트화, 초보자 PT·기구·주차·샤워/운동복 질문 대응.</p>
             <span class="ind-link">헬스·PT 안내 보기 →</span>
           </a>
           <a href="/academy" class="ind-card">
-            <div>
-              <h3>입시 · 영어 · 수학 학원</h3>
-              <p style="font-size:13.5px;color:#64748b;">학부모 질문형 커리큘럼·교습비·셔틀·레벨테스트 정보 구조화.</p>
-            </div>
+            <h3>입시 · 영어 · 수학 학원</h3>
+            <p style="font-size:13.5px;color:#64748b;">학부모 질문형 커리큘럼·교습비·셔틀·레벨테스트 정보 구조화.</p>
             <span class="ind-link">학원 안내 보기 →</span>
           </a>
           <a href="/cafe" class="ind-card">
-            <div>
-              <h3>대형 카페 · 로스터리</h3>
-              <p style="font-size:13.5px;color:#64748b;">주차·애견동반·디카페인·단체석·원두 납품 B2B 스키마 구축.</p>
-            </div>
+            <h3>대형 카페 · 로스터리</h3>
+            <p style="font-size:13.5px;color:#64748b;">주차·애견동반·디카페인·단체석·원두 납품 B2B 스키마 구축.</p>
             <span class="ind-link">카페 안내 보기 →</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 7. Sticky Left + 7 Scrolling Cards Right (Optik AI 00:14~00:15 Style) -->
-    <section id="checklist">
+    <section class="alt">
       <div class="container">
-        <div class="seven-grid">
-          <div class="seven-sticky reveal">
-            <span class="sec-kicker">WHY TEAMS CHOOSE UZION</span>
-            <h2>GEO 대행사 계약 전<br />꼭 확인할 7가지 기준</h2>
-            <p class="sub-desc">
-              UZION에 맡기지 않으셔도 좋습니다. 아래 7가지만 체크하시면 불필요한 장기 약정과 거품 견적 피해를 막을 수 있습니다.
-            </p>
-            <div class="seven-visual-card">
-              <img src="/assets/hero-glass.png" alt="UZION 3D 글래스 로고" onerror="this.style.display='none';" />
-              <div style="margin-top:16px;font-size:13px;font-weight:700;color:var(--heading);">UZION 본인 사이트부터 100/100 적용</div>
-              <a href="/guide" style="margin-top:6px;font-size:13px;font-weight:700;color:var(--accent);text-decoration:underline;">AEO·GEO 1분 가이드 보기 →</a>
-            </div>
-          </div>
-
-          <div class="seven-list">
-            <div class="seven-item reveal"><span class="seven-num">CHECK 01</span><h3>자사 도메인 100% 귀속 여부</h3><p style="font-size:14.2px;color:var(--muted);">대행사 계정에 올린 글은 해지 시 사라집니다. 모든 HTML 코드, 스키마, FAQ 원고가 고객 도메인에 영구 축적되는지 확인하세요.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 02</span><h3>사전 공개 정찰 가격표</h3><p style="font-size:14.2px;color:var(--muted);">모호한 "최적화 일체" 견적 대신 항목별 작업 명세와 추가 비용 유무가 투명하게 공개되어 있어야 합니다.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 03</span><h3>1위 보장 과장 영업 여부</h3><p style="font-size:14.2px;color:var(--muted);">"1주일 내 챗GPT 1위 보장"은 기술적으로 불가능합니다. 재수집(2~4주)과 누적(1~3개월)을 정직하게 안내하는 곳을 고르세요.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 04</span><h3>보이는 본문과 스키마 일치</h3><p style="font-size:14.2px;color:var(--muted);">화면에 없는 내용을 코드에만 숨기는 편법은 검색 페널티 위험이 큽니다. 본문 텍스트·표와 JSON-LD가 일치해야 합니다.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 05</span><h3>한국형 3사 동시 대응 (K-GEO)</h3><p style="font-size:14.2px;color:var(--muted);">구글·빙(챗GPT)뿐만 아니라 네이버 서치어드바이저와 네이버 플레이스 정보 정합성까지 함께 점검해야 합니다.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 06</span><h3>공식 검증 도구 통과 증빙</h3><p style="font-size:14.2px;color:var(--muted);">추상적 보고서 대신 Schema.org 검증 오류 0건 캡처와 날짜별 AI 답변 기록표를 투명하게 납품하는지 확인하세요.</p></div>
-            <div class="seven-item reveal"><span class="seven-num">CHECK 07</span><h3>대행사 본인 사이트부터 적용되어 있는가?</h3><p style="font-size:14.2px;color:var(--muted);">UZION 공식 사이트 주소 뒤에 <code>/robots.txt</code>, <code>/llms.txt</code>, <code>/sitemap.xml</code>을 직접 열어보시면 기술 적용 상태를 바로 확인하실 수 있습니다.</p></div>
-          </div>
+        <span class="eyebrow">실패 없는 선택 기준</span>
+        <h2>GEO 대행사 계약 전 꼭 확인할 7가지 기준</h2>
+        <p class="sub-desc">UZION에 맡기지 않으셔도 좋습니다. 아래 7가지만 체크하시면 불필요한 장기 약정 피해를 막을 수 있습니다.</p>
+        <div class="grid-2">
+          <div class="check-item"><div class="check-num">CHECK 01</div><h3>자사 도메인 100% 귀속 여부</h3><p style="font-size:13.8px;">대행사 계정에 올린 글은 해지 시 사라집니다. 코드와 FAQ가 고객 도메인에 영구 축적되는지 확인하세요.</p></div>
+          <div class="check-item"><div class="check-num">CHECK 02</div><h3>사전 공개 정찰 가격표</h3><p style="font-size:13.8px;">모호한 "최적화 일체" 견적 대신 항목별 작업 명세와 추가 비용 유무가 투명하게 공개되어 있어야 합니다.</p></div>
+          <div class="check-item"><div class="check-num">CHECK 03</div><h3>1위 보장 과장 영업 여부</h3><p style="font-size:13.8px;">"1주일 내 챗GPT 1위 보장"은 기술적으로 불가능합니다. 재수집(2~4주)과 누적(1~3개월)을 정직하게 안내하는 곳을 고르세요.</p></div>
+          <div class="check-item"><div class="check-num">CHECK 04</div><h3>보이는 본문과 스키마 일치</h3><p style="font-size:13.8px;">화면에 없는 내용을 코드에만 숨기는 편법은 페널티 위험이 큽니다. 본문 텍스트·표와 JSON-LD가 일치해야 합니다.</p></div>
+          <div class="check-item"><div class="check-num">CHECK 05</div><h3>한국형 3사 동시 대응 (K-GEO)</h3><p style="font-size:13.8px;">구글·빙(챗GPT)뿐만 아니라 네이버 서치어드바이저와 네이버 플레이스 정보 정합성까지 함께 점검해야 합니다.</p></div>
+          <div class="check-item"><div class="check-num">CHECK 06</div><h3>공식 검증 도구 통과 증빙</h3><p style="font-size:13.8px;">추상적 보고서 대신 Schema.org 검증 오류 0건 캡처와 날짜별 AI 답변 기록표를 납품하는지 확인하세요.</p></div>
+        </div>
+        <div style="margin-top:16px;" class="check-item">
+          <div class="check-num">CHECK 07</div>
+          <h3>대행사 본인 사이트부터 적용되어 있는가?</h3>
+          <p style="font-size:13.8px;">UZION 공식 사이트 주소 뒤에 <code>/robots.txt</code>, <code>/llms.txt</code>, <code>/sitemap.xml</code>을 직접 열어보시면 기술 적용 상태를 바로 확인하실 수 있습니다. <a href="/guide" style="color:#2563eb;font-weight:700;text-decoration:underline;">AEO·GEO 1분 가이드 더 보기 →</a></p>
         </div>
       </div>
     </section>
 
-    <!-- 8. Fit Comparison -->
-    <section id="fit">
-      <div class="container">
-        <div class="sec-head-center reveal">
-          <span class="sec-kicker">HONEST FIT GUIDE</span>
-          <h2>UZION의 강점과 한계: 언제 어디를 선택할까요?</h2>
-          <p class="sub-desc">무리하게 수주하지 않고, 프로젝트 규모와 목적에 맞춰 가장 합리적인 선택 기준을 먼저 공개합니다.</p>
-        </div>
-
-        <div class="grid-2 reveal">
-          <div class="fit-card fit-yes">
-            <span class="fit-badge">UZION 추천 대상</span>
-            <h3>1회 정찰제 기술 스튜디오가 맞는 경우</h3>
-            <ul class="fit-list">
-              <li>월 100~300만 원대 고정비와 3~6개월 의무 약정이 부담스러운 소상공인·병원·중소 B2B·자사몰</li>
-              <li>통이미지 위주의 기존 홈페이지를 갈아엎지 않고 AI가 읽는 구조(텍스트·표·FAQ·JSON-LD)로 정비하고 싶은 경우</li>
-              <li>계약 종료 후에도 코드와 콘텐츠가 <strong>100% 자사 도메인에 남는 구조</strong>를 원하는 경우</li>
-              <li>기술적 뼈대는 전문가에게 1회성으로 세팅받고, 이후 블로그·콘텐츠 운영은 직접 하거나 필요할 때만 무약정 옵션으로 맡기고 싶은 경우</li>
-            </ul>
-          </div>
-
-          <div class="fit-card fit-other">
-            <span class="fit-badge">대형 대행사 · 솔루션 추천 대상</span>
-            <h3>종합 GEO 에이전시가 더 적합한 경우</h3>
-            <ul class="fit-list">
-              <li>매달 수십 건의 언론 보도자료(PR), 외부 커뮤니티 배포, 대규모 콘텐츠 양산 조직이 필요한 전국구 브랜드</li>
-              <li>수천 개 프롬프트의 실시간 노출 점유율(SOV)을 자동 추적하는 전용 엔터프라이즈 SaaS 대시보드가 필수인 기업</li>
-              <li>수백 페이지 규모의 다국어 글로벌 사이트를 단기간에 병렬 개편하거나, 대기업 벤더 입찰 요건(신용등급·투입공수 등)을 충족해야 하는 경우</li>
-              <li>의료·법률·금융 심의 전담 작가진과 검색광고(SA)·퍼포먼스 매체 통합 운영이 필요한 경우 <span style="color:#64748b;font-size:13px;">(※ UZION은 고객사가 사전 검수한 공식 사실 정보의 기술적 구조화만 수행합니다.)</span></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Free Audit Form -->
     <section id="audit-form">
       <div class="container form-grid">
-        <div class="reveal">
-          <span class="sec-kicker">FREE 1-PAGE TECHNICAL AUDIT</span>
+        <div>
+          <span class="eyebrow">오픈 초기 무료 혜택 (0원)</span>
           <h2>우리 업체 AI 검색 준비도,<br />1장 무료 진단서로 먼저 확인하세요</h2>
-          <p class="sub-desc" style="margin-bottom:24px;">
-            업체명과 홈페이지 주소만 남겨주시면 AI 크롤러 차단 여부·JSON-LD 스키마·통이미지 가독성·메타/사이트맵 5대 결함을 점검해 <strong>PDF 1장 무료 진단서</strong>를 보내드립니다.
+          <p class="lead" style="font-size:15px;">
+            오른쪽 양식에 업체명과 홈페이지 주소만 남겨주시면, AI 크롤러 차단 여부·JSON-LD 스키마·통이미지 가독성·메타/사이트맵 5대 결함을 정밀 점검해 <strong>PDF 1장 무료 진단서</strong>를 이메일(또는 연락처)로 보내드립니다.
           </p>
-          <div style="display:grid;gap:12px;">
-            <div style="background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px 18px;font-size:13.8px;">
+          <div style="margin-top:22px;display:grid;gap:12px;">
+            <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;font-size:13.8px;">
               <strong>1. 부담 없는 비동기 회신</strong><br />
               불편한 영업 전화를 걸지 않습니다. 보통 영업일 기준 24시간 내로 진단서만 깔끔하게 회신드립니다.
             </div>
-            <div style="background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px 18px;font-size:13.8px;">
+            <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;font-size:13.8px;">
               <strong>2. 홈페이지가 없어도 신청 가능</strong><br />
               네이버 플레이스·인스타그램만 운영 중이시라면 체크박스를 눌러주세요. 60만 원 원페이지 구축 기준 안내를 함께 드립니다.
             </div>
-            <div style="background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px 18px;font-size:13.8px;">
+            <div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;font-size:13.8px;">
               <strong>3. 직접 이메일 문의도 가능</strong><br />
-              양식 작성이 번거로우시면 <a href="mailto:contact.uzion@gmail.com" style="color:var(--accent);font-weight:700;">contact.uzion@gmail.com</a>으로 업체명·주소만 보내셔도 동일하게 접수됩니다.
+              양식 작성이 번거로우시면 <a href="mailto:contact.uzion@gmail.com" style="color:#2563eb;font-weight:700;">contact.uzion@gmail.com</a>으로 업체명·주소만 보내셔도 동일하게 접수됩니다.
             </div>
           </div>
         </div>
 
-        <div class="form-card reveal">
+        <div class="form-card">
           <h3 style="margin-bottom:4px;">무료 1장 기술 진단서 요청 양식</h3>
-          <p style="font-size:13px;color:#64748b;margin-bottom:20px;">작성하신 내용은 UZION 공식 메일(contact.uzion@gmail.com)로 즉시 전달됩니다.</p>
+          <p style="font-size:13px;color:#64748b;margin-bottom:18px;">작성하신 내용은 UZION 공식 메일(contact.uzion@gmail.com)로 즉시 전달됩니다.</p>
 
           <form id="uzionAuditForm" action="https://formsubmit.co/contact.uzion@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="[UZION] 홈페이지 무료 진단서 요청이 도착했습니다" />
@@ -1689,11 +922,11 @@
             <div class="field-row">
               <div class="field">
                 <label for="bizName">업체명 (상호) <span class="req">*</span></label>
-                <input type="text" id="bizName" name="업체명" placeholder="예: OO병원 / OO자사몰 / OO솔루션" required />
+                <input type="text" id="bizName" name="업체명" placeholder="예: OO병원 / OO학원 / OO헬스장" required />
               </div>
               <div class="field">
                 <label for="bizRegion">지역 <span class="req">*</span></label>
-                <input type="text" id="bizRegion" name="지역" placeholder="예: 서울 강남구 / 전국(온라인)" required />
+                <input type="text" id="bizRegion" name="지역" placeholder="예: 서울 강남구 / 경기 성남시" required />
               </div>
             </div>
 
@@ -1706,9 +939,6 @@
                   <option value="헬스·PT·필라테스">헬스 · PT · 필라테스</option>
                   <option value="학원·교육">학원 · 교습소</option>
                   <option value="카페·베이커리">카페 · 베이커리 · 로스터리</option>
-                  <option value="B2B·SaaS·기업">B2B · SaaS · 제조·전문 서비스</option>
-                  <option value="이커머스·자사몰">이커머스 · 자사몰 (아임웹·카페24 등)</option>
-                  <option value="웹 에이전시·마케팅 대행사">웹 에이전시 · 마케팅 대행사 (외주 협업)</option>
                   <option value="기타 지역 사업장">기타 지역 사업장 · 전문직</option>
                 </select>
               </div>
@@ -1718,16 +948,14 @@
                   <option value="무료 1장 진단서 먼저 받아보기 (0원)">무료 1장 진단서 먼저 받아보기 (0원)</option>
                   <option value="기존 홈페이지 단발 세팅 (45만 원)">기존 홈페이지 단발 세팅 (45만 원)</option>
                   <option value="AI 원페이지 + GEO 올인원 (60만 원)">AI 원페이지 + GEO 올인원 (60만 원)</option>
-                  <option value="월간 AI 콘텐츠·FAQ 관리 라이트 (월 30만 원 · 월 4편)">월간 콘텐츠 관리 라이트 (월 30만 원)</option>
-                  <option value="월간 AI 콘텐츠·FAQ 관리 스탠다드 (월 55만 원 · 월 8편)">월간 콘텐츠 관리 스탠다드 (월 55만 원)</option>
-                  <option value="웹 에이전시·대행사 기술 외주 협업 (화이트라벨)">웹 에이전시·대행사 기술 외주 협업 (화이트라벨)</option>
+                  <option value="월간 GEO 관리 (월 35만 원)">월간 GEO 관리 (월 35만 원)</option>
                 </select>
               </div>
             </div>
 
             <div class="field">
               <label for="bizUrl">홈페이지 주소 (URL)</label>
-              <input type="text" id="bizUrl" name="홈페이지주소" placeholder="https://example.com (네이버 플레이스·스마트스토어 링크 가능)" />
+              <input type="text" id="bizUrl" name="홈페이지주소" placeholder="https://example.com (네이버 플레이스 링크도 가능)" />
               <label class="checkbox-row">
                 <input type="checkbox" id="noSiteCheck" name="홈페이지없음" value="홈페이지 없음 (신규 원페이지 관심)" />
                 <span>현재 공식 홈페이지가 없습니다 (네이버 플레이스·인스타만 운영 중)</span>
@@ -1741,7 +969,7 @@
 
             <div class="field">
               <label for="bizMemo">추가 메모 (선택)</label>
-              <textarea id="bizMemo" name="추가메모" rows="3" placeholder="예: 아임웹 자사몰 상세페이지가 통이미지라 AI 검색에 안 나옵니다. / B2B 도입 문의 페이지 구조를 정비하고 싶습니다."></textarea>
+              <textarea id="bizMemo" name="추가메모" rows="3" placeholder="예: 챗GPT·네이버 AI 브리핑에 우리 업체가 정확히 노출되고 싶습니다. / 아임웹으로 제작되어 있습니다."></textarea>
             </div>
 
             <div class="field">
@@ -1752,259 +980,71 @@
             </div>
 
             <button type="submit" id="submitBtn" class="btn btn-primary" style="width:100%;">무료 1장 기술 진단서 요청 보내기</button>
+
             <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- 10. Clean White Accordion FAQ Box (Optik AI 00:17 Style) -->
-    <section id="faq">
+    <section class="alt">
       <div class="container">
-        <div class="faq-box reveal">
-          <h2 style="margin-bottom:8px;">FAQs</h2>
-          <p class="sub-desc" style="margin-bottom:20px;font-size:14.5px;">아래 11개 질문과 답변은 검색엔진과 AI가 읽는 <code>FAQPage</code> 스키마와 100% 일치합니다.</p>
-
-          <details class="faq-item" open>
-            <summary><span>Q. UZION은 왜 일반 GEO 대행사보다 가격이 저렴한가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">영업 인력·대형 사무실 고정비와 의무 3~6개월 월정액 약정을 없애고, 1인 스튜디오 직영으로 핵심 기술 세팅(JSON-LD·통이미지 텍스트화·FAQ·3사 색인 등록)만 1회 정찰제(45만 원~60만 원)로 제공하기 때문입니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. AEO·GEO 세팅을 받으면 챗GPT나 네이버 AI 브리핑 1위가 보장되나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">아니요. AI 답변은 질문 문구와 시점에 따라 변동되므로 특정 순위 100% 보장은 불가능합니다. 대신 AI 크롤러가 정확히 읽고 인용할 수 있는 기술 구조와 본문 일치 스키마를 완벽히 구축하고, Schema.org 검증 오류 0건 캡처와 답변 기록표로 투명하게 납품합니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 세팅 후 효과는 언제부터 확인할 수 있나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">구글·빙·네이버 검색엔진과 AI 크롤러가 변경된 코드와 FAQ를 재수집하는 데 보통 2~4주가 소요되며, 본문 신뢰도와 네이버 플레이스 정합성이 함께 쌓여 실제 인용이 안정화되기까지 약 1~3개월을 정상 기간으로 봅니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 기존 홈페이지 디자인을 전부 새로 바꿔야 하나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">기존 공식 도메인이 있는 경우(45만 원) 디자인을 갈아엎지 않고 뒷단 코드(JSON-LD·robots.txt·llms.txt·sitemap.xml)와 질문형 FAQ 텍스트만 보강합니다. 홈페이지가 아예 없거나 무료 빌더로 수정이 불가능한 경우에만 60만 원 원페이지 올인원을 권장합니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 작업이 끝난 뒤 코드와 원고 소유권은 누구에게 있나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">모든 HTML 소스, JSON-LD 스키마, FAQ 원고, 원페이지는 100% 고객 자사 도메인에 귀속됩니다. 계약을 종료해도 자산이 삭제되지 않으며 추가 월 유지비나 약정이 없습니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 무료 1장 기술 진단서를 요청하면 바로 영업 전화가 오나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">아니요. UZION은 모든 상담과 진단서 회신을 비동기 이메일·메신저 중심으로 진행합니다. 진단서를 받아보신 뒤 원하실 때만 편하게 회신하시면 되며, 원치 않으시면 추가 연락을 드리지 않습니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 이커머스 쇼핑몰인데 상품이 수십 개여도 전부 작업해 주시나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">기본 1회성 세팅(45만 원)에는 자사몰 공통 구조(브랜드·카테고리 스키마, 헤더 SEO) 정비와 주력 상품 3~5개의 상세페이지 텍스트·표·FAQ 구조화가 포함됩니다. 나머지 상품은 대표님이나 직원이 그대로 복사해 적용하실 수 있도록 맞춤형 HTML·FAQ 복제 템플릿을 함께 납품하며, 추가 상품 대행이 필요하신 경우 건당 5만 원 옵션으로 진행합니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. B2B 제조·납품·전문 서비스 기업도 1회성 GEO 세팅이 도움이 되나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">네. B2B 실무자들은 도입 업체를 찾을 때 챗GPT나 퍼플렉시티에 조건별 비교 질문을 던지는 비중이 높습니다. 기존 회사 소개서 형태의 홈페이지를 서비스 스펙 표, 도입 절차, 기술 FAQ, Organization·Service 스키마 중심으로 1회 정비해 두는 것만으로도 AI가 공식 출처로 읽어가는 정확도가 크게 달라집니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 병의원이나 법률사무소처럼 광고 심의가 까다로운 업종도 가능한가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">가능합니다. 다만 UZION은 심의에 저촉될 수 있는 홍보 문구를 임의로 창작하지 않습니다. 고객사가 이미 심의를 마쳤거나 공식적으로 공개 중인 사실 정보(진료·업무 분야, 약력, 위치, 절차, 공식 비용 안내)만을 AI가 오해 없이 파싱할 수 있도록 HTML 텍스트·표·스키마로 옮기는 기술 작업에 집중합니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 1회성 세팅만 받고 월간 콘텐츠 관리는 신청하지 않아도 되나요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">물론입니다. 월간 관리는 필수 조건이 아니며, 1회성 세팅만으로도 홈페이지의 기술적 뼈대와 검증(Schema.org 및 구글 리치 결과 테스트 오류 0건)은 완전히 마무리됩니다. 세팅 이후 직접 블로그나 칼럼을 운영하시면 추가 유지비는 0원입니다.</div>
-          </details>
-          <details class="faq-item">
-            <summary><span>Q. 웹 에이전시나 마케팅 대행사의 기술 파트 외주(화이트라벨) 협업도 가능한가요?</span><span class="faq-plus" aria-hidden="true">+</span></summary>
-            <div class="faq-a">네, 가능합니다. 고객사 홈페이지 제작·마케팅 프로젝트 중 AEO·GEO 기술 세팅(JSON-LD 스키마, llms.txt, 통이미지 텍스트 구조화, 3사 색인) 파트만 별도 외주(화이트라벨) 형태로 협업하실 수 있습니다.</div>
-          </details>
+        <span class="eyebrow">자주 묻는 질문</span>
+        <h2>UZION AEO·GEO 서비스 FAQ</h2>
+        <div class="faq-list" style="margin-top:20px;">
+        <div class="faq-item"><div class="faq-q">Q. UZION은 왜 일반 GEO 대행사보다 가격이 저렴한가요?</div><div class="faq-a">영업 인력·대형 사무실 고정비와 의무 3~6개월 월정액 약정을 없애고, 1인 스튜디오 직영으로 핵심 기술 세팅(JSON-LD·통이미지 텍스트화·FAQ·3사 색인 등록)만 1회 정찰제(45만 원~60만 원)로 제공하기 때문입니다.</div></div>
+        <div class="faq-item"><div class="faq-q">Q. AEO·GEO 세팅을 받으면 챗GPT나 네이버 AI 브리핑 1위가 보장되나요?</div><div class="faq-a">아니요. AI 답변은 질문 문구와 시점에 따라 변동되므로 특정 순위 100% 보장은 불가능합니다. 대신 AI 크롤러가 정확히 읽고 인용할 수 있는 기술 구조와 본문 일치 스키마를 완벽히 구축하고, Schema.org 검증 오류 0건 캡처와 답변 기록표로 투명하게 납품합니다.</div></div>
+        <div class="faq-item"><div class="faq-q">Q. 세팅 후 효과는 언제부터 확인할 수 있나요?</div><div class="faq-a">구글·빙·네이버 검색엔진과 AI 크롤러가 변경된 코드와 FAQ를 재수집하는 데 보통 2~4주가 소요되며, 본문 신뢰도와 네이버 플레이스 정합성이 함께 쌓여 실제 인용이 안정화되기까지 약 1~3개월을 정상 기간으로 봅니다.</div></div>
+        <div class="faq-item"><div class="faq-q">Q. 기존 홈페이지 디자인을 전부 새로 바꿔야 하나요?</div><div class="faq-a">기존 공식 도메인이 있는 경우(45만 원) 디자인을 갈아엎지 않고 뒷단 코드(JSON-LD·robots.txt·llms.txt·sitemap.xml)와 질문형 FAQ 텍스트만 보강합니다. 홈페이지가 아예 없거나 무료 빌더로 수정이 불가능한 경우에만 60만 원 원페이지 올인원을 권장합니다.</div></div>
+        <div class="faq-item"><div class="faq-q">Q. 작업이 끝난 뒤 코드와 원고 소유권은 누구에게 있나요?</div><div class="faq-a">모든 HTML 소스, JSON-LD 스키마, FAQ 원고, 원페이지는 100% 고객 자사 도메인에 귀속됩니다. 계약을 종료해도 자산이 삭제되지 않으며 추가 월 유지비나 약정이 없습니다.</div></div>
+        <div class="faq-item"><div class="faq-q">Q. 무료 1장 기술 진단서를 요청하면 바로 영업 전화가 오나요?</div><div class="faq-a">아니요. UZION은 모든 상담과 진단서 회신을 비동기 이메일·메신저 중심으로 진행합니다. 진단서를 받아보신 뒤 원하실 때만 편하게 회신하시면 되며, 원치 않으시면 추가 연락을 드리지 않습니다.</div></div>
         </div>
       </div>
     </section>
-
-    <!-- 11. Vibrant Blue Gradient CTA Banner (Optik AI 00:18 Style) -->
-    <div class="cta-banner-wrap">
-      <div class="container">
-        <div class="cta-banner reveal">
-          <div class="cta-banner-inner">
-            <span class="sec-kicker" style="color:rgba(255,255,255,0.82);margin-bottom:10px;">ONE-TIME SETUP · ZERO SUBSCRIPTION</span>
-            <h2>우리 홈페이지, AI가 제대로 읽고 있을까요?<br />0원 무료 1장 진단서로 먼저 확인하세요.</h2>
-            <p>영업 전화 없이 영업일 기준 24시간 내 이메일로 5대 기술 결함 진단서를 깔끔하게 보내드립니다.</p>
-          </div>
-          <div class="cta-banner-actions">
-            <a href="#audit-form" class="btn-cta-white">무료 1장 진단서 신청하기</a>
-            <a href="mailto:contact.uzion@gmail.com" class="btn-cta-ghost">이메일 직접 문의 →</a>
-          </div>
-        </div>
-      </div>
-    </div>
   </main>
 
-  <!-- 12. Clean Light Footer (Optik AI 00:18~00:19 Style) -->
   <footer>
     <div class="container">
-      <div class="footer-top">
+      <div class="footer-grid">
         <div>
           <div class="footer-brand">
-            <img src="/assets/uzion-mark.png" alt="UZION 로고" width="34" height="34" />
+            <img src="/assets/uzion-mark.png" alt="UZION 로고" width="30" height="30" />
             <span>UZION</span>
           </div>
-          <p style="max-width:360px;color:var(--muted);">월정액 약정 없는 1회 정찰제 한국형 AEO·GEO 검색 최적화 스튜디오</p>
-          <p style="margin-top:8px;font-weight:600;">공식 이메일: <a href="mailto:contact.uzion@gmail.com" style="color:var(--accent);">contact.uzion@gmail.com</a></p>
-          <div class="footer-sns">
-            <a href="https://www.instagram.com/uzionlab/" target="_blank" rel="noopener noreferrer">Instagram</a>
-            <a href="https://www.threads.net/@uzionlab" target="_blank" rel="noopener noreferrer">Threads</a>
-            <a href="https://blog.naver.com/uzionlab" target="_blank" rel="noopener noreferrer">Naver Blog</a>
-            <a href="https://uzionlab.tistory.com" target="_blank" rel="noopener noreferrer">Tistory</a>
-          </div>
+          <p>월정액 약정 없는 1회 정찰제 AEO·GEO 검색 최적화 스튜디오</p>
+          <p style="margin-top:6px;">공식 이메일: <a href="mailto:contact.uzion@gmail.com" style="color:#93c5fd;">contact.uzion@gmail.com</a></p>
         </div>
-
-        <div class="footer-nav-list">
-          <a href="/guide" class="footer-nav-row"><span>AEO·GEO 1분 가이드</span><span>→</span></a>
-          <a href="/#deliverables" class="footer-nav-row"><span>4가지 핵심 결과물 미리보기</span><span>→</span></a>
-          <a href="/#pricing" class="footer-nav-row"><span>2026 시세 비교 &amp; 정찰 가격표</span><span>→</span></a>
-          <a href="/hospital" class="footer-nav-row"><span>업종별 안내 (병원 · 헬스 · 학원 · 카페)</span><span>→</span></a>
-          <a href="/#audit-form" class="footer-nav-row" style="border-bottom:none;"><span>무료 1장 기술 진단서 요청</span><span>→</span></a>
-          <div style="margin-top:12px;">
-            <a href="#audit-form" class="btn btn-primary" style="padding:10px 18px;font-size:13.5px;">지금 무료 진단 받기</a>
-          </div>
+        <div class="footer-links">
+          <a href="/">홈</a>
+          <a href="/guide">AEO·GEO 1분 가이드</a>
+          <a href="/hospital">병원</a>
+          <a href="/fitness">헬스·PT</a>
+          <a href="/academy">학원</a>
+          <a href="/cafe">카페</a>
+          <a href="/#audit-form">무료 진단 요청</a>
         </div>
       </div>
-
       <div class="footer-copy">
-        <span>© 2026 UZION. All rights reserved.</span>
-        <span>AI 검색(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 특정 순위 100% 보장은 불가하며, 공식 스키마 검증 통과 기록과 날짜별 답변 기록표로 투명하게 진행합니다.</span>
+        © 2026 UZION. All rights reserved. · AI 검색(ChatGPT·Perplexity·Gemini·네이버 AI 브리핑) 특정 순위 100% 보장은 불가하며, 공식 스키마 검증 통과 기록과 날짜별 답변 기록표로 투명하게 진행합니다.
       </div>
     </div>
   </footer>
 
   <script>
-    // 1. Header scroll state
     (function () {
       var hdr = document.getElementById("siteHeader");
       if (!hdr) return;
       function syncHeader() {
-        if (window.scrollY > 24) hdr.classList.add("scrolled");
-        else hdr.classList.remove("scrolled");
+        if (window.scrollY > 40) {
+          hdr.classList.add("scrolled");
+        } else {
+          hdr.classList.remove("scrolled");
+        }
       }
       syncHeader();
       window.addEventListener("scroll", syncHeader, { passive: true });
     })();
 
-    // 2. Smooth 3D Mouse Tilt on Center Glass U Logo
-    (function () {
-      var hero = document.getElementById("top");
-      var tiltEl = document.getElementById("heroGlassTilt");
-      if (!hero || !tiltEl || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-      var targetX = 0, targetY = 0, currentX = 0, currentY = 0;
-      var rafId = null;
-
-      function animateTilt() {
-        currentX += (targetX - currentX) * 0.1;
-        currentY += (targetY - currentY) * 0.1;
-        tiltEl.style.transform =
-          "rotateY(" + currentX.toFixed(2) + "deg) rotateX(" + currentY.toFixed(2) + "deg) translateZ(12px)";
-        if (Math.abs(targetX - currentX) > 0.02 || Math.abs(targetY - currentY) > 0.02) {
-          rafId = requestAnimationFrame(animateTilt);
-        } else {
-          rafId = null;
-        }
-      }
-
-      hero.addEventListener("mousemove", function (e) {
-        var rect = hero.getBoundingClientRect();
-        var nx = (e.clientX - rect.left) / rect.width - 0.5;
-        var ny = (e.clientY - rect.top) / rect.height - 0.5;
-        targetX = nx * 24;
-        targetY = -ny * 20;
-        if (!rafId) rafId = requestAnimationFrame(animateTilt);
-      });
-
-      hero.addEventListener("mouseleave", function () {
-        targetX = 0; targetY = 0;
-        if (!rafId) rafId = requestAnimationFrame(animateTilt);
-      });
-    })();
-
-    // 3. Subtle Scroll Parallax on Orbiting Metric Cards
-    (function () {
-      var cards = document.querySelectorAll(".orbit-card");
-      var stage = document.getElementById("orbitStage");
-      if (!cards.length || !stage || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-      function onScroll() {
-        if (window.innerWidth <= 980) {
-          cards.forEach(function (c) { c.style.transform = ""; });
-          return;
-        }
-        var rect = stage.getBoundingClientRect();
-        var centerOffset = (rect.top + rect.height / 2) - (window.innerHeight / 2);
-        cards.forEach(function (c) {
-          var speed = parseFloat(c.getAttribute("data-speed")) || 0;
-          var dy = centerOffset * speed;
-          c.style.transform = "translate3d(0, " + dy.toFixed(1) + "px, 0)";
-        });
-      }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-    })();
-
-    // 4. Sticky Stacking Cards Active Dot Sync
-    (function () {
-      var steps = document.querySelectorAll(".stack-card");
-      var dots = document.querySelectorAll(".stack-dot");
-      if (!steps.length || !dots.length) return;
-
-      function syncDots() {
-        var activeIdx = 0;
-        steps.forEach(function (step, idx) {
-          var rect = step.getBoundingClientRect();
-          if (rect.top <= window.innerHeight * 0.45) activeIdx = idx;
-        });
-        dots.forEach(function (d, i) {
-          if (i === activeIdx) d.classList.add("active");
-          else d.classList.remove("active");
-        });
-      }
-      window.addEventListener("scroll", syncDots, { passive: true });
-      syncDots();
-    })();
-
-    // 5. Scroll Reveal + Count-Up Numbers
-    (function () {
-      var reveals = document.querySelectorAll(".reveal");
-      var counters = document.querySelectorAll(".count-up");
-      var counted = false;
-
-      function runCounters() {
-        if (counted) return;
-        counted = true;
-        counters.forEach(function (el) {
-          var target = parseInt(el.getAttribute("data-target"), 10);
-          if (isNaN(target) || target === 0) { el.textContent = "0"; return; }
-          var duration = 900;
-          var start = performance.now();
-          function step(now) {
-            var p = Math.min((now - start) / duration, 1);
-            var eased = 1 - Math.pow(1 - p, 3);
-            el.textContent = Math.round(eased * target);
-            if (p < 1) requestAnimationFrame(step);
-            else el.textContent = target;
-          }
-          requestAnimationFrame(step);
-        });
-      }
-
-      if ("IntersectionObserver" in window) {
-        var io = new IntersectionObserver(function (entries) {
-          entries.forEach(function (entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add("in-view");
-              if (entry.target.id === "orbitStage") runCounters();
-              io.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.12 });
-        reveals.forEach(function (el) { io.observe(el); });
-      } else {
-        reveals.forEach(function (el) { el.classList.add("in-view"); });
-        runCounters();
-      }
-    })();
-
-    // 6. Plan Selector Helper
     function selectPlan(planValue) {
       var sel = document.getElementById("planInterest");
       if (sel) {
@@ -2017,7 +1057,6 @@
       }
     }
 
-    // 7. FormSubmit AJAX + Mailto Fallback
     (function () {
       var noSite = document.getElementById("noSiteCheck");
       var urlInput = document.getElementById("bizUrl");
@@ -2029,7 +1068,7 @@
             urlInput.placeholder = "홈페이지 없음 선택됨 (네이버 플레이스·인스타 기준 안내)";
           } else {
             urlInput.disabled = false;
-            urlInput.placeholder = "https://example.com (네이버 플레이스·스마트스토어 링크 가능)";
+            urlInput.placeholder = "https://example.com (네이버 플레이스 링크도 가능)";
           }
         });
       }
@@ -2037,6 +1076,7 @@
       var form = document.getElementById("uzionAuditForm");
       var btn = document.getElementById("submitBtn");
       var statusBox = document.getElementById("formStatus");
+
       if (!form) return;
 
       form.addEventListener("submit", function (e) {
@@ -2048,14 +1088,19 @@
 
         var formData = new FormData(form);
         var payload = {};
-        formData.forEach(function (value, key) { payload[key] = value; });
+        formData.forEach(function (value, key) {
+          payload[key] = value;
+        });
         if (!payload["홈페이지주소"] && noSite && noSite.checked) {
           payload["홈페이지주소"] = "홈페이지 없음";
         }
 
         fetch("https://formsubmit.co/ajax/contact.uzion@gmail.com", {
           method: "POST",
-          headers: { "Content-Type": "application/json", "Accept": "application/json" },
+          headers: {
+            "Content-Type": "application/json",
+            "Accept": "application/json"
+          },
           body: JSON.stringify(payload)
         })
           .then(function (res) {
@@ -2093,5 +1138,6 @@
       });
     })();
   </script>
+
 </body>
 </html>
