@@ -305,7 +305,7 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "기존 병원 홈페이지 단발 AEO·GEO 세팅",
+          "name": "기존 병원 홈페이지 테크니컬 SEO · AI 검색 기초 세팅",
           "price": "450000",
           "priceCurrency": "KRW",
           "url": "https://uzionlab.com/hospital#pricing"
@@ -336,7 +336,7 @@
           "name": "외주 유지보수사가 따로 있는 병원도 45만 원 세팅이 가능한가요?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "네, 가능합니다. 관리자 계정을 외부에 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·llms.txt·sitemap.xml 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다."
+            "text": "네, 가능합니다. 관리자 계정을 외부에 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·sitemap.xml·canonical(및 보조 llms.txt) 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다."
           }
         },
         {
@@ -372,6 +372,7 @@
         <a href="/guide">1분 가이드</a>
         <a href="/#pricing">가격·옵션</a>
         <a href="/#tracks">업종별 범위</a>
+        <a href="/#cases">진단 사례</a>
         <a href="/hospital" class="active">병원</a>
         <a href="/fitness">헬스·PT</a>
         <a href="/academy">학원</a>
@@ -394,7 +395,7 @@
           치료 효과 보장·최고·최초 같은 의료법 제56조 위반 표현 없이, 환자가 AI에 묻는 <strong>진료과목·야간/토요 진료·비급여 기준·주차·장비 정보</strong>를 사실 기반 HTML 텍스트와 <code>MedicalClinic</code> 스키마로 1회 정찰제 구축합니다.
         </p>
         <div class="hero-actions">
-          <a href="/#audit-form" class="btn btn-primary">무료 1장 진단서 신청 (0원)</a>
+          <a href="/#audit-form" class="btn btn-primary">무료 1차 기술 진단 신청 (0원)</a>
           <a href="#pricing" class="btn btn-outline-light">병·의원 추천 요금 보기 ↓</a>
         </div>
       </div>
@@ -477,7 +478,7 @@
         <div class="grid-2">
           <div class="card featured">
             <span class="tag tag-dark">병·의원 BEST · 기존 홈페이지 보유</span>
-            <h3>기존 병원 사이트 단발 AEO·GEO 세팅</h3>
+            <h3>기존 병원 사이트 테크니컬 SEO · AI 검색 기초 세팅</h3>
             <div class="price">450,000<span>원 (1회 끝 · 약정 없음)</span></div>
             <p style="font-size:13.8px;color:var(--muted);">기존 홈페이지 디자인은 그대로 두고 AI 검색에 필요한 뒷단 기술 구조와 사실 FAQ만 보강합니다.</p>
             <ul class="check-list">
@@ -485,7 +486,7 @@
               <li>통이미지 진료시간·비급여·오시는 길 안내의 HTML 텍스트·표 전환</li>
               <li>의료법 제56조 준수 사실 기반 환자 FAQ 10~15개 작성 및 <code>FAQPage</code> 적용</li>
               <li><code>MedicalClinic</code> JSON-LD 구축 및 Schema.org 오류 0건 검증 캡처 납품</li>
-              <li><code>robots.txt</code> · <code>llms.txt</code> · <code>sitemap.xml</code> 정비</li>
+              <li><code>robots.txt</code> · <code>sitemap.xml</code> · <code>canonical</code> 정비 <span style="font-size:12px;color:#64748b;">(타 AI 에이전트용 <code>llms.txt</code> 보조 선택)</span></li>
               <li>구글·빙(챗GPT)·네이버 3사 색인 등록 및 네이버 플레이스 정합성 점검</li>
             </ul>
             <a href="/#audit-form" class="btn btn-primary" style="width:100%;">무료 진단 후 45만 원 세팅 문의</a>
@@ -499,7 +500,7 @@
             <ul class="check-list">
               <li>모바일·PC 최적화 병·의원 공식 원페이지 1종 제작</li>
               <li>진료과목·의료진 약력·진료시간·주차·오시는 길 텍스트·표 구조화</li>
-              <li>단발 AEO·GEO 세팅(45만 원) 전 항목 100% 포함</li>
+              <li>테크니컬 SEO · AI 검색 기초 세팅(45만 원) 전 항목 100% 포함</li>
               <li><code>MedicalClinic</code> · <code>FAQPage</code> JSON-LD 구축</li>
               <li>GitHub + Cloudflare Pages 배포 (월 서버·호스팅비 0원 구조)</li>
               <li>병원 명의 도메인 연결(실비 별도) 및 100% 영구 소유권 이관</li>
@@ -523,7 +524,7 @@
           </details>
           <details class="faq-item">
             <summary><span>Q. 외주 유지보수사가 따로 있는 병원도 45만 원 세팅이 가능한가요?</span><span>+</span></summary>
-            <div class="faq-a">네, 가능합니다. 관리자 계정을 외부에 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·llms.txt·sitemap.xml 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다.</div>
+            <div class="faq-a">네, 가능합니다. 관리자 계정을 외부에 공유하기 어려운 병원은 JSON-LD 코드, robots.txt·sitemap.xml·canonical(및 보조 llms.txt) 파일, FAQ 원고와 '10분 복붙 적용 매뉴얼' 패키지로 납품해 기존 유지보수사가 즉시 반영할 수 있게 진행합니다.</div>
           </details>
           <details class="faq-item">
             <summary><span>Q. 세팅 후 챗GPT나 네이버 AI 브리핑에 언제부터 반영되나요?</span><span>+</span></summary>
@@ -543,9 +544,9 @@
         <div class="cta-box">
           <div>
             <h2>우리 병원 홈페이지, AI 크롤러가 제대로 읽고 있을까요?</h2>
-            <p>병원명과 홈페이지 주소만 보내주시면 영업 전화 없이 24시간 내 무료 1장 기술 진단서를 회신드립니다.</p>
+            <p>병원명과 홈페이지 주소만 보내주시면 영업 전화 없이 24시간 내 무료 1차 기술 진단 리포트를 회신드립니다.</p>
           </div>
-          <a href="/#audit-form" class="btn btn-primary">무료 1장 진단서 신청 (0원)</a>
+          <a href="/#audit-form" class="btn btn-primary">무료 1차 기술 진단 신청 (0원)</a>
         </div>
       </div>
     </section>
@@ -566,6 +567,7 @@
           <a href="/">홈</a>
           <a href="/guide">AEO·GEO 1분 가이드</a>
           <a href="/#tracks">업종별 범위</a>
+        <a href="/#cases">진단 사례</a>
           <a href="/hospital">병원</a>
           <a href="/fitness">헬스·PT</a>
           <a href="/academy">학원</a>
