@@ -1218,6 +1218,161 @@
       to { box-shadow: 0 28px 76px -12px rgba(56, 189, 248, 0.58), 0 0 0 8px rgba(56, 189, 248, 0.18); }
     }
 
+  
+    /* === V6: INTERACTIVE PAGE-FLIP SAMPLE CAROUSEL (#work) === */
+    .work-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .work-pager {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 6px 8px;
+    }
+    .work-nav-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 7px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.16s ease;
+    }
+    .work-nav-btn:hover {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .work-counter {
+      font-family: var(--mono);
+      font-size: 13px;
+      font-weight: 700;
+      color: #334155;
+      min-width: 54px;
+      text-align: center;
+    }
+    .work-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 22px;
+    }
+    .work-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+      background: #ffffff;
+      color: #475569;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .work-tab:hover {
+      border-color: #93c5fd;
+      color: #0f172a;
+    }
+    .work-tab.active {
+      background: #0f172a;
+      color: #ffffff;
+      border-color: #0f172a;
+    }
+    .wt-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      display: inline-block;
+    }
+    .wt-dot.live {
+      background: #10b981;
+      box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
+    }
+    .wt-dot.soon {
+      background: #94a3b8;
+    }
+    .work-tab.active .wt-dot.soon {
+      background: #60a5fa;
+    }
+    .work-viewport {
+      overflow: hidden;
+      margin-top: 18px;
+    }
+    .work-track {
+      display: flex;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+    .work-slide {
+      min-width: 100%;
+      flex-shrink: 0;
+    }
+    .work-slide .work-bento {
+      margin-top: 0;
+    }
+    .work-soon-stage {
+      aspect-ratio: 16 / 9;
+      background:
+        radial-gradient(ellipse 75% 60% at 50% 0%, rgba(37, 99, 235, 0.24) 0%, transparent 70%),
+        #070d1f;
+      color: #e2e8f0;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 12px;
+      position: relative;
+    }
+    .work-soon-pill {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #93c5fd;
+      background: rgba(37, 99, 235, 0.18);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .work-soon-stage h3 {
+      color: #ffffff;
+      font-size: clamp(18px, 2.2vw, 23px);
+      line-height: 1.35;
+      margin: 0;
+    }
+    .work-soon-stage p {
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.65;
+      max-width: 480px;
+      margin: 0;
+    }
+    .work-soon-stage code {
+      color: #93c5fd;
+      font-family: var(--mono);
+      font-size: 13px;
+    }
+    .wt-badge.soon {
+      color: #93c5fd;
+      background: rgba(37, 99, 235, 0.16);
+      border-color: rgba(96, 165, 250, 0.35);
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -1486,65 +1641,342 @@
     <!-- SELECTED WORK & LIVE TELEMETRY -->
     <section id="work" class="work-section">
       <div class="container">
-        <span class="eyebrow">SELECTED WORK · LIVE TECHNICAL PROOF</span>
-        <h2>직접 설계하고 1차 진단 점수로 증명한 구축 샘플</h2>
-        <p class="sub-desc">
-          말로만 설명하지 않습니다. 유지온랩(UZION LAB)이 직접 설계·배포한 가상 프랜차이즈 포트폴리오 시안과 실제 1차 기술 진단 수치를 그대로 확인해 보세요.
-        </p>
-
-        <div class="work-bento">
-          <div class="work-preview-card">
-            <div class="work-browser-bar">
-              <div class="work-dots"><i></i><i></i><i></i></div>
-              <span>https://greendose-sample.uzionlab.com/</span>
-              <span style="color:#34d399;">HTTP 200 OK</span>
-            </div>
-            <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="work-thumb" aria-label="GREENDOSE 라이브 시안 열기">
-              <img src="/assets/portfolio-greendose.webp" alt="GREENDOSE 도심형 샐러드·포케 프랜차이즈 가맹 원페이지 시안" width="1000" height="750" loading="lazy" decoding="async" />
-            </a>
-            <div class="work-preview-foot">
-              <div>
-                <div style="font-size:12px;font-weight:700;color:#64748b;">식당·카페 · 프랜차이즈 가맹 원페이지 (가상 시안)</div>
-                <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">GREENDOSE (그린도즈) 가맹 모집 랜딩</div>
-              </div>
-              <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
-                라이브 시안 보기 ↗
-              </a>
-            </div>
+        <div class="work-top-bar">
+          <div>
+            <span class="eyebrow">SELECTED WORK · LIVE TECHNICAL PROOF</span>
+            <h2>직접 설계하고 1차 진단 점수로 증명한 구축 샘플</h2>
+            <p class="sub-desc" style="margin-bottom:0;">
+              말로만 설명하지 않습니다. 유지온랩(UZION LAB)이 직접 설계·배포한 업종별 포트폴리오 시안과 1차 기술 진단 구조를 넘겨보며 확인하세요.
+            </p>
           </div>
+          <div class="work-pager" aria-label="샘플 페이지 넘기기">
+            <button type="button" class="work-nav-btn" id="workPrevBtn" aria-label="이전 샘플">←</button>
+            <span class="work-counter" id="workCounter">01 / 05</span>
+            <button type="button" class="work-nav-btn" id="workNextBtn" aria-label="다음 샘플">→</button>
+          </div>
+        </div>
 
-          <div class="work-telemetry-panel">
-            <div>
-              <div class="wt-head">
-                <span class="wt-title">UZION LAB · 1차 기술 진단 결과</span>
-                <span class="wt-badge">A GRADE · 90.5 / 100</span>
-              </div>
-              <div class="wt-metrics" style="margin-top:16px;">
-                <div class="wt-metric">
-                  <div class="wt-metric-k">SERVER TTFB</div>
-                  <div class="wt-metric-v">0.28s</div>
+        <div class="work-tabs" role="tablist" aria-label="업종별 샘플 선택">
+          <button type="button" class="work-tab active" data-slide="0" role="tab" aria-selected="true">
+            <span class="wt-dot live"></span>01 프랜차이즈 (LIVE)
+          </button>
+          <button type="button" class="work-tab" data-slide="1" role="tab" aria-selected="false">
+            <span class="wt-dot soon"></span>02 병의원 (준비 중)
+          </button>
+          <button type="button" class="work-tab" data-slide="2" role="tab" aria-selected="false">
+            <span class="wt-dot soon"></span>03 피트니스 (준비 중)
+          </button>
+          <button type="button" class="work-tab" data-slide="3" role="tab" aria-selected="false">
+            <span class="wt-dot soon"></span>04 학원 (준비 중)
+          </button>
+          <button type="button" class="work-tab" data-slide="4" role="tab" aria-selected="false">
+            <span class="wt-dot soon"></span>05 카페 (준비 중)
+          </button>
+        </div>
+
+        <div class="work-viewport">
+          <div class="work-track" id="workTrack">
+            <!-- SLIDE 01: GREENDOSE (LIVE) -->
+            <div class="work-slide">
+              <div class="work-bento">
+                <div class="work-preview-card">
+                  <div class="work-browser-bar">
+                    <div class="work-dots"><i></i><i></i><i></i></div>
+                    <span>https://greendose-sample.uzionlab.com/</span>
+                    <span style="color:#34d399;">HTTP 200 OK</span>
+                  </div>
+                  <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="work-thumb" aria-label="GREENDOSE 라이브 시안 열기">
+                    <img src="/assets/portfolio-greendose.webp" alt="GREENDOSE 도심형 샐러드·포케 프랜차이즈 가맹 원페이지 시안" width="1000" height="750" loading="lazy" decoding="async" />
+                  </a>
+                  <div class="work-preview-foot">
+                    <div>
+                      <div style="font-size:12px;font-weight:700;color:#64748b;">식당·카페 · 프랜차이즈 가맹 원페이지 (가상 시안)</div>
+                      <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">GREENDOSE (그린도즈) 가맹 모집 랜딩</div>
+                    </div>
+                    <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
+                      라이브 시안 보기 ↗
+                    </a>
+                  </div>
                 </div>
-                <div class="wt-metric">
-                  <div class="wt-metric-k">RAW HTML TEXT</div>
-                  <div class="wt-metric-v">5,675자</div>
-                </div>
-                <div class="wt-metric">
-                  <div class="wt-metric-k">CRAWL &amp; META</div>
-                  <div class="wt-metric-v">45 / 45</div>
-                </div>
-                <div class="wt-metric">
-                  <div class="wt-metric-k">ALT &amp; WEBP</div>
-                  <div class="wt-metric-v">100%</div>
+
+                <div class="work-telemetry-panel">
+                  <div>
+                    <div class="wt-head">
+                      <span class="wt-title">UZION LAB · 1차 기술 진단 결과</span>
+                      <span class="wt-badge">A GRADE · 90.5 / 100</span>
+                    </div>
+                    <div class="wt-metrics" style="margin-top:16px;">
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">SERVER TTFB</div>
+                        <div class="wt-metric-v">0.28s</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">RAW HTML TEXT</div>
+                        <div class="wt-metric-v">5,675자</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">CRAWL &amp; META</div>
+                        <div class="wt-metric-v">45 / 45</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">ALT &amp; WEBP</div>
+                        <div class="wt-metric-v">100%</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wt-code" aria-label="적용된 Schema.org JSON-LD 요약">
+                    {<br />
+                    &nbsp;&nbsp;<span class="k">"@context"</span>: <span class="s">"https://schema.org"</span>,<br />
+                    &nbsp;&nbsp;<span class="k">"@graph"</span>: [<span class="s">"FoodEstablishment"</span>, <span class="s">"OfferCatalog"</span>, <span class="s">"FAQPage"</span>],<br />
+                    &nbsp;&nbsp;<span class="k">"htmlCostTable"</span>: <span class="s">"100% Text-Based (No Image Tables)"</span><br />
+                    }
+                  </div>
                 </div>
               </div>
             </div>
 
-            <div class="wt-code" aria-label="적용된 Schema.org JSON-LD 요약">
-              {<br />
-              &nbsp;&nbsp;<span class="k">"@context"</span>: <span class="s">"https://schema.org"</span>,<br />
-              &nbsp;&nbsp;<span class="k">"@graph"</span>: [<span class="s">"FoodEstablishment"</span>, <span class="s">"OfferCatalog"</span>, <span class="s">"FAQPage"</span>],<br />
-              &nbsp;&nbsp;<span class="k">"htmlCostTable"</span>: <span class="s">"100% Text-Based (No Image Tables)"</span><br />
-              }
+            <!-- SLIDE 02: 병의원 (COMING SOON) -->
+            <div class="work-slide">
+              <div class="work-bento">
+                <div class="work-preview-card">
+                  <div class="work-browser-bar">
+                    <div class="work-dots"><i></i><i></i><i></i></div>
+                    <span>hospital-sample.uzionlab.com</span>
+                    <span style="color:#93c5fd;">IN PRODUCTION</span>
+                  </div>
+                  <div class="work-soon-stage">
+                    <span class="work-soon-pill">SAMPLE 02 · 준비 중</span>
+                    <h3>병의원 (치과·한의원·피부과·정형외과)<br />샘플 시안을 준비 중입니다</h3>
+                    <p>의료법 제56조를 준수하는 사실 기반 진료과목·야간/토요 진료·비급여 항목 HTML 표와 <code>MedicalClinic</code> 스키마 시안을 제작하고 있습니다.</p>
+                  </div>
+                  <div class="work-preview-foot">
+                    <div>
+                      <div style="font-size:12px;font-weight:700;color:#64748b;">로컬 병의원 · 의료법 준수 AEO·GEO</div>
+                      <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">병의원 전용 구축 시안 (공개 예정)</div>
+                    </div>
+                    <a href="/hospital" class="btn btn-outline" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
+                      병의원 안내 보기 →
+                    </a>
+                  </div>
+                </div>
+
+                <div class="work-telemetry-panel">
+                  <div>
+                    <div class="wt-head">
+                      <span class="wt-title">PLANNED ARCHITECTURE · 02</span>
+                      <span class="wt-badge soon">PREPARING</span>
+                    </div>
+                    <div class="wt-metrics" style="margin-top:16px;">
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">TARGET SCHEMA</div>
+                        <div class="wt-metric-v" style="font-size:15px;">MedicalClinic</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">COMPLIANCE</div>
+                        <div class="wt-metric-v" style="font-size:15px;">의료법 56조 준수</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">CORE TABLE</div>
+                        <div class="wt-metric-v" style="font-size:15px;">비급여·진료시간</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">LOCAL SYNC</div>
+                        <div class="wt-metric-v" style="font-size:15px;">플레이스·GBP</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wt-code">
+                    {<br />
+                    &nbsp;&nbsp;<span class="k">"@type"</span>: [<span class="s">"MedicalClinic"</span>, <span class="s">"FAQPage"</span>],<br />
+                    &nbsp;&nbsp;<span class="k">"focus"</span>: <span class="s">"야간·토요 진료, 주차, 비급여 사실 정보 HTML화"</span>,<br />
+                    &nbsp;&nbsp;<span class="k">"status"</span>: <span class="s">"준비 중 · 무료 1차 진단은 즉시 가능"</span><br />
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SLIDE 03: 피트니스센터 (COMING SOON) -->
+            <div class="work-slide">
+              <div class="work-bento">
+                <div class="work-preview-card">
+                  <div class="work-browser-bar">
+                    <div class="work-dots"><i></i><i></i><i></i></div>
+                    <span>fitness-sample.uzionlab.com</span>
+                    <span style="color:#93c5fd;">IN PRODUCTION</span>
+                  </div>
+                  <div class="work-soon-stage">
+                    <span class="work-soon-pill">SAMPLE 03 · 준비 중</span>
+                    <h3>피트니스센터 · PT · 필라테스<br />샘플 시안을 준비 중입니다</h3>
+                    <p>통이미지 가격표를 100% HTML 표로 전환하고, 초보자 PT·기구 구성·주차·샤워실 빈출 질문 FAQ를 담은 스튜디오 시안을 제작 중입니다.</p>
+                  </div>
+                  <div class="work-preview-foot">
+                    <div>
+                      <div style="font-size:12px;font-weight:700;color:#64748b;">헬스·PT·필라테스 · 가격표 텍스트화</div>
+                      <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">피트니스 전용 구축 시안 (공개 예정)</div>
+                    </div>
+                    <a href="/fitness" class="btn btn-outline" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
+                      헬스·PT 안내 보기 →
+                    </a>
+                  </div>
+                </div>
+
+                <div class="work-telemetry-panel">
+                  <div>
+                    <div class="wt-head">
+                      <span class="wt-title">PLANNED ARCHITECTURE · 03</span>
+                      <span class="wt-badge soon">PREPARING</span>
+                    </div>
+                    <div class="wt-metrics" style="margin-top:16px;">
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">TARGET SCHEMA</div>
+                        <div class="wt-metric-v" style="font-size:15px;">HealthClub</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">CORE TABLE</div>
+                        <div class="wt-metric-v" style="font-size:15px;">회원권·PT 단가표</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">FAQ INTENT</div>
+                        <div class="wt-metric-v" style="font-size:15px;">주차·운동복·기구</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">SPEED GOAL</div>
+                        <div class="wt-metric-v" style="font-size:15px;">TTFB &lt; 0.3s</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wt-code">
+                    {<br />
+                    &nbsp;&nbsp;<span class="k">"@type"</span>: [<span class="s">"HealthClub"</span>, <span class="s">"OfferCatalog"</span>, <span class="s">"FAQPage"</span>],<br />
+                    &nbsp;&nbsp;<span class="k">"focus"</span>: <span class="s">"통이미지 가격표 제거 + 1:1 PT 상담 전환 구조"</span>,<br />
+                    &nbsp;&nbsp;<span class="k">"status"</span>: <span class="s">"준비 중 · 무료 1차 진단은 즉시 가능"</span><br />
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SLIDE 04: 학원 (COMING SOON) -->
+            <div class="work-slide">
+              <div class="work-bento">
+                <div class="work-preview-card">
+                  <div class="work-browser-bar">
+                    <div class="work-dots"><i></i><i></i><i></i></div>
+                    <span>academy-sample.uzionlab.com</span>
+                    <span style="color:#93c5fd;">IN PRODUCTION</span>
+                  </div>
+                  <div class="work-soon-stage">
+                    <span class="work-soon-pill">SAMPLE 04 · 준비 중</span>
+                    <h3>입시 · 영어 · 수학 학원<br />샘플 시안을 준비 중입니다</h3>
+                    <p>학부모가 AI에 자주 묻는 학년별 커리큘럼·교습비·셔틀버스·레벨테스트 정보를 구조화한 교육 업종 전용 시안을 제작 중입니다.</p>
+                  </div>
+                  <div class="work-preview-foot">
+                    <div>
+                      <div style="font-size:12px;font-weight:700;color:#64748b;">입시·영어·수학 학원 · 학부모 질문형 FAQ</div>
+                      <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">학원 전용 구축 시안 (공개 예정)</div>
+                    </div>
+                    <a href="/academy" class="btn btn-outline" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
+                      학원 안내 보기 →
+                    </a>
+                  </div>
+                </div>
+
+                <div class="work-telemetry-panel">
+                  <div>
+                    <div class="wt-head">
+                      <span class="wt-title">PLANNED ARCHITECTURE · 04</span>
+                      <span class="wt-badge soon">PREPARING</span>
+                    </div>
+                    <div class="wt-metrics" style="margin-top:16px;">
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">TARGET SCHEMA</div>
+                        <div class="wt-metric-v" style="font-size:15px;">EducationalOrg</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">CORE TABLE</div>
+                        <div class="wt-metric-v" style="font-size:15px;">커리큘럼·교습비</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">FAQ INTENT</div>
+                        <div class="wt-metric-v" style="font-size:15px;">셔틀·레벨테스트</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">SPEED GOAL</div>
+                        <div class="wt-metric-v" style="font-size:15px;">TTFB &lt; 0.3s</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wt-code">
+                    {<br />
+                    &nbsp;&nbsp;<span class="k">"@type"</span>: [<span class="s">"EducationalOrganization"</span>, <span class="s">"Course"</span>, <span class="s">"FAQPage"</span>],<br />
+                    &nbsp;&nbsp;<span class="k">"focus"</span>: <span class="s">"학년별 반 편성, 셔틀 노선, 교습비 HTML 구조화"</span>,<br />
+                    &nbsp;&nbsp;<span class="k">"status"</span>: <span class="s">"준비 중 · 무료 1차 진단은 즉시 가능"</span><br />
+                    }
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- SLIDE 05: 카페 (COMING SOON) -->
+            <div class="work-slide">
+              <div class="work-bento">
+                <div class="work-preview-card">
+                  <div class="work-browser-bar">
+                    <div class="work-dots"><i></i><i></i><i></i></div>
+                    <span>cafe-sample.uzionlab.com</span>
+                    <span style="color:#93c5fd;">IN PRODUCTION</span>
+                  </div>
+                  <div class="work-soon-stage">
+                    <span class="work-soon-pill">SAMPLE 05 · 준비 중</span>
+                    <h3>대형 카페 · 로스터리<br />샘플 시안을 준비 중입니다</h3>
+                    <p>주차 대수·애견동반·디카페인·단체석 안내와 B2B 원두 납품 단가표를 AI가 정확히 읽도록 설계한 카페 시안을 제작 중입니다.</p>
+                  </div>
+                  <div class="work-preview-foot">
+                    <div>
+                      <div style="font-size:12px;font-weight:700;color:#64748b;">대형 카페 · 로스터리 · 원두 납품 B2B</div>
+                      <div style="font-size:17px;font-weight:800;color:#0f172a;margin-top:2px;">카페 전용 구축 시안 (공개 예정)</div>
+                    </div>
+                    <a href="/cafe" class="btn btn-outline" style="padding:10px 16px;font-size:13.5px;border-radius:8px;">
+                      카페 안내 보기 →
+                    </a>
+                  </div>
+                </div>
+
+                <div class="work-telemetry-panel">
+                  <div>
+                    <div class="wt-head">
+                      <span class="wt-title">PLANNED ARCHITECTURE · 05</span>
+                      <span class="wt-badge soon">PREPARING</span>
+                    </div>
+                    <div class="wt-metrics" style="margin-top:16px;">
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">TARGET SCHEMA</div>
+                        <div class="wt-metric-v" style="font-size:15px;">CafeOrCoffeeShop</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">CORE TABLE</div>
+                        <div class="wt-metric-v" style="font-size:15px;">메뉴·원두 납품표</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">FAQ INTENT</div>
+                        <div class="wt-metric-v" style="font-size:15px;">주차·애견·단체석</div>
+                      </div>
+                      <div class="wt-metric">
+                        <div class="wt-metric-k">SPEED GOAL</div>
+                        <div class="wt-metric-v" style="font-size:15px;">TTFB &lt; 0.3s</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="wt-code">
+                    {<br />
+                    &nbsp;&nbsp;<span class="k">"@type"</span>: [<span class="s">"CafeOrCoffeeShop"</span>, <span class="s">"Menu"</span>, <span class="s">"FAQPage"</span>],<br />
+                    &nbsp;&nbsp;<span class="k">"focus"</span>: <span class="s">"주차·디카페인·단체석 + 원두 납품 B2B 정보"</span>,<br />
+                    &nbsp;&nbsp;<span class="k">"status"</span>: <span class="s">"준비 중 · 무료 1차 진단은 즉시 가능"</span><br />
+                    }
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -2233,5 +2665,41 @@
       }, 1900);
     })();
 </script>
+
+  <script>
+    (function () {
+      var track = document.getElementById("workTrack");
+      var prevBtn = document.getElementById("workPrevBtn");
+      var nextBtn = document.getElementById("workNextBtn");
+      var counter = document.getElementById("workCounter");
+      var tabs = document.querySelectorAll(".work-tab");
+      if (!track || !tabs.length) return;
+
+      var total = tabs.length;
+      var current = 0;
+
+      function goTo(idx) {
+        current = (idx + total) % total;
+        track.style.transform = "translateX(-" + (current * 100) + "%)";
+        if (counter) {
+          counter.textContent = "0" + (current + 1) + " / 0" + total;
+        }
+        tabs.forEach(function (t, i) {
+          var isAct = i === current;
+          t.classList.toggle("active", isAct);
+          t.setAttribute("aria-selected", isAct ? "true" : "false");
+        });
+      }
+
+      if (prevBtn) prevBtn.addEventListener("click", function () { goTo(current - 1); });
+      if (nextBtn) nextBtn.addEventListener("click", function () { goTo(current + 1); });
+      tabs.forEach(function (t) {
+        t.addEventListener("click", function () {
+          goTo(parseInt(t.getAttribute("data-slide"), 10) || 0);
+        });
+      });
+    })();
+  </script>
+
 </body>
 </html>
