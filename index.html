@@ -1777,11 +1777,11 @@
           <h3 style="margin-bottom:4px;">무료 1차 기술 진단 신청 양식</h3>
           <p style="font-size:13px;color:#64748b;margin-bottom:18px;">작성하신 내용은 UZION LAB 공식 메일(contact.uzion@gmail.com)로 전달됩니다. (주 3건 한정)</p>
 
-          <form id="uzionAuditForm" action="https://formsubmit.co/contact.uzion@gmail.com" method="POST">
-            <input type="hidden" name="_subject" value="[UZION LAB] 무료 1차 기술 진단 신청이 도착했습니다" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
-            <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+          <form id="uzionAuditForm" action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="dcfdb938-65ee-4d54-b5b8-73079dbd52da" />
+            <input type="hidden" name="subject" value="[UZION LAB] 무료 1차 기술 진단 신청이 도착했습니다" />
+            <input type="hidden" name="from_name" value="UZION LAB 홈페이지" />
+            <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" />
 
             <div class="field-row">
               <div class="field">
@@ -1971,7 +1971,7 @@
           payload["홈페이지주소"] = "홈페이지 없음";
         }
 
-        fetch("https://formsubmit.co/ajax/contact.uzion@gmail.com", {
+        fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -1985,7 +1985,7 @@
           })
           .then(function (data) {
             var ok = data && (data.success === true || data.success === "true");
-            if (!ok) throw new Error((data && data.message) || "FormSubmit rejected");
+            if (!ok) throw new Error((data && data.message) || "Web3Forms rejected");
             statusBox.className = "form-status ok";
             statusBox.innerHTML =
               "✓ 무료 1차 진단 신청이 정상 접수되었습니다! 대표 URL 1개 기준 우선 개선점 최대 3가지를 입력하신 이메일로 회신드리겠습니다. (주 3건 한정)";
