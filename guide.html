@@ -318,6 +318,48 @@
       border-top: 1px solid rgba(148, 163, 184, 0.16);
     }
 
+  
+    /* === V7: SCROLL-REACTIVE HEADER (MATCHES MAIN INDEX) === */
+    header {
+      position: sticky !important;
+      top: 0;
+      z-index: 50;
+      background: rgba(5, 9, 20, 0.86) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16) !important;
+      transition: background 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    header .brand img {
+      background: #ffffff;
+      border-radius: 8px;
+      padding: 3px;
+      transition: background 0.25s ease, padding 0.25s ease;
+    }
+    header.scrolled {
+      background: rgba(255, 255, 255, 0.95) !important;
+      border-bottom: 1px solid #e2e8f0 !important;
+      box-shadow: 0 4px 20px -10px rgba(15, 23, 42, 0.14) !important;
+    }
+    header.scrolled .brand { color: #0f172a !important; }
+    header.scrolled .brand img {
+      background: transparent;
+      padding: 0;
+    }
+    header.scrolled .brand-sub { color: #64748b !important; }
+    header.scrolled nav a { color: #334155 !important; }
+    header.scrolled nav a:hover,
+    header.scrolled nav a.active { color: #2563eb !important; }
+    header.scrolled nav a.nav-cta {
+      background: #0f172a !important;
+      color: #ffffff !important;
+      border-color: #0f172a !important;
+    }
+    header.scrolled nav a.nav-cta:hover {
+      background: #2563eb !important;
+      border-color: #2563eb !important;
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -531,5 +573,22 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      var hdr = document.querySelector("header");
+      if (!hdr) return;
+      function syncHeader() {
+        if (window.scrollY > 40) {
+          hdr.classList.add("scrolled");
+        } else {
+          hdr.classList.remove("scrolled");
+        }
+      }
+      syncHeader();
+      window.addEventListener("scroll", syncHeader, { passive: true });
+    })();
+  </script>
+
 </body>
 </html>
