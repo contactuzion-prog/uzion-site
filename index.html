@@ -589,6 +589,360 @@
         animation: none !important;
       }
     }
+  
+    /* === CLAY-INSPIRED MODERN AGENCY OVERRIDE === */
+    :root {
+      --bg: #ffffff;
+      --surface: #f7f7f8;
+      --border: #e5e7eb;
+      --text: #4b5563;
+      --heading: #111111;
+      --muted: #6b7280;
+      --primary: #111111;
+      --primary-dark: #000000;
+      --primary-soft: #f3f4f6;
+      --accent-blue: #2563eb;
+      --accent-green: #059669;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      letter-spacing: -0.015em;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      padding: 0 24px;
+    }
+
+    /* Clean Light Sticky Header */
+    header, header.over-hero, header.scrolled {
+      background: rgba(255, 255, 255, 0.92) !important;
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border) !important;
+      box-shadow: none !important;
+    }
+    header .brand, header.over-hero .brand {
+      color: var(--heading) !important;
+    }
+    header .brand-sub, header.over-hero .brand-sub {
+      color: var(--muted) !important;
+    }
+    header nav a, header.over-hero nav a {
+      color: #374151 !important;
+      font-weight: 500;
+      font-size: 14px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      transition: color 0.18s ease, background 0.18s ease;
+    }
+    header nav a:hover, header.over-hero nav a:hover {
+      color: var(--heading) !important;
+      background: #f3f4f6;
+    }
+    header nav a.nav-cta, header.over-hero nav a.nav-cta {
+      background: #111111 !important;
+      color: #ffffff !important;
+      padding: 9px 18px !important;
+      border-radius: 999px !important;
+      font-weight: 600 !important;
+      border: 1px solid #111111 !important;
+    }
+    header nav a.nav-cta:hover, header.over-hero nav a.nav-cta:hover {
+      background: #27272a !important;
+      color: #ffffff !important;
+    }
+
+    /* Editorial Light Hero (Clay Style) */
+    .hero-full {
+      background: #ffffff !important;
+      color: var(--heading) !important;
+      padding: 120px 0 96px !important;
+      min-height: auto !important;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-bg-layer {
+      display: none !important;
+    }
+    .hero-full .eyebrow {
+      background: #f3f4f6 !important;
+      color: #111111 !important;
+      border: 1px solid #e5e7eb !important;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      padding: 6px 14px;
+      border-radius: 999px;
+      display: inline-block;
+      margin-bottom: 24px;
+    }
+    .hero-full h1 {
+      color: #111111 !important;
+      font-size: clamp(2.15rem, 4.1vw, 3.35rem) !important;
+      line-height: 1.18 !important;
+      letter-spacing: -0.035em !important;
+      font-weight: 800 !important;
+      margin-bottom: 24px !important;
+    }
+    .hero-full .hero-accent {
+      background: none !important;
+      -webkit-text-fill-color: #2563eb !important;
+      color: #2563eb !important;
+    }
+    .hero-full .lead {
+      color: #4b5563 !important;
+      font-size: 17px !important;
+      line-height: 1.7 !important;
+      max-width: 600px;
+    }
+    .hero-full .lead strong {
+      color: #111111 !important;
+      font-weight: 700;
+    }
+    .hero-actions {
+      margin-top: 32px !important;
+      gap: 12px !important;
+    }
+    .btn-primary {
+      background: #111111 !important;
+      color: #ffffff !important;
+      border-radius: 999px !important;
+      padding: 14px 26px !important;
+      font-weight: 600 !important;
+      box-shadow: none !important;
+      border: 1px solid #111111 !important;
+    }
+    .btn-primary:hover {
+      background: #27272a !important;
+      transform: translateY(-1px);
+    }
+    .btn-glass {
+      background: #ffffff !important;
+      color: #111111 !important;
+      border: 1px solid #d1d5db !important;
+      border-radius: 999px !important;
+      padding: 14px 24px !important;
+      font-weight: 600 !important;
+    }
+    .btn-glass:hover {
+      background: #f9fafb !important;
+      border-color: #111111 !important;
+    }
+    .hero-badges {
+      margin-top: 28px !important;
+      gap: 8px !important;
+    }
+    .hero-badge {
+      background: #f9fafb !important;
+      color: #374151 !important;
+      border: 1px solid #e5e7eb !important;
+      border-radius: 999px !important;
+      font-size: 12.5px !important;
+      padding: 6px 12px !important;
+    }
+
+    /* Clean Technical Proof Card */
+    .hero-glass-card {
+      background: #f7f7f8 !important;
+      border: 1px solid #e5e7eb !important;
+      border-radius: 24px !important;
+      box-shadow: none !important;
+      color: #111111 !important;
+      padding: 32px !important;
+    }
+    .hero-glass-card p {
+      color: #4b5563 !important;
+    }
+    .hero-glass-card .logo-plate {
+      background: #ffffff !important;
+      border: 1px solid #e5e7eb !important;
+      border-radius: 16px !important;
+      padding: 20px !important;
+    }
+    .hero-glass-card .status-pill {
+      background: #ecfdf5 !important;
+      color: #065f46 !important;
+      border: 1px solid #a7f3d0 !important;
+    }
+    .hero-glass-card .tech-chip {
+      background: #ffffff !important;
+      color: #111111 !important;
+      border: 1px solid #e5e7eb !important;
+    }
+
+    /* Spacious Sections */
+    section {
+      padding: 104px 0 !important;
+    }
+    section.alt {
+      background: #f7f7f8 !important;
+    }
+    section h2 {
+      color: #111111 !important;
+      letter-spacing: -0.03em !important;
+      font-weight: 800 !important;
+    }
+
+    /* Selected Work (Portfolio Section) */
+    .work-section {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+    }
+    .work-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+    .work-eyebrow {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+    .work-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 28px;
+      align-items: stretch;
+    }
+    .work-card {
+      background: #f7f7f8;
+      border: 1px solid #e5e7eb;
+      border-radius: 24px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .work-card:hover {
+      transform: translateY(-4px);
+      border-color: #111111;
+    }
+    .work-thumb {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #133b27;
+    }
+    .work-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s ease;
+    }
+    .work-card:hover .work-thumb img {
+      transform: scale(1.03);
+    }
+    .work-body {
+      padding: 28px 30px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      flex: 1;
+    }
+    .work-meta {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #6b7280;
+    }
+    .work-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: #111111;
+      letter-spacing: -0.025em;
+      line-height: 1.3;
+    }
+    .work-desc {
+      font-size: 14.5px;
+      color: #4b5563;
+      line-height: 1.65;
+    }
+    .work-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .work-tag {
+      background: #ffffff;
+      border: 1px solid #e5e7eb;
+      color: #111111;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .work-link {
+      margin-top: auto;
+      padding-top: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #111111;
+    }
+    .work-link:hover {
+      color: #2563eb;
+    }
+    .work-slot {
+      background: #ffffff;
+      border: 1px dashed #d1d5db;
+      border-radius: 24px;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .work-slot-num {
+      font-size: 12px;
+      font-weight: 700;
+      color: #6b7280;
+      letter-spacing: 0.06em;
+    }
+    .work-slot h3 {
+      font-size: 20px;
+      font-weight: 800;
+      color: #111111;
+      margin: 14px 0 10px;
+      line-height: 1.35;
+    }
+    .work-slot p {
+      font-size: 14px;
+      color: #4b5563;
+      line-height: 1.65;
+    }
+
+    /* Dark Minimal Footer */
+    footer {
+      background: #111111 !important;
+      color: #9ca3af !important;
+      padding: 72px 0 48px !important;
+    }
+    footer .footer-brand {
+      color: #ffffff !important;
+    }
+
+    @media (max-width: 860px) {
+      .work-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-full {
+        padding: 96px 0 64px !important;
+      }
+      section {
+        padding: 72px 0 !important;
+      }
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -801,16 +1155,12 @@
         <span>UZION LAB<span class="brand-sub">AEO · GEO STUDIO</span></span>
       </a>
       <nav aria-label="주요 메뉴">
-        <a href="/guide">1분 가이드</a>
+        <a href="/#work">포트폴리오</a>
         <a href="/#pricing">가격·옵션</a>
         <a href="/#tracks">업종별 범위</a>
         <a href="/#cases">진단 사례</a>
-        <a href="/hospital">병원</a>
-        <a href="/fitness">헬스·PT</a>
-        <a href="/academy">학원</a>
-        <a href="/cafe">카페</a>
-        <a href="/beauty">뷰티</a>
-        <a href="/#audit-form" class="nav-cta">무료 진단서 요청</a>
+        <a href="/guide">1분 가이드</a>
+        <a href="/#audit-form" class="nav-cta">무료 1차 진단</a>
       </nav>
     </div>
   </header>
@@ -865,6 +1215,60 @@
         <span>SCROLL TO EXPLORE</span>
         <span class="scroll-arrow">↓</span>
       </a>
+    </section>
+
+    
+    <!-- SELECTED WORK (PORTFOLIO) -->
+    <section id="work" class="work-section">
+      <div class="container">
+        <div class="work-head">
+          <div>
+            <span class="work-eyebrow">SELECTED WORK</span>
+            <h2>직접 설계하고 진단 점수로 증명한 샘플</h2>
+            <p style="margin-top:10px;color:#4b5563;max-width:620px;">
+              디자인만 예쁜 시안이 아니라, 검색엔진과 AI가 본문·가격표·FAQ를 그대로 읽고 빠르게 열리는 구조까지 구현합니다.
+            </p>
+          </div>
+          <a href="#audit-form" class="btn btn-glass" style="font-size:14px;padding:10px 20px !important;">내 사이트 1차 진단 받기 →</a>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card">
+            <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="work-thumb" aria-label="GREENDOSE 라이브 시안 열기">
+              <img src="/assets/portfolio-greendose.webp" alt="GREENDOSE 도심형 샐러드·포케 프랜차이즈 가맹 원페이지 포트폴리오 시안" width="1000" height="750" loading="lazy" decoding="async" />
+            </a>
+            <div class="work-body">
+              <span class="work-meta">식당·카페 · 프랜차이즈 가맹 원페이지 (가상 포트폴리오 시안)</span>
+              <h3 class="work-title">GREENDOSE — 도심형 샐러드·포케 바 가맹 모집 랜딩</h3>
+              <p class="work-desc">
+                10평 소형 입지·120초 조리 콘셉트에 맞춰 통이미지 대신 100% HTML 텍스트 창업 비용표와 8개 FAQ, Schema.org JSON-LD 3종(FoodEstablishment·OfferCatalog·FAQPage)을 구축했습니다.
+              </p>
+              <div class="work-tags">
+                <span class="work-tag">자체 진단 90.5/100</span>
+                <span class="work-tag">TTFB 0.28초</span>
+                <span class="work-tag">100% HTML 비용표</span>
+                <span class="work-tag">JSON-LD 3종</span>
+              </div>
+              <a href="https://greendose-sample.uzionlab.com/" target="_blank" rel="noopener noreferrer" class="work-link">
+                라이브 시안 직접 열어보기 ↗
+              </a>
+            </div>
+          </article>
+
+          <aside class="work-slot">
+            <div>
+              <span class="work-slot-num">NEXT ARCHIVE · 02</span>
+              <h3>다음 업종 샘플을 준비하고 있습니다</h3>
+              <p>
+                프리미엄 1:1 PT 스튜디오·병의원 등 업종별 SEO·GEO 기준 시안을 순차적으로 공개합니다. 현재 운영 중인 홈페이지가 있다면 무료 1차 기술 진단 리포트로 먼저 점검해 보세요.
+              </p>
+            </div>
+            <div style="margin-top:28px;">
+              <a href="#audit-form" class="btn btn-primary" style="display:inline-block;font-size:14px;padding:12px 20px !important;">무료 1차 기술 진단 신청</a>
+            </div>
+          </aside>
+        </div>
+      </div>
     </section>
 
     <section id="pricing" class="alt">
