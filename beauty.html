@@ -277,6 +277,47 @@
       nav { gap: 10px; font-size: 13px; }
       .hero { padding: 64px 0 56px; }
     }
+  
+    /* === UNIFIED UZION LAB PROFOUND THEME === */
+    header {
+      background: rgba(5, 9, 20, 0.88) !important;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16) !important;
+    }
+    header .brand { color: #f8fafc !important; }
+    header .brand-sub { color: #94a3b8 !important; }
+    header nav a {
+      color: #cbd5e1 !important;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    header nav a:hover, header nav a.active {
+      color: #ffffff !important;
+    }
+    header nav a.nav-cta {
+      background: #2563eb !important;
+      color: #ffffff !important;
+      border: 1px solid rgba(147, 197, 253, 0.35) !important;
+      border-radius: 8px !important;
+      padding: 8px 15px !important;
+      font-size: 13px !important;
+    }
+    header nav a.nav-cta:hover {
+      background: #1d4ed8 !important;
+    }
+    .hero, .sub-hero, .guide-hero {
+      background:
+        radial-gradient(ellipse 80% 55% at 50% -10%, rgba(37, 99, 235, 0.28) 0%, transparent 65%),
+        radial-gradient(ellipse 50% 45% at 85% 85%, rgba(5, 150, 105, 0.14) 0%, transparent 65%),
+        #050914 !important;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    footer {
+      background: #050914 !important;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+    }
+
   </style>
   <script type="application/ld+json">
 {
@@ -377,15 +418,11 @@
         <span>UZION LAB<span class="brand-sub">AEO · GEO STUDIO</span></span>
       </a>
       <nav aria-label="주요 메뉴">
-        <a href="/guide">1분 가이드</a>
+        <a href="/#work">포트폴리오</a>
         <a href="/#pricing">가격·옵션</a>
         <a href="/#tracks">업종별 범위</a>
         <a href="/#cases">진단 사례</a>
-        <a href="/hospital">병원</a>
-        <a href="/fitness">헬스·PT</a>
-        <a href="/academy">학원</a>
-        <a href="/cafe">카페</a>
-        <a href="/beauty" class="active">뷰티</a>
+        <a href="/guide">1분 가이드</a>
         <a href="/#audit-form" class="nav-cta">무료 진단서 요청</a>
       </nav>
     </div>
