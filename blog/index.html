@@ -15,10 +15,14 @@
   <meta property="og:url" content="https://uzionlab.com/blog/" />
   <meta property="og:locale" content="ko_KR" />
 
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
-
   <!-- Schema.org JSON-LD: Blog + BreadcrumbList -->
-  <script type="application/ld+json">
+  
+  <link rel="icon" type="image/png" href="/assets/favicon.png?v=2" />
+  <link rel="shortcut icon" href="/favicon.ico?v=2" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png?v=2" />
+  <link rel="preload" href="/assets/PretendardVariable.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/styles.css" />
+<script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
@@ -76,202 +80,36 @@
     ]
   }
   </script>
-
-  <style>
-    :root {
-      --bg: #FAF9F6;
-      --surface: #FFFFFF;
-      --ink: #0F172A;
-      --muted: #475569;
-      --line: rgba(15, 23, 42, 0.1);
-      --accent: #2563EB;
-      --accent-soft: #EFF6FF;
-      --max-w: 920px;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
-
-    /* Header */
-    .header {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: rgba(250, 249, 246, 0.92);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line);
-    }
-    .nav-inner {
-      height: 68px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .logo {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-weight: 800;
-      font-size: 1rem;
-      letter-spacing: -0.02em;
-    }
-    .logo-badge {
-      width: 28px;
-      height: 28px;
-      border-radius: 7px;
-      background: var(--ink);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-size: 0.78rem;
-    }
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-      font-size: 0.9rem;
-      font-weight: 600;
-      color: var(--muted);
-    }
-    .nav-links a:hover, .nav-links a.active { color: var(--ink); }
-    .btn-nav {
-      background: var(--ink);
-      color: #fff;
-      padding: 9px 16px;
-      border-radius: 999px;
-      font-size: 0.84rem;
-      font-weight: 700;
-    }
-
-    /* Hero */
-    .blog-hero {
-      padding: 64px 0 44px;
-      border-bottom: 1px solid var(--line);
-    }
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.78rem;
-      font-weight: 800;
-      letter-spacing: 0.08em;
-      color: var(--accent);
-      margin-bottom: 12px;
-    }
-    .blog-hero h1 {
-      font-size: clamp(1.9rem, 3.6vw, 2.5rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 12px;
-    }
-    .blog-hero p {
-      font-size: 1rem;
-      color: var(--muted);
-      max-width: 600px;
-      word-break: keep-all;
-    }
-
-    /* Post List */
-    .post-list {
-      padding: 40px 0 80px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-    .post-card {
-      display: block;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 28px;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-    .post-card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(37, 99, 235, 0.4);
-      box-shadow: 0 12px 28px -16px rgba(15, 23, 42, 0.14);
-    }
-    .post-meta {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 10px;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-    .tag {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
-    }
-    .post-card h2 {
-      font-size: 1.28rem;
-      font-weight: 800;
-      letter-spacing: -0.02em;
-      margin-bottom: 10px;
-      line-height: 1.38;
-      word-break: keep-all;
-    }
-    .post-card p {
-      font-size: 0.95rem;
-      color: var(--muted);
-      word-break: keep-all;
-    }
-
-    /* Footer */
-    .footer {
-      border-top: 1px solid var(--line);
-      padding: 36px 0;
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    @media (max-width: 640px) {
-      .nav-links a:not(.btn-nav) { display: none; }
-      .post-card { padding: 22px; }
-    }
-  </style>
 </head>
 <body>
-  <header class="header">
-    <div class="container nav-inner">
-      <a href="/" class="logo">
-        <span class="logo-badge">UZ</span>
-        <span>UZION LAB</span>
+  <header class="site-head" id="siteHeader">
+    <div class="head-inner">
+      <a class="logo" href="/" aria-label="UZION LAB 홈 — uzionlab.com">
+        <img src="/assets/logo-horiz-light.png" alt="UZION LAB (유지온랩) 로고" width="116" height="30" />
       </a>
-      <nav class="nav-links" aria-label="주요 메뉴">
-        <a href="/">홈</a>
-        <a href="/blog/" class="active">인사이트</a>
-        <a href="/#pricing">정찰제 안내</a>
-        <a href="/#apply" class="btn-nav">1차 기술 진단</a>
+      <nav class="head-nav" aria-label="주요 메뉴">
+        <a href="/#showcase">도구·진단</a>
+        <a href="/#services">서비스·가격</a>
+        <a href="/#process">작업 방식</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/blog/" aria-current="page">인사이트</a>
+        <a class="btn btn-sm head-cta" href="/#audit-form">무료 1차 진단 받기</a>
       </nav>
     </div>
   </header>
 
-  <main class="container">
-    <section class="blog-hero">
-      <span class="eyebrow">UZION LAB INSIGHTS</span>
-      <h1>기술 SEO · AI 검색(GEO) 아카이브</h1>
-      <p>구글 검색 알고리즘 변화, AI 검색 인용 구조, JSON-LD 스키마와 크롤링 실무 기준을 팩트 중심으로 기록합니다.</p>
-    </section>
+  <div class="wrap">
+    <main id="main">
+      <section class="blog-hero" aria-labelledby="blog-title">
+        <p class="eyebrow">UZION LAB INSIGHTS</p>
+        <h1 id="blog-title">기술 SEO · AI 검색(GEO) 아카이브</h1>
+        <p>구글 검색 알고리즘 변화, AI 검색 인용 구조, JSON-LD 스키마와 크롤링 실무 기준을 팩트 중심으로 기록합니다.</p>
+      </section>
 
-    <section class="post-list" aria-label="게시글 목록">
       <!-- 새 글을 추가할 때 아래 <article> 블록을 복사해서 맨 위에 붙여넣으세요 -->
+      <section class="post-list" aria-label="게시글 목록">
       <article>
-        <a href="/blog/ai-search-official-service-page" class="post-card">
+        <a href="/blog/ai-search-official-service-page" class="card post-card">
           <div class="post-meta">
             <span class="tag">AI 검색 · GEO 데이터</span>
             <time datetime="2026-12-31">2026.12.31</time>
@@ -282,7 +120,7 @@
         </a>
       </article>
       <article>
-        <a href="/blog/5-technical-seo-geo-mistakes" class="post-card">
+        <a href="/blog/5-technical-seo-geo-mistakes" class="card post-card">
           <div class="post-meta">
             <span class="tag">기술 SEO · GEO 체크리스트</span>
             <time datetime="2026-12-30">2026.12.30</time>
@@ -293,7 +131,7 @@
         </a>
       </article>
       <article>
-        <a href="/blog/google-2026-algorithm-update" class="post-card">
+        <a href="/blog/google-2026-algorithm-update" class="card post-card">
           <div class="post-meta">
             <span class="tag">구글 알고리즘</span>
             <time datetime="2026-12-29">2026.12.29</time>
@@ -303,14 +141,42 @@
           <p>2026년 한 해 동안 구글은 총 10회의 공식 검색 순위 업데이트를 단행했습니다. 작년 대비 2.5배 늘어난 변동 속에서 자사몰·기업 홈페이지가 챙겨야 할 3가지 기술 기본기를 정리합니다.</p>
         </a>
       </article>
-    </section>
-  </main>
+      </section>
+    </main>
 
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div><strong>UZION LAB</strong> · 1회 정찰제 기술 SEO · AI 검색(GEO) 스튜디오</div>
-      <div>© 2026 UZION LAB. All rights reserved.</div>
-    </div>
-  </footer>
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="/assets/logo-horiz-light.png" alt="UZION LAB (유지온랩)" width="100" height="26" />
+          <p>월정액 약정 없는 1회 정찰제 테크니컬 SEO · GEO 스튜디오 (유지온랩)</p>
+          <p><a href="mailto:contact.uzion@gmail.com">contact.uzion@gmail.com</a><span class="sep">·</span><a href="https://uzionlab.com">https://uzionlab.com</a></p>
+        </div>
+        <nav class="footer-cols" aria-label="바닥글 메뉴">
+          <div class="footer-col">
+            <p class="footer-h">사이트</p>
+            <a href="/">홈</a>
+            <a href="/#showcase">도구·진단</a>
+            <a href="/#services">서비스·가격</a>
+            <a href="/#process">작업 방식</a>
+            <a href="/guide">AEO·GEO 1분 가이드</a>
+            <a href="/blog/">인사이트</a>
+            <a href="/#audit-form">무료 1차 진단</a>
+          </div>
+          <div class="footer-col">
+            <p class="footer-h">공식 채널</p>
+            <a href="https://blog.naver.com/uzionlab" target="_blank" rel="noopener noreferrer">네이버 블로그</a>
+            <a href="https://uzionlab.tistory.com" target="_blank" rel="noopener noreferrer">티스토리</a>
+            <a href="https://brunch.co.kr/@e892e3a7e6d4445" target="_blank" rel="noopener noreferrer">브런치</a>
+            <a href="https://www.threads.net/@uzionlab" target="_blank" rel="noopener noreferrer">스레드</a>
+            <a href="https://www.instagram.com/uzionlab/" target="_blank" rel="noopener noreferrer">인스타그램</a>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-copy">
+        <p>© 2027 UZION LAB. All rights reserved.</p>
+        <p>AI 검색의 특정 순위·인용은 질문 문구와 시점에 따라 달라 약속하지 않습니다. 납품 당일 고객 도메인에서 확인한 1장 기술 납품 검증표와 Schema.org 검증 통과 기록으로 투명하게 진행합니다.</p>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>
