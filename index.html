@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="ko">
 <head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YHHTXWBRZ6"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YHHTXWBRZ6');
+  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>UZION LAB (유지온랩) — 구글 공식 가이드 기반 테크니컬 SEO · AI 검색(GEO) 1회 정찰제 스튜디오</title>
@@ -52,22 +60,38 @@
         "https://www.threads.net/@uzionlab",
         "https://brunch.co.kr/@e892e3a7e6d4445"
       ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Technical SEO and AI Search Essentials Certification Exam",
-          "credentialCategory": "certification",
-          "identifier": "5ycde5ui3yk7",
-          "url": "https://verify.skilljar.com/c/5ycde5ui3yk7",
-          "recognizedBy": {
-            "@type": "Organization",
-            "name": "Semrush Academy",
-            "url": "https://academy.semrush.com/"
+      "founder": {
+        "@type": "Person",
+        "@id": "https://uzionlab.com/#founder",
+        "name": "Jiwon Woo",
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Technical SEO and AI Search Essentials Certification Exam",
+            "credentialCategory": "certification",
+            "identifier": "5ycde5ui3yk7",
+            "url": "https://verify.skilljar.com/c/5ycde5ui3yk7",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Semrush Academy",
+              "url": "https://academy.semrush.com/"
+            },
+            "validFrom": "2027-01-01",
+            "validThrough": "2028-01-01"
           },
-          "dateCreated": "2027-01-01",
-          "expires": "2028-01-01"
-        }
-      ]
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Google Analytics Certification (2026)",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Google"
+            },
+            "validFrom": "2027-01-02",
+            "validThrough": "2028-01-02"
+          }
+        ]
+      }
     },
     {
       "@type": "Service",
@@ -234,29 +258,54 @@
         <p class="stats-note">모든 수치는 2027-01-01 기준 UZION LAB이 실제로 만든 진단 리포트 파일과 운영 중인 도구에서 확인한 값입니다.</p>
       </section>
 
-      <!-- ②-1 공식 인증 -->
-      <section class="cert-band" id="certification" aria-labelledby="cert-name">
-        <div class="cert-card">
-          <div class="cert-mark" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
-              <path d="M12 3l7 2.5v5.6c0 4.3-2.9 7.6-7 9.9-4.1-2.3-7-5.6-7-9.9V5.5L12 3z" />
-              <path d="M8.5 12.2l2.4 2.4 4.6-4.8" />
-            </svg>
-          </div>
-          <div class="cert-body">
-            <p class="cert-kicker"><span class="tag tag-accent">공식 인증</span><span class="cert-issuer">Semrush Academy</span></p>
-            <h2 class="cert-name" id="cert-name">Technical SEO and AI Search Essentials</h2>
+      <!-- ②-1 공식 인증 (Semrush · Google GA4 2열) -->
+      <section class="cert-band" id="certification" aria-labelledby="cert-title">
+        <h2 class="sr-only" id="cert-title">공식 인증</h2>
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-top">
+              <div class="cert-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 3l7 2.5v5.6c0 4.3-2.9 7.6-7 9.9-4.1-2.3-7-5.6-7-9.9V5.5L12 3z" />
+                  <path d="M8.5 12.2l2.4 2.4 4.6-4.8" />
+                </svg>
+              </div>
+              <div class="cert-body">
+                <p class="cert-kicker"><span class="tag tag-accent">공식 인증</span><span class="cert-issuer">Semrush Academy</span></p>
+                <h3 class="cert-name" id="cert-name-semrush">Technical SEO and AI Search Essentials</h3>
+              </div>
+            </div>
             <p class="cert-meta">
-              <span>명의 <strong>UZION LAB</strong></span>
-              <span class="sep" aria-hidden="true">·</span>
+              <span>Founder · <strong>Jiwon Woo</strong></span>
               <span>유효기간 2027.01.01 ~ 2028.01.01</span>
-              <span class="sep" aria-hidden="true">·</span>
               <span>인증 번호 <code>5ycde5ui3yk7</code></span>
             </p>
-          </div>
-          <div class="cert-action">
-            <a class="btn btn-outline btn-sm" href="https://verify.skilljar.com/c/5ycde5ui3yk7" target="_blank" rel="noopener noreferrer">공식 인증 확인 →</a>
-          </div>
+            <div class="cert-action">
+              <a class="btn btn-outline btn-sm" href="https://verify.skilljar.com/c/5ycde5ui3yk7" target="_blank" rel="noopener noreferrer">공식 인증 확인 →</a>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-top">
+              <div class="cert-mark" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M12 3l7 2.5v5.6c0 4.3-2.9 7.6-7 9.9-4.1-2.3-7-5.6-7-9.9V5.5L12 3z" />
+                  <path d="M8.5 12.2l2.4 2.4 4.6-4.8" />
+                </svg>
+              </div>
+              <div class="cert-body">
+                <p class="cert-kicker"><span class="tag tag-accent">공식 인증</span><span class="cert-issuer">Google (Skillshop)</span></p>
+                <h3 class="cert-name" id="cert-name-ga4">Google Analytics Certification (2026)</h3>
+              </div>
+            </div>
+            <p class="cert-meta">
+              <span>Founder · <strong>Jiwon Woo</strong></span>
+              <span>유효기간 2027.01.02 ~ 2028.01.02</span>
+            </p>
+            <div class="cert-action">
+              <span class="cert-pending" data-cert-pending="ga4">디지털 배지 발급 확인 중</span>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -466,10 +515,24 @@
               <p class="hint">새 글은 인사이트에 계속 올라갑니다.</p>
             </div>
           </article>
+
+          <article class="card svc-card svc-measure" aria-labelledby="llm-ga4-title">
+            <div class="svc-measure-copy">
+              <p class="plan-tag plan-tag--teal">데이터 검증 · GA4</p>
+              <h3 id="llm-ga4-title">AI 검색 유입(LLM Referral) GA4 추적·검증</h3>
+              <p class="svc-desc">ChatGPT, Perplexity, Gemini 등 AI 검색에서 들어온 유입(LLM Referral)과 전환을 GA4에 직접 세팅해 추적합니다. AI 유입 채널을 구분하고 중요 이벤트·전환을 측정해, 구조 개선 전후의 성과를 데이터로 확인합니다.</p>
+            </div>
+            <ul class="check-list svc-measure-list">
+              <li><strong>AI 유입 채널 구분</strong> — ChatGPT · Perplexity · Gemini 등 LLM Referral 유입을 GA4 채널로 구분</li>
+              <li><strong>중요 이벤트·전환 측정</strong> — 문의·상담 신청 등 중요 이벤트를 정의해 전환으로 측정</li>
+              <li><strong>개선 전후 비교</strong> — 구조 개선 전후 AI 유입·전환 변화를 GA4 보고서로 비교</li>
+            </ul>
+            <p class="hint svc-measure-note">글로벌 표준 도구로 직접 진단하고, 데이터로 검증하는 기본기로 진행합니다.</p>
+          </article>
         </div>
 
         <p class="price-note">월정액 구독 없음 · 1차 무료 진단 후 결정</p>
-        <p class="fine-print">표시 금액은 모두 부가세 별도입니다. 이커머스 주력 상품 추가 구조화는 건당 +5만 원(부가세 별도)이며, 전면 디자인 리뉴얼·배너·영상 제작·결제·예약 프로그램 개발·GA4 세팅·월간 블로그 원고 대행은 기본 범위에서 제외됩니다. 범위와 완료 기준은 상담 시 문서로 확정합니다.</p>
+        <p class="fine-print">표시 금액은 모두 부가세 별도입니다. 이커머스 주력 상품 추가 구조화는 건당 +5만 원(부가세 별도)이며, 전면 디자인 리뉴얼·배너·영상 제작·결제·예약 프로그램 개발·고급 전자상거래/서버사이드 GTM 세팅·월간 블로그 원고 대행은 기본 범위에서 제외됩니다. 범위와 완료 기준은 상담 시 문서로 확정합니다.</p>
       </section>
 
       <!-- ⑤ 작업 방식 3단계 -->
@@ -651,6 +714,23 @@
   </div>
 
   <script>
+    // GA4 공개 디지털 배지 검증 링크 상수 — 발급 전에는 플레이스홀더를 유지한다(임의 URL 생성 금지).
+    // 실제 링크가 발급되면 이 문자열만 교체하면 아래 인증 카드 버튼이 링크로 바뀐다.
+    var GA4_PUBLIC_VERIFY_URL = "[GA4_PUBLIC_VERIFY_URL]";
+
+    (function () {
+      if (!/^https:\/\/\S+$/.test(GA4_PUBLIC_VERIFY_URL)) return;
+      var pending = document.querySelector('.cert-pending[data-cert-pending="ga4"]');
+      if (!pending) return;
+      var link = document.createElement("a");
+      link.className = "btn btn-outline btn-sm";
+      link.href = GA4_PUBLIC_VERIFY_URL;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "공식 인증 확인 →";
+      pending.replaceWith(link);
+    })();
+
     (function () {
       var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
       if (!tabs.length) return;
@@ -746,6 +826,60 @@
             btn.disabled = false;
             btn.textContent = "무료 1차 기술 진단 신청 보내기";
           });
+      });
+    })();
+
+    // GA4 전환 이벤트 — 기존 폼·링크 동작은 그대로 두고 이벤트만 전송한다.
+    (function () {
+      function uzionTrack(name, params) {
+        if (typeof window.gtag !== "function") return;
+        try {
+          window.gtag("event", name, params || {});
+        } catch (err) {}
+      }
+
+      function cleanUrl(href) {
+        try {
+          var u = new URL(href, window.location.href);
+          return u.origin + u.pathname;
+        } catch (err) {
+          return "";
+        }
+      }
+
+      // 1) 밀린 질문 검색 제출 — 질문 원문 대신 길이만 전송한다.
+      var askForm = document.querySelector(".ask-bar");
+      if (askForm) {
+        askForm.addEventListener("submit", function () {
+          var input = askForm.querySelector('input[name="url"]');
+          var value = input && typeof input.value === "string" ? input.value.trim() : "";
+          uzionTrack("milrin_question_submit", { query_length: value.length });
+        });
+      }
+
+      // 2) 예시 칩·CTA·이메일·크몽 클릭 — 문서 단위 위임으로 기존 동작을 건드리지 않는다.
+      document.addEventListener("click", function (e) {
+        var el = e.target && e.target.closest ? e.target.closest("a, button") : null;
+        if (!el) return;
+        var text = (el.textContent || "").replace(/\s+/g, " ").trim();
+        var label = text.slice(0, 80);
+        var href = el.getAttribute("href") || "";
+
+        if (el.classList && el.classList.contains("chip") && el.closest(".ask-chips")) {
+          uzionTrack("milrin_example_click", { label: label });
+          return;
+        }
+        if (href === "#contact" || href === "#audit-form" || text.indexOf("무료 1차 진단") !== -1) {
+          uzionTrack("free_diagnosis_cta_click", { label: label, target: href || "button" });
+        }
+        if (href.indexOf("mailto:") === 0) {
+          // 메일 링크 본문에는 자동 채워진 입력값이 들어갈 수 있어 링크 텍스트만 보낸다.
+          uzionTrack("email_contact_click", { label: label });
+          return;
+        }
+        if (/^https?:\/\/([a-z0-9-]+\.)*kmong\.com([\/?#]|$)/i.test(href)) {
+          uzionTrack("kmong_link_click", { label: label, link_url: cleanUrl(href) });
+        }
       });
     })();
   </script>
