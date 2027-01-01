@@ -341,6 +341,56 @@ code {
 .stat-note { margin-top: 3px; font-size: 11.5px; line-height: 1.5; color: var(--meta); }
 .stats-note { margin: 10px 0 0; text-align: center; font-size: 12px; line-height: 1.6; color: var(--meta); }
 
+/* ---------------------------------------------------- official cert band */
+.cert-band { padding-top: 18px; }
+.cert-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 22px 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+.cert-mark {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-border);
+  border-radius: 12px;
+}
+.cert-mark svg { display: block; }
+.cert-body { flex: 1 1 auto; min-width: 0; }
+.cert-kicker { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.cert-issuer { font-size: 12.5px; font-weight: 600; line-height: 1.4; color: var(--text-2); }
+.cert-name {
+  margin: 4px 0 0;
+  font-size: 17px;
+  line-height: 1.4;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text);
+  text-wrap: balance;
+}
+.cert-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2px 6px;
+  margin-top: 5px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--meta);
+}
+.cert-meta .sep { margin: 0; }
+.cert-meta strong { font-weight: 600; color: var(--text-2); }
+.cert-meta code { font-size: 12px; }
+.cert-action { flex: 0 0 auto; }
+
 /* --------------------------------------------------------- tab showcase */
 .showcase {
   padding: 0;
@@ -858,6 +908,17 @@ input[type="text"]::placeholder, input[type="url"]::placeholder, input[type="ema
   .stat-label { font-size: 12.5px; margin-top: 6px; }
   .stat-note { font-size: 11.5px; }
   .stats-note { text-align: left; }
+
+  .cert-band { padding-top: 14px; }
+  .cert-card { flex-wrap: wrap; align-items: flex-start; gap: 12px; padding: 16px; border-radius: 14px; }
+  .cert-mark { width: 40px; height: 40px; border-radius: 10px; }
+  .cert-mark svg { width: 21px; height: 21px; }
+  .cert-body { flex: 1 1 0; }
+  .cert-name { font-size: 16px; }
+  .cert-meta { display: grid; gap: 1px; }
+  .cert-meta .sep { display: none; }
+  .cert-action { flex: 1 1 100%; }
+  .cert-action .btn { width: 100%; }
 
   .sec-head { margin-bottom: 16px; }
   .sec-head h2 { font-size: 22px; }
