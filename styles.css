@@ -393,9 +393,14 @@ code {
   line-height: 1.6;
   color: var(--meta);
 }
-.cert-meta strong { font-weight: 600; color: var(--text-2); }
-.cert-meta code { font-size: 12px; overflow-wrap: anywhere; }
 .cert-action { margin-top: auto; }
+.cert-caption {
+  margin: 14px 0 0;
+  text-align: center;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--meta);
+}
 .cert-pending {
   display: inline-flex;
   align-items: center;
@@ -418,6 +423,7 @@ code {
   border-radius: 50%;
   background: #9CA3AF;
 }
+.cert-pending[hidden] { display: none; }
 
 /* --------------------------------------------------------- tab showcase */
 .showcase {
@@ -958,6 +964,7 @@ input[type="text"]::placeholder, input[type="url"]::placeholder, input[type="ema
   .cert-mark svg { width: 21px; height: 21px; }
   .cert-name { font-size: 16px; }
   .cert-meta { gap: 1px; }
+  .cert-caption { margin-top: 12px; font-size: 12px; }
   .cert-action .btn { width: 100%; }
   .cert-pending { width: 100%; justify-content: center; }
 
