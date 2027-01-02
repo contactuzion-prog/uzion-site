@@ -346,6 +346,7 @@ code {
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 18px;
   align-items: stretch;
 }
@@ -393,7 +394,7 @@ code {
   color: var(--meta);
 }
 .cert-meta strong { font-weight: 600; color: var(--text-2); }
-.cert-meta code { font-size: 12px; }
+.cert-meta code { font-size: 12px; overflow-wrap: anywhere; }
 .cert-action { margin-top: auto; }
 .cert-pending {
   display: inline-flex;
